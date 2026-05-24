@@ -1,0 +1,5 @@
+key,en,ru
+switch_to_en,Switch to English,Переключить на Английский
+switch_to_ru,Switch to Russian,Переключить на Русский
+sample_text,This text is written in English. Note that not only the text but also the images are automatically localized. ,"Данный текст написан на русском языке. Обратите внимание, что автоматически локализуется не только текст, но и изображения."
+.runtimes/1a/1ad658e4c6d5921a4e9ff0b05b9b0a3d77d67045.texture,guid://1ad658e4c6d5921a4e9ff0b05b9b0a3d77d67045,guid://7956d4e2a0ee7d3cf375c2ce31123b39c749ff5b

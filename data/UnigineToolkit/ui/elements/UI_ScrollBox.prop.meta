@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>7ab2f78af679ef0e4e58e5f9c3db355ee399b72d</guid>
+	<type>property</type>
+	<hash>ca3d92e9</hash>
+	<runtimes>
+		<runtime id="7ab2f78af679ef0e4e58e5f9c3db355ee399b72d" name="UI_ScrollBox" link="0" type="4"/>
+	</runtimes>
+</asset>

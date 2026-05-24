@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRHandTracking" guid="6f8269d69082c65f6c4a6723abb9166306be5a9f" parent="7bb0bf379cf7932a38be2881d6d367ec869f425b" editable="0">
+	<struct name="Hand">
+		<parameter name="ObjectMesh" type="node" filter="ObjectMeshSkinned"/>
+		<parameter name="UseOpenXrNames" type="toggle">0</parameter>
+		<parameter name="BoneNames" type="HandBones" UseOpenXrNames="0"/>
+	</struct>
+	<struct name="HandBones">
+		<parameter name="littleFinger" type="Finger"/>
+		<parameter name="ringFinger" type="Finger"/>
+		<parameter name="middleFinger" type="Finger"/>
+		<parameter name="indexFinger" type="Finger"/>
+		<parameter name="thumbFinger" type="ThumbFinger"/>
+		<parameter name="wristName" type="string"/>
+		<parameter name="palmName" type="string"/>
+	</struct>
+	<struct name="Finger">
+		<parameter name="tipName" type="string"/>
+		<parameter name="distalName" type="string"/>
+		<parameter name="intermediateName" type="string"/>
+		<parameter name="proximalName" type="string"/>
+		<parameter name="metacarpalName" type="string"/>
+	</struct>
+	<struct name="ThumbFinger">
+		<parameter name="tipName" type="string"/>
+		<parameter name="distalName" type="string"/>
+		<parameter name="proximalName" type="string"/>
+		<parameter name="metacarpalName" type="string"/>
+	</struct>
+	<parameter name="velocityBufferSize" type="int" title="Velocity Buffer Size" group="VR Controller" min="1" max="20">4</parameter>
+	<parameter name="handPositionOffset" type="vec3" title="Hand Position Offset" group="Hand Controller">0.00700000022 -0.0179999992 0.0179999992</parameter>
+	<parameter name="handRotationOffset" type="vec3" title="Hand Rotation Offset" group="Hand Controller">-33 0 0</parameter>
+	<parameter name="showHandTransform" type="toggle" title="Show Hand Transform" group="Hand Controller">0</parameter>
+	<parameter name="hand" type="Hand"/>
+	<parameter name="device" type="switch" title="Device" group="VR Controller" items="LEFT_CONTROLLER,RIGHT_CONTROLLER,HMD,BASESTATION_0,BASESTATION_1,BASESTATION_2,BASESTATION_3,GENERIC_TRACKER_0,GENERIC_TRACKER_1,GENERIC_TRACKER_2,GENERIC_TRACKER_3,TREADMILL,PC_HEAD,PC_HAND">0</parameter>
+</property>

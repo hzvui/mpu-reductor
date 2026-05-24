@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e78df8fe1e1b0a26cedab970f01d29f76ea80fb4</guid>
+	<type>material</type>
+	<hash>1cb302e</hash>
+	<runtimes>
+		<runtime id="e78df8fe1e1b0a26cedab970f01d29f76ea80fb4" name="asphalt_floor" link="0" type="5"/>
+	</runtimes>
+	<parameters>
+		<parameter type="bool" name="unchanged">1</parameter>
+	</parameters>
+</asset>

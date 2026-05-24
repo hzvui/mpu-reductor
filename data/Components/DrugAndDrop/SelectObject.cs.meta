@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>950c31a46dc2f000eef7568c7762502c95c6999d</guid>
+	<type>component</type>
+	<hash>f0ff535d</hash>
+	<runtimes>
+		<runtime id="950c31a46dc2f000eef7568c7762502c95c6999d" name="SelectObject.cs" link="0"/>
+		<runtime id="4afaafa227ecc1c708f5044a82a2a2d03bb41cf3" name="SelectObject.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

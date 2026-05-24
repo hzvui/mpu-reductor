@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>ae399794cd5c4f8c9cf07ba0c7f95638ea8ed15f</guid>
+	<type>material</type>
+	<hash>e9bdfc4c</hash>
+	<runtimes>
+		<runtime id="ae399794cd5c4f8c9cf07ba0c7f95638ea8ed15f" name="bearing" link="0" type="5"/>
+	</runtimes>
+</asset>

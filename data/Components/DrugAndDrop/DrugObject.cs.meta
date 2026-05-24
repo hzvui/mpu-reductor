@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>b7e77bcdbcfb2ecbfe5beac575b1bec999ef7562</guid>
+	<type>component</type>
+	<hash>c72b22d9</hash>
+	<runtimes>
+		<runtime id="b7e77bcdbcfb2ecbfe5beac575b1bec999ef7562" name="DrugObject.cs" link="0"/>
+		<runtime id="11b271e3bd5f3617937b461bd6d95673c5c9d8b0" name="DrugObject.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c475cef81647939c1bb1f30d90e452da3f532029</guid>
+	<type>component</type>
+	<hash>1d444a6a</hash>
+	<runtimes>
+		<runtime id="c475cef81647939c1bb1f30d90e452da3f532029" name="VRHandTracking.cs" link="0"/>
+		<runtime id="6f8269d69082c65f6c4a6723abb9166306be5a9f" name="VRHandTracking.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

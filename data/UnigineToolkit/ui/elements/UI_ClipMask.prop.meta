@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>4028110f1cb2f51b0745e1e290d1b3e791eb97e5</guid>
+	<type>property</type>
+	<hash>28894ce4</hash>
+	<runtimes>
+		<runtime id="4028110f1cb2f51b0745e1e290d1b3e791eb97e5" name="UI_ClipMask" link="0" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="1224500902" name="ПгЂмв">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="ObjectMeshStatic" id="140266957" immovable="1" name="Cube">
+			<mesh_name>guid://9ad1c9d1dfb6ae3faaec4ce8f7f1854b7e70d727</mesh_name>
+			<surface name="Материал" intersection="1" material="2df0ba0b122a16c4f59a8d90c4aac9a2292f16be"/>
+			<transform>4 3.4969119e-07 -6.3818629e-07 0.0 3.4969119e-07 -1.001362e-06 7.3000002 0.0 2.6226832e-07 -3 -6.7672102e-07 0.0 0 0 0 1.0</transform>
+		</node>
+		<node type="ObjectMeshStatic" id="153326792" immovable="1" name="Цилиндр.001">
+			<mesh_name>guid://e0201e17e0a1babcc40bb20c30ec1c1ca0b26a5a</mesh_name>
+			<surface name="Материал.001" intersection="1" material="b8f0c5f7874a918e6eaea36c7f074ed80748e0ba"/>
+			<transform>-0.13204013 -1.1543313e-08 -8.3941893e-09 0.0 8.3941929e-09 -3.3055382e-08 -0.13204013 0.0 1.154331e-08 -0.13204013 3.3055382e-08 0.0 0.0041028266 0.0033692003 0.080557868 1.0</transform>
+		</node>
+		<node type="ObjectMeshStatic" id="1745695111" immovable="1" name="Цилиндр.002">
+			<mesh_name>guid://6bc5c96bc5f86175a35d345afe29338ddea835f1</mesh_name>
+			<surface name="Материал.002" intersection="1" material="26a00a23273b453b435cfe880f5b79f60c1823f6"/>
+			<surface name="Материал.003" intersection="1" material="2b14528f2834fe1c6af6dae453abf665d2e77c72"/>
+			<transform>0.13779774 1.1436853e-23 5.265763e-16 0.0 9.7824937e-24 0.13779774 -6.0233307e-09 0.0 -5.265763e-16 6.0233307e-09 0.13779774 0.0 -2.50826e-05 0.029700002 0.031000001 1.0</transform>
+		</node>
+		<node type="ObjectMeshStatic" id="486883642" immovable="1" name="Цилиндр.003">
+			<mesh_name>guid://1c245b214d888c0c075f061ea4f81333d500b69c</mesh_name>
+			<surface name="Материал.002" intersection="1" material="26a00a23273b453b435cfe880f5b79f60c1823f6"/>
+			<surface name="Материал.003" intersection="1" material="2b14528f2834fe1c6af6dae453abf665d2e77c72"/>
+			<transform>0.13779774 1.1436853e-23 5.265763e-16 0.0 9.7824937e-24 0.13779774 -6.0233307e-09 0.0 -5.265763e-16 6.0233307e-09 0.13779774 0.0 -2.50826e-05 0.0297 -0.024000002 1.0</transform>
+		</node>
+	</node>
+</nodes>

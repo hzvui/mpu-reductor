@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="c0b000656e7eb4f9a2bd0df03c342582c35c1291" base_material="cde0102c9ca6a61b53887b7c7585236ef45165a3">
+	<parameter name="fade_radius_from" expression="0">0.100000001</parameter>
+</material>

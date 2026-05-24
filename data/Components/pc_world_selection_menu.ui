@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="1.0">
+    <sprite name="backgroundSprite" texture="world_menu_background.png" align="overlap"/>
+
+    <label name="titleLabel" align="overlap" font="GentiumBookPlus-Bold.ttf" size="58" color="#FFFFFF">Миры</label>
+
+    <button name="sandboxButton" texture="world_menu_button.png" align="overlap">
+        <text font="GentiumBookPlus-Regular.ttf" size="46" color="#FFFFFF" align="center">Песочница</text>
+    </button>
+
+    <button name="trainingButton" texture="world_menu_button.png" align="overlap">
+        <text font="GentiumBookPlus-Regular.ttf" size="46" color="#FFFFFF" align="center">Обучение</text>
+    </button>
+
+    <button name="examButton" texture="world_menu_button.png" align="overlap">
+        <text font="GentiumBookPlus-Regular.ttf" size="46" color="#FFFFFF" align="center">Экзамен</text>
+    </button>
+
+    <sprite name="gearSprite" texture="world_menu_gear.png" align="overlap"/>
+</ui>

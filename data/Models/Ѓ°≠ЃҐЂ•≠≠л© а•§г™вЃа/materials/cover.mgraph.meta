@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e468f1a245bedf527b8b28ce187e1fe3bc12c335</guid>
+	<type>material_graph</type>
+	<hash>2dcf792b</hash>
+	<runtimes>
+		<runtime id="e468f1a245bedf527b8b28ce187e1fe3bc12c335" name="cover.mgraph" link="0"/>
+		<runtime id="9b0043a4a98111979a07c6b0f6aa5edaa472132f" name="cover" link="1" type="5"/>
+	</runtimes>
+</asset>

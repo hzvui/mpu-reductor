@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>52b998fd35493538147409efc78737e9f18cbd5a</guid>
+	<type>component</type>
+	<hash>6afe41d5</hash>
+	<runtimes>
+		<runtime id="52b998fd35493538147409efc78737e9f18cbd5a" name="WorldSwitcherOverlay.cs" link="0"/>
+		<runtime id="5f9ec4ee5d6f4b8ca2a5f4b57a57b801b7e31b0a" name="WorldSwitcherOverlay.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

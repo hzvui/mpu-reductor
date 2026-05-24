@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>baf2d0c5de4975492264ee3f522bfe292f6b44c1</guid>
+	<type>file</type>
+	<hash>b8132be2</hash>
+	<runtimes>
+		<runtime id="baf2d0c5de4975492264ee3f522bfe292f6b44c1" name="ui_nine_sliced.shader" link="0"/>
+	</runtimes>
+</asset>

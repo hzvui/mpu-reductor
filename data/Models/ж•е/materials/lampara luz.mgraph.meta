@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>6e1aa2dabe44b13d920e7c7bc8ef490daf3cee0d</guid>
+	<type>material_graph</type>
+	<hash>5ab5f7e8</hash>
+	<runtimes>
+		<runtime id="6e1aa2dabe44b13d920e7c7bc8ef490daf3cee0d" name="lampara luz.mgraph" link="0"/>
+		<runtime id="38c5679c1e28a07f41bdd825bd10098919edfbc7" name="lampara luz" link="1" type="5"/>
+	</runtimes>
+</asset>

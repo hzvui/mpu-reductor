@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeLayer" id="1100990708" name="vr_layer">
+		<layer>guid://d107f4c5ec99df605f9f8b3f422b1f92dc75b9c9</layer>
+		<transform>0.99999988 0 0 0.0 0 0.99999988 0 0.0 0 0 0.99999994 0.0 0 0 0 1.0</transform>
+	</node>
+</nodes>

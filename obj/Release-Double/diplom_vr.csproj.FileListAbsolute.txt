@@ -1,0 +1,4 @@
+C:\Users\epavlikhin\Desktop\pd\проект артем\diplom_vr\obj\Release-Double\diplom_vr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\epavlikhin\Desktop\pd\проект артем\diplom_vr\obj\Release-Double\diplom_vr.AssemblyInfoInputs.cache
+C:\Users\epavlikhin\Desktop\pd\проект артем\diplom_vr\obj\Release-Double\diplom_vr.AssemblyInfo.cs
+C:\Users\epavlikhin\Desktop\pd\проект артем\diplom_vr\obj\Release-Double\diplom_vr.csproj.CoreCompileInputs.cache

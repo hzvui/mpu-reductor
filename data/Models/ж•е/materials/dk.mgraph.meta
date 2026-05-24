@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9cd9e81026ee77c7680173291191b072f06410eb</guid>
+	<type>material_graph</type>
+	<hash>03d68e5b</hash>
+	<runtimes>
+		<runtime id="9cd9e81026ee77c7680173291191b072f06410eb" name="dk.mgraph" link="0"/>
+		<runtime id="e5cae3c252646e23a5c5f2839fb228afbfdbc855" name="dk" link="1" type="5"/>
+	</runtimes>
+</asset>

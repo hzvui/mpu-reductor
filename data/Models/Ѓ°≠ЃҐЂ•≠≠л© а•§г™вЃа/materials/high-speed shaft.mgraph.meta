@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c5c1f42a4a3b364d45d8bcf28455ea55c561cc0f</guid>
+	<type>material_graph</type>
+	<hash>5427a70b</hash>
+	<runtimes>
+		<runtime id="c5c1f42a4a3b364d45d8bcf28455ea55c561cc0f" name="high-speed shaft.mgraph" link="0"/>
+		<runtime id="96ca0cdaa2f835338acda52d7f7c5652f583ec8d" name="high-speed shaft" link="1" type="5"/>
+	</runtimes>
+</asset>

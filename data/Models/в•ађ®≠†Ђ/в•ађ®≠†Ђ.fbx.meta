@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>a2a021893318ad0a1c2960c0e896ed2a1608341f</guid>
+	<type>fbx</type>
+	<hash>dba1c58a</hash>
+	<runtimes>
+		<runtime id="a2a021893318ad0a1c2960c0e896ed2a1608341f" name="в•ађ®≠†Ђ.fbx" link="0"/>
+		<runtime id="488370c7a8330d10d60dc87c680ec3b4bc0a854a" name="в•ађ®≠†Ђ.node" link="1" type="3">
+			<parameters>
+				<parameter type="string" name="id">09dea5d3</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="ee754b1b1a4013afa3480d4a860a944bfe4d3421" name="cube_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="1dbb8d51acb15dafccff220eeafd24e70058bf0c" name="cube_material.002_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="8c4b77c50d56b9e1889f878c7bb6da61453b6efb" name="cube.004_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="942cc8ebad5c661e42bf51f0cb294dba452e981e" name="cube.016_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="8d5f007f51bbb917efba679efd7071662b56a0e5" name="cube.002_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="cb891a15e0a5288bf044a0a27fe0b268aa4d5d00" name="cube.002_material.002_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="d57223c92bdc231e2caa8200868fba46ca6aac5f" name="cube.008_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="11de5b4fc8ad81d39c358aa44f395011d9ce8e32" name="cylinder.008_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="5e0c4423fde32a1c03c4bf32c630c5e07b7617e9" name="cube.007_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="5bf0eb19a7e643cea1bbe07623730c88e4b60034" name="cube.010_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="4676880d514dad5ae6ef3bb451dff6ca62d5ae03" name="cube.011_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="6dd74bf3d5630355334ce69878c29edc62e8fb86" name="cube.011_material.002_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="78c97a0734d51e766d5c680615884193a6911d2d" name="cylinder.000_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="5bbec45dab113c62406e758a445938d75cd25ca8" name="cube.001_material.002_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="7873a891916d1e9da17b28a8189c14f9d07097e7" name="cube.001_material.004_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="fd00fed789a6d4c4acc119ccecada2a7843bb41a" name="cube.019_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="b4e1462bf7317a741623f61a51c2e0aa53c374b1" name="cylinder.015_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="a7f2a9e15b69f4f01fd733de7b2dc120c323665c" name="cylinder.023_material.001_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="6b2cc955cc87df7d8b4afcdc9fda08563effce0b" name="cylinder.023_material.003_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">139bb1dc</parameter>
+			</parameters>
+		</runtime>
+	</runtimes>
+	<parameters>
+		<parameter type="float" name="angular_deflection">0.699999988</parameter>
+		<parameter type="bool" name="asset_name_as_prefix">0</parameter>
+		<parameter type="string" name="base_material_mode">unique_material_graph</parameter>
+		<parameter type="float" name="bound_size">10000</parameter>
+		<parameter type="bool" name="create_transform_bones_for_joints">0</parameter>
+		<parameter type="float" name="fps">30</parameter>
+		<parameter type="string" name="front_axis">default</parameter>
+		<parameter type="bool" name="import_animations">1</parameter>
+		<parameter type="bool" name="import_bones_without_skin">1</parameter>
+		<parameter type="bool" name="import_cameras">1</parameter>
+		<parameter type="bool" name="import_lights">1</parameter>
+		<parameter type="bool" name="import_materials">1</parameter>
+		<parameter type="string" name="import_materials_mode">take_by_name_or_create</parameter>
+		<parameter type="bool" name="import_meshes">1</parameter>
+		<parameter type="bool" name="import_morph_targets">0</parameter>
+		<parameter type="bool" name="import_tangent_space">0</parameter>
+		<parameter type="bool" name="import_textures">1</parameter>
+		<parameter type="bool" name="invert_gchannel_for_normal_maps">0</parameter>
+		<parameter type="bool" name="joints_reorientation">0</parameter>
+		<parameter type="string" name="lightmaps">{&quot;guid://5bbec45dab113c62406e758a445938d75cd25ca8&quot;:{&quot;Material.002&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://7873a891916d1e9da17b28a8189c14f9d07097e7&quot;:{&quot;Material.004&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://8d5f007f51bbb917efba679efd7071662b56a0e5&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://cb891a15e0a5288bf044a0a27fe0b268aa4d5d00&quot;:{&quot;Material.002&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://8c4b77c50d56b9e1889f878c7bb6da61453b6efb&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://5e0c4423fde32a1c03c4bf32c630c5e07b7617e9&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://d57223c92bdc231e2caa8200868fba46ca6aac5f&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://5bf0eb19a7e643cea1bbe07623730c88e4b60034&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://4676880d514dad5ae6ef3bb451dff6ca62d5ae03&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://6dd74bf3d5630355334ce69878c29edc62e8fb86&quot;:{&quot;Material.002&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://942cc8ebad5c661e42bf51f0cb294dba452e981e&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://fd00fed789a6d4c4acc119ccecada2a7843bb41a&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://ee754b1b1a4013afa3480d4a860a944bfe4d3421&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://1dbb8d51acb15dafccff220eeafd24e70058bf0c&quot;:{&quot;Material.002&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://78c97a0734d51e766d5c680615884193a6911d2d&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://11de5b4fc8ad81d39c358aa44f395011d9ce8e32&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://b4e1462bf7317a741623f61a51c2e0aa53c374b1&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://a7f2a9e15b69f4f01fd733de7b2dc120c323665c&quot;:{&quot;Material.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://6b2cc955cc87df7d8b4afcdc9fda08563effce0b&quot;:{&quot;Material.003&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}}}</parameter>
+		<parameter type="float" name="linear_deflection">0.200000003</parameter>
+		<parameter type="string" name="lods">_lod_0,-1e+09,3,0,0,100,0,0,60;_lod_1,3,9,0,0,60,0,1,60;_lod_2,9,1e+09,0,0,30,0,1,60</parameter>
+		<parameter type="string" name="lods_mode">off</parameter>
+		<parameter type="string" name="material_guids">material.001,bc7e3483f5cae80f99183468b1a90c661992ead6,material.002,3bb605adf41264a98dcf031a945cfd0b73d3d9b8,material.003,1bf6988594f39b6af77825d29636e8605204bcb0,material.004,814679f9a4e43b18c8e824d6220e87d95d9f9994</parameter>
+		<parameter type="bool" name="merge_similar_materials">0</parameter>
+		<parameter type="bool" name="merge_static_meshes">0</parameter>
+		<parameter type="bool" name="merge_surfaces_by_materials">0</parameter>
+		<parameter type="float" name="morph_targets_normals_angle">180</parameter>
+		<parameter type="string" name="morph_targets_normals_mode">import</parameter>
+		<parameter type="bool" name="need_repivot">0</parameter>
+		<parameter type="bool" name="need_split">0</parameter>
+		<parameter type="bool" name="need_triagulate">1</parameter>
+		<parameter type="int" name="num_lods">3</parameter>
+		<parameter type="string" name="prefix_materials"/>
+		<parameter type="string" name="resolution">256</parameter>
+		<parameter type="float" name="scale">1</parameter>
+		<parameter type="bool" name="skip_empty_nodes">0</parameter>
+		<parameter type="int" name="smooth_animation_size">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_0">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_1">0</parameter>
+		<parameter type="string" name="up_axis">default</parameter>
+		<parameter type="bool" name="use_instances">1</parameter>
+		<parameter type="int" name="uv_ch">1</parameter>
+		<parameter type="string" name="uv_unwrap_version">xatlas_v1</parameter>
+		<parameter type="bool" name="vertex_cache">1</parameter>
+		<parameter type="string" name="workflow">metalness</parameter>
+	</parameters>
+</asset>

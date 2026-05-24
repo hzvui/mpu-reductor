@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>85540136800cd546d64cc4ce9c601cbe038c779f</guid>
+	<type>material_graph</type>
+	<hash>47eef27b</hash>
+	<runtimes>
+		<runtime id="85540136800cd546d64cc4ce9c601cbe038c779f" name="shine.mgraph" link="0"/>
+		<runtime id="322475580e4f1a192eaac2b01840ea978dd04529" name="shine" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>17e84d1726f08e8e073ed8275d1044210ff740d7</guid>
+	<type>component</type>
+	<hash>73be0fec</hash>
+	<runtimes>
+		<runtime id="17e84d1726f08e8e073ed8275d1044210ff740d7" name="Rotation.cs" link="0"/>
+		<runtime id="a13b889d97ba664c8227712d7b00aa89dc2aa49d" name="Rotation.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>b9c084aabab148d182544f002c373e952171cf3a</guid>
+	<type>file</type>
+	<hash>ddb4c630</hash>
+	<runtimes>
+		<runtime id="b9c084aabab148d182544f002c373e952171cf3a" name="world_menu_gear.png" link="0"/>
+	</runtimes>
+</asset>

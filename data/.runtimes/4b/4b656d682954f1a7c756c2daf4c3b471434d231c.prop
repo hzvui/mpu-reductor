@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRMenuSample" guid="4b656d682954f1a7c756c2daf4c3b471434d231c" parent="3b473469bc2f72b4e61f7e83d33b9206f539c1ad" editable="0">
+	<parameter name="uiPath" type="file" filter=".ui">Components/vr_world_selection_menu.ui</parameter>
+	<parameter name="panelWidth" type="int">158</parameter>
+	<parameter name="panelHeight" type="int">221</parameter>
+	<parameter name="buttonWidth" type="int">102</parameter>
+	<parameter name="buttonHeight" type="int">28</parameter>
+	<parameter name="gearWidth" type="int">43</parameter>
+	<parameter name="gearHeight" type="int">33</parameter>
+	<parameter name="titleTop" type="int">19</parameter>
+	<parameter name="firstButtonTop" type="int">47</parameter>
+	<parameter name="buttonSpacing" type="int">46</parameter>
+	<parameter name="gearTop" type="int">175</parameter>
+	<parameter name="titleHeight" type="int">18</parameter>
+	<parameter name="buttonTextHeight" type="int">16</parameter>
+	<parameter name="buttonTextOffsetY" type="int">7</parameter>
+</property>

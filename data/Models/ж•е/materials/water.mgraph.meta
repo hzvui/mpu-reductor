@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>0b2775ecc8c2cfa6f0efbab57331ae23a1dcfed7</guid>
+	<type>material_graph</type>
+	<hash>b18d9466</hash>
+	<runtimes>
+		<runtime id="0b2775ecc8c2cfa6f0efbab57331ae23a1dcfed7" name="water.mgraph" link="0"/>
+		<runtime id="cd22acfeedaa0838d032acef8eaddac79dd1a921" name="water" link="1" type="5"/>
+	</runtimes>
+</asset>

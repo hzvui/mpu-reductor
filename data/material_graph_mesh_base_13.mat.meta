@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>00c4e39e2e9c1b37e261ec1f5cf583d653249be7</guid>
+	<type>material</type>
+	<hash>96c27279</hash>
+	<runtimes>
+		<runtime id="00c4e39e2e9c1b37e261ec1f5cf583d653249be7" name="material_graph_mesh_base_13" link="0" type="5"/>
+	</runtimes>
+</asset>

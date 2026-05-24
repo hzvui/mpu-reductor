@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>17356c3c0a8693cfcda04444a9da5b7825f51d29</guid>
+	<type>material_graph</type>
+	<hash>893a0fc2</hash>
+	<runtimes>
+		<runtime id="17356c3c0a8693cfcda04444a9da5b7825f51d29" name="spacer wheel.mgraph" link="0"/>
+		<runtime id="c712da42d22164426cca0df56f92b86ed0270155" name="spacer wheel" link="1" type="5"/>
+	</runtimes>
+</asset>

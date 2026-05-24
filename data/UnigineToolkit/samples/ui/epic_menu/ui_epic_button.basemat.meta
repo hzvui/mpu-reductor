@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>db6c77bda256b9236b012229cad1f6c04d93adbb</guid>
+	<type>material</type>
+	<hash>5c4b3cfd</hash>
+	<runtimes>
+		<runtime id="db6c77bda256b9236b012229cad1f6c04d93adbb" name="ui_epic_button" link="0" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>27d891f0374f7422446f2278bb458c9d082107ad</guid>
+	<type>material_graph</type>
+	<hash>12fd3e2c</hash>
+	<runtimes>
+		<runtime id="27d891f0374f7422446f2278bb458c9d082107ad" name="invoice cover.mgraph" link="0"/>
+		<runtime id="74883e924ae12f5bfece7305bc15d9721a484665" name="invoice cover" link="1" type="5"/>
+	</runtimes>
+</asset>

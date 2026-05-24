@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>d84120c6e7abafe5b4ff73c52e370bc408dd6c6d</guid>
+	<type>component</type>
+	<hash>4f0f8d53</hash>
+	<runtimes>
+		<runtime id="d84120c6e7abafe5b4ff73c52e370bc408dd6c6d" name="Video.cs" link="0"/>
+		<runtime id="5b070674ee03654e4e37d71b661893a2129bcb43" name="Video.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

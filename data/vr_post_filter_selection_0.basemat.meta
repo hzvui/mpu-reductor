@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>f9a55902babb00a4230fcdf3d446266a6c556f08</guid>
+	<type>material</type>
+	<hash>e84c29ce</hash>
+	<runtimes>
+		<runtime id="f9a55902babb00a4230fcdf3d446266a6c556f08" name="vr_post_filter_selection_0" link="0" type="5"/>
+	</runtimes>
+</asset>

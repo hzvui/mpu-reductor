@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9f23aa733bb25cdcc372e30b6a714cf6f4ddce64</guid>
+	<type>material_graph</type>
+	<hash>49273535</hash>
+	<runtimes>
+		<runtime id="9f23aa733bb25cdcc372e30b6a714cf6f4ddce64" name="screw.mgraph" link="0"/>
+		<runtime id="152fb0f687928adcedc4f259562b4395aa304cb9" name="screw" link="1" type="5"/>
+	</runtimes>
+</asset>

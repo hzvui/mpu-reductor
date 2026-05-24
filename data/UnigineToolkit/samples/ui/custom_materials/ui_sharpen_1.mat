@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="932847a771042ad0061be18ab9189d7fa1a9c3f3" base_material="2d0492a94e1297cfc24e877a827a62c0a5d1a067">
+	<parameter name="sharpness" expression="0">1.5</parameter>
+</material>

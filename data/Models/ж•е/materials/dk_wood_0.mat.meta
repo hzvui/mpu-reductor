@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>57bebd4c0a5d4c927fad145c1e5b637fd771e971</guid>
+	<type>material</type>
+	<hash>abd8453c</hash>
+	<runtimes>
+		<runtime id="57bebd4c0a5d4c927fad145c1e5b637fd771e971" name="dk_wood_0" link="0" type="5"/>
+	</runtimes>
+</asset>

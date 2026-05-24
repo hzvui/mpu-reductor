@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>39246b71a9a6c29a2cc44d758742fb7ec0d66fb3</guid>
+	<type>sound</type>
+	<hash>504b34db</hash>
+	<runtimes>
+		<runtime id="39246b71a9a6c29a2cc44d758742fb7ec0d66fb3" name="install_sound.mp3" link="0" type="7"/>
+	</runtimes>
+</asset>

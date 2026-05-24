@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>60e0d17e7f9f3b65b19b1b6f9cfba4aae602cba1</guid>
+	<type>material_graph</type>
+	<hash>f656ca52</hash>
+	<runtimes>
+		<runtime id="60e0d17e7f9f3b65b19b1b6f9cfba4aae602cba1" name="drum_can1.mgraph" link="0"/>
+		<runtime id="ce46aee0d927a495be71683972063c70228e727b" name="drum_can1" link="1" type="5"/>
+	</runtimes>
+</asset>

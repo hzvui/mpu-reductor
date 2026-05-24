@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>5565f51650abcae965a5844f6034a61051914175</guid>
+	<type>material_graph</type>
+	<hash>6c876b27</hash>
+	<runtimes>
+		<runtime id="5565f51650abcae965a5844f6034a61051914175" name="texture3b.mgraph" link="0"/>
+		<runtime id="ce69cc380807519f19ea3c19dc5936a628526b6f" name="texture3b" link="1" type="5"/>
+	</runtimes>
+</asset>

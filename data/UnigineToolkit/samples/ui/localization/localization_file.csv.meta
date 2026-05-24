@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>49ddbfe8f947a3c67ce1bb74ffa48b358a820599</guid>
+	<type>file</type>
+	<hash>72b99e8</hash>
+	<runtimes>
+		<runtime id="49ddbfe8f947a3c67ce1bb74ffa48b358a820599" name="localization_file.csv" link="0"/>
+	</runtimes>
+</asset>

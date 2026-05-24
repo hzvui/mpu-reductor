@@ -1,0 +1,9 @@
+{
+	"asset": "fc63c629c3f32896e22abce4b5e9606a51083302",
+	"alias": "openxr_glove_right_model_slim.node",
+	"primary": 1,
+	"version": "2.20.0.0",
+	"parameters": {
+		"UnigineEditor.AssetHash": "76646b38"
+	}
+}

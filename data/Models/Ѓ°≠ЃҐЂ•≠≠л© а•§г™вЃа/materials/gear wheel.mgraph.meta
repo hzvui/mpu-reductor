@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c73cf3efee9fe52d4d1b7707e97dbf2dc3009ad0</guid>
+	<type>material_graph</type>
+	<hash>1869f15</hash>
+	<runtimes>
+		<runtime id="c73cf3efee9fe52d4d1b7707e97dbf2dc3009ad0" name="gear wheel.mgraph" link="0"/>
+		<runtime id="fd224f2690c9854d39f915c9f51eb72a059e5829" name="gear wheel" link="1" type="5"/>
+	</runtimes>
+</asset>

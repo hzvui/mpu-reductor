@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>8ebbcf0e2f7a10aefa12293f2eaef55df7b09b25</guid>
+	<type>component</type>
+	<hash>94e72a9c</hash>
+	<runtimes>
+		<runtime id="8ebbcf0e2f7a10aefa12293f2eaef55df7b09b25" name="VRMenuSample.cs" link="0"/>
+		<runtime id="4b656d682954f1a7c756c2daf4c3b471434d231c" name="VRMenuSample.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

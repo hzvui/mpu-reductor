@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c83ee24e24724311235ba45651644e8f8216dbd5</guid>
+	<type>material_graph</type>
+	<hash>40be261</hash>
+	<runtimes>
+		<runtime id="c83ee24e24724311235ba45651644e8f8216dbd5" name="material_graph_mesh_base.mgraph" link="0"/>
+		<runtime id="a8708c306fd06196c33b1d781dfe537e98ffd4cf" name="material_graph_mesh_base" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>21876e0f5623cb054afd3f97680efe916ed66084</guid>
+	<type>material_graph</type>
+	<hash>fa2029db</hash>
+	<runtimes>
+		<runtime id="21876e0f5623cb054afd3f97680efe916ed66084" name="dark_red.mgraph" link="0"/>
+		<runtime id="17bebbd9ae6bfcf8b184c8a129da5ae476655056" name="dark_red" link="1" type="5"/>
+	</runtimes>
+</asset>

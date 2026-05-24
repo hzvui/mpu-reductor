@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRNodeSwitchEnableByKey" guid="4431a30d66306908f88578c7d4c45f7a9b5c6891" parent="07186cadf0de66280e5613672797f99a2ca3fc31" editable="0">
+	<parameter name="controllerNode" type="node"/>
+	<parameter name="WorldChanger" type="node" title="Node To Change World"/>
+	<parameter name="TreeNode" type="node" title="Node Tree"/>
+	<parameter name="nodesToSwitch" type="array" title="Node To Switch" group="VR Node Switch Enabled By Key" array_type="node"/>
+	<parameter name="defaultNodesState" type="switch" title="Node To Switch" group="VR Node Switch Enabled By Key" items="Enabled,Disabled">1</parameter>
+</property>

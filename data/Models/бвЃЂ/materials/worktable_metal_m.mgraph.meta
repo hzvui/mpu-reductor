@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9adc17ddc067ed7a27b37f0abe552a3a03f43a28</guid>
+	<type>material_graph</type>
+	<hash>7017b61c</hash>
+	<runtimes>
+		<runtime id="9adc17ddc067ed7a27b37f0abe552a3a03f43a28" name="worktable_metal_m.mgraph" link="0"/>
+		<runtime id="649f7e57e6a89c32a0823f4c4c16a38ff930ed9a" name="worktable_metal_m" link="1" type="5"/>
+	</runtimes>
+</asset>

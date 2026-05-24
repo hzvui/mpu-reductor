@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c0b000656e7eb4f9a2bd0df03c342582c35c1291</guid>
+	<type>material</type>
+	<hash>f37a6413</hash>
+	<runtimes>
+		<runtime id="c0b000656e7eb4f9a2bd0df03c342582c35c1291" name="ui_circle_1" link="0" type="5"/>
+	</runtimes>
+</asset>

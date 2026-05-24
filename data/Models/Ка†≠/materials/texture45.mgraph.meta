@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>bb4dca66843c8bfe9c44d3df5594a3be8d72ea85</guid>
+	<type>material_graph</type>
+	<hash>d56b8cbf</hash>
+	<runtimes>
+		<runtime id="bb4dca66843c8bfe9c44d3df5594a3be8d72ea85" name="texture45.mgraph" link="0"/>
+		<runtime id="b142020885a8d4ec7b1df629a02ad08c348cc6ff" name="texture45" link="1" type="5"/>
+	</runtimes>
+</asset>

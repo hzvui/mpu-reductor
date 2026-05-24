@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c9e8947ec55c645e27fdba6fdd0fe6fb9f35e2a1</guid>
+	<type>material_graph</type>
+	<hash>d14ffe2c</hash>
+	<runtimes>
+		<runtime id="c9e8947ec55c645e27fdba6fdd0fe6fb9f35e2a1" name="barandas.mgraph" link="0"/>
+		<runtime id="921e29e0736e94a9f4a71f394a801962c98ca17b" name="barandas" link="1" type="5"/>
+	</runtimes>
+</asset>

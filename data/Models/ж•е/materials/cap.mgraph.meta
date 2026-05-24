@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>01db5c4e48553358e293a47f227a08b0d04c1531</guid>
+	<type>material_graph</type>
+	<hash>8f211c46</hash>
+	<runtimes>
+		<runtime id="01db5c4e48553358e293a47f227a08b0d04c1531" name="cap.mgraph" link="0"/>
+		<runtime id="fc4d963096a58551e535f7c92ce604a82adfc28b" name="cap" link="1" type="5"/>
+	</runtimes>
+</asset>

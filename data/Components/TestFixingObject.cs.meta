@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>6b6bab83693e1bdb39b06ee52b0f700749dc941e</guid>
+	<type>component</type>
+	<hash>f84fa3b6</hash>
+	<runtimes>
+		<runtime id="6b6bab83693e1bdb39b06ee52b0f700749dc941e" name="TestFixingObject.cs" link="0"/>
+		<runtime id="5c48c4299d1a1ab57cc4753b203ce1166e385b0c" name="TestFixingObject.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="WorldSwitcherOverlay" guid="5f9ec4ee5d6f4b8ca2a5f4b57a57b801b7e31b0a" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<parameter name="UiPath" type="file" filter=".ui">data/Components/UI/WorldSwitcherOverlay.ui</parameter>
+	<parameter name="SandboxWorldPath" type="file" filter=".world"/>
+	<parameter name="InstructionWorldPath" type="file" filter=".world"/>
+	<parameter name="ExamWorldPath" type="file" filter=".world"/>
+	<parameter name="VisibleOnStart" type="toggle">0</parameter>
+	<parameter name="ToggleByMKey" type="toggle">1</parameter>
+	<parameter name="LegacyWorldMenuNode" type="node"/>
+</property>

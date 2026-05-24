@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="StepSuccessNotification" guid="7a1d9c5e4f2b6a8d1e3c9b7f4a6d2c8e1f5b7a9c" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<parameter name="notificationUi" type="file" filter=".ui"/>
+	<parameter name="showTime" type="float" title="Показывать (сек)" min="0.5" max="10">2.5</parameter>
+	<parameter name="animationTime" type="float" title="Длительность анимации (сек)" min="0.1" max="2">0.349999994</parameter>
+	<parameter name="imageWidth" type="int">480</parameter>
+	<parameter name="imageHeight" type="int">128</parameter>
+	<parameter name="marginRight" type="int">24</parameter>
+	<parameter name="marginBottom" type="int">24</parameter>
+	<parameter name="hiddenOffset" type="int">40</parameter>
+</property>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>1d8060d8a6df7ca8d1eb89dbe6a7f52b0381f184</guid>
+	<type>property</type>
+	<hash>2818d1b8</hash>
+	<runtimes>
+		<runtime id="1d8060d8a6df7ca8d1eb89dbe6a7f52b0381f184" name="UI_Scroll" link="0" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>724536aed456a4558bdb3eba995b100bfe205879</guid>
+	<type>material</type>
+	<hash>00e70fbd</hash>
+	<runtimes>
+		<runtime id="724536aed456a4558bdb3eba995b100bfe205879" name="ui_sector_1" link="0" type="5"/>
+	</runtimes>
+</asset>

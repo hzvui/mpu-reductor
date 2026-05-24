@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e6eed63b7ad9ea74c97fe7c4381bfd762c6d130e</guid>
+	<type>file</type>
+	<hash>9392d0a3</hash>
+	<runtimes>
+		<runtime id="e6eed63b7ad9ea74c97fe7c4381bfd762c6d130e" name="world_menu_button.png" link="0"/>
+	</runtimes>
+</asset>

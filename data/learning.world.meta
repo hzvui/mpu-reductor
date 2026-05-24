@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>a65d69636d0b9a98d798d959c5e3ae821f2c2825</guid>
+	<type>world</type>
+	<hash>70d6f856</hash>
+	<runtimes>
+		<runtime id="a65d69636d0b9a98d798d959c5e3ae821f2c2825" name="learning.world" link="0"/>
+	</runtimes>
+	<parameters>
+		<parameter type="string" name="physics_settings_path"/>
+		<parameter type="string" name="render_settings_path"/>
+		<parameter type="string" name="script_name"/>
+		<parameter type="string" name="sound_settings_path"/>
+		<parameter type="string" name="viewports_settings"/>
+	</parameters>
+</asset>

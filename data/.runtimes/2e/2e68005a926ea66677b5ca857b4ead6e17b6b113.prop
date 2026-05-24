@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRHandTrackingInput" guid="2e68005a926ea66677b5ca857b4ead6e17b6b113" parent="7a92b22a4ef8bb81a95edeec681e4d5b26ae22fe" editable="0">
+	<struct name="Bind">
+		<parameter name="bindType" type="switch" title="Bind Type" items="Axis,Button">0</parameter>
+		<parameter name="ButtonGesture" type="switch" bindType="1" items="HoldWrist">0</parameter>
+		<parameter name="buttonHandRadius" type="float" title="Button Radius" min="0" max="5" bindType="1">0.0799999982</parameter>
+		<parameter name="AxisGesture" type="switch" bindType="0" items="Grab,Pinch">0</parameter>
+		<parameter name="axisIntervalMin" type="float" title="Axis Interval Min" min="0" max="1" bindType="0">0</parameter>
+		<parameter name="axisIntervalMax" type="float" title="Axis Interval Max" min="0" max="1" bindType="0">1</parameter>
+	</struct>
+	<parameter name="side" type="switch" items="Left,Right">0</parameter>
+	<parameter name="useBind" type="Bind">
+		<parameter name="bindType" items="Axis,Button">0</parameter>
+		<parameter name="ButtonGesture" items="HoldWrist">0</parameter>
+		<parameter name="buttonHandRadius">0</parameter>
+		<parameter name="AxisGesture" items="Grab,Pinch">0</parameter>
+		<parameter name="axisIntervalMin"/>
+		<parameter name="axisIntervalMax">0</parameter>
+	</parameter>
+	<parameter name="grabBind" type="Bind">
+		<parameter name="bindType" items="Axis,Button">0</parameter>
+		<parameter name="ButtonGesture" items="HoldWrist">0</parameter>
+		<parameter name="buttonHandRadius">0</parameter>
+		<parameter name="AxisGesture" items="Grab,Pinch">0</parameter>
+		<parameter name="axisIntervalMin"/>
+		<parameter name="axisIntervalMax">0</parameter>
+	</parameter>
+	<parameter name="teleportationBind" type="Bind">
+		<parameter name="bindType" items="Axis,Button">0</parameter>
+		<parameter name="ButtonGesture" items="HoldWrist">0</parameter>
+		<parameter name="buttonHandRadius">0</parameter>
+		<parameter name="AxisGesture" items="Grab,Pinch">0</parameter>
+		<parameter name="axisIntervalMin"/>
+		<parameter name="axisIntervalMax">0</parameter>
+	</parameter>
+	<parameter name="actionBind" type="Bind">
+		<parameter name="bindType" items="Axis,Button">0</parameter>
+		<parameter name="ButtonGesture" items="HoldWrist">0</parameter>
+		<parameter name="buttonHandRadius">0</parameter>
+		<parameter name="AxisGesture" items="Grab,Pinch">0</parameter>
+		<parameter name="axisIntervalMin"/>
+		<parameter name="axisIntervalMax">0</parameter>
+	</parameter>
+	<parameter name="additionalActionBind" type="Bind">
+		<parameter name="bindType" items="Axis,Button">0</parameter>
+		<parameter name="ButtonGesture" items="HoldWrist">0</parameter>
+		<parameter name="buttonHandRadius">0</parameter>
+		<parameter name="AxisGesture" items="Grab,Pinch">0</parameter>
+		<parameter name="axisIntervalMin"/>
+		<parameter name="axisIntervalMax">0</parameter>
+	</parameter>
+</property>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="600626753" name="openxr_glove_right_model_slim">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="ObjectMeshSkinned" id="395098796" name="vr_glove_right_slim">
+			<mesh_name>guid://825a7d832e1d0580529bdcb690a217b90e7e8d84</mesh_name>
+			<fps_visible_camera>-1</fps_visible_camera>
+			<fps_visible_shadow>30</fps_visible_shadow>
+			<fps_invisible>0</fps_invisible>
+			<anim_name>guid://4d399f4d35059529b6d28e56d754dbb53722bb13</anim_name>
+			<speed>30</speed>
+			<surface name="blinn1" intersection="1" material="9a3499fc68258c9a44bf227ba227ceca18a9e418"/>
+			<transform>1 1.6703743e-22 3.8213709e-15 0.0 3.3407487e-22 1 -8.7422777e-08 0.0 -3.8213709e-15 8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		</node>
+	</node>
+</nodes>

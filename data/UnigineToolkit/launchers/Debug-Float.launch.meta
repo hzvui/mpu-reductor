@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c7db4e3ea029cf4c64fd0bb5367d2c14900383ad</guid>
+	<type>launch_settings</type>
+	<hash>eacaea0c</hash>
+	<runtimes>
+		<runtime id="c7db4e3ea029cf4c64fd0bb5367d2c14900383ad" name="Debug-Float.launch" link="0"/>
+	</runtimes>
+</asset>

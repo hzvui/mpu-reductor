@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>28e91436df1ca1e68e1efd87cd4624288e8a7679</guid>
+	<type>material_graph</type>
+	<hash>6252aaa6</hash>
+	<runtimes>
+		<runtime id="28e91436df1ca1e68e1efd87cd4624288e8a7679" name="mat5.mgraph" link="0"/>
+		<runtime id="6fa9c05842663449f5ac6811f3c258c0ecc3db13" name="mat5" link="1" type="5"/>
+	</runtimes>
+</asset>

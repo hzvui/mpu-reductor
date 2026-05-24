@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>ba55efa8faa1ec00c549f510e9c7b9c3ea4c6d71</guid>
+	<type>component</type>
+	<hash>9974d156</hash>
+	<runtimes>
+		<runtime id="ba55efa8faa1ec00c549f510e9c7b9c3ea4c6d71" name="Indicators.cs" link="0"/>
+	</runtimes>
+</asset>

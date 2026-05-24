@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>1a914610540f70f5c7f1612a28d8511750320139</guid>
+	<type>property</type>
+	<hash>323eb314</hash>
+	<runtimes>
+		<runtime id="1a914610540f70f5c7f1612a28d8511750320139" name="UI_Label" link="0" type="4"/>
+	</runtimes>
+</asset>

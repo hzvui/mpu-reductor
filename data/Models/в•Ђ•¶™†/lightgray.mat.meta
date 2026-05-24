@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>0b98381afe452d5a65e347b4935c69245a06e796</guid>
+	<type>material</type>
+	<hash>8ba0163</hash>
+	<runtimes>
+		<runtime id="0b98381afe452d5a65e347b4935c69245a06e796" name="lightgray" link="0" type="5"/>
+	</runtimes>
+	<parameters>
+		<parameter type="bool" name="unchanged">1</parameter>
+	</parameters>
+</asset>

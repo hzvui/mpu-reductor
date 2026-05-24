@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="BasestationController" guid="99391be57ecf9c00a121df5fba6e253238bac2e9" parent="5a15dc4c08bd6b3b9f89e75ee0cd2725370fae40" editable="0">
+	<parameter name="velocityBufferSize" type="int" title="Velocity Buffer Size" group="VR Controller" min="1" max="20">4</parameter>
+	<parameter name="device" type="switch" title="Device" group="VR Controller" items="LEFT_CONTROLLER,RIGHT_CONTROLLER,HMD,BASESTATION_0,BASESTATION_1,BASESTATION_2,BASESTATION_3,GENERIC_TRACKER_0,GENERIC_TRACKER_1,GENERIC_TRACKER_2,GENERIC_TRACKER_3,TREADMILL,PC_HEAD,PC_HAND">0</parameter>
+</property>

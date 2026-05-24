@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="Click" guid="4de6e7517aa0258fb9fdb88c1b0fe5800daca441" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<parameter name="distance" type="float">100</parameter>
+	<parameter name="mask" type="mask" flags="intersection">1</parameter>
+</property>

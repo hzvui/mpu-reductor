@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e7529a86a0aa44d22c6abd9d8fcd15a53e033d4b</guid>
+	<type>material</type>
+	<hash>9506a2c2</hash>
+	<runtimes>
+		<runtime id="e7529a86a0aa44d22c6abd9d8fcd15a53e033d4b" name="matred" link="0" type="5"/>
+	</runtimes>
+	<parameters>
+		<parameter type="bool" name="unchanged">1</parameter>
+	</parameters>
+</asset>

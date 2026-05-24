@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e1e7938ae1c68c943aefa4eb9d9d07b0151379fd</guid>
+	<type>material_graph</type>
+	<hash>7a60e66b</hash>
+	<runtimes>
+		<runtime id="e1e7938ae1c68c943aefa4eb9d9d07b0151379fd" name="gum.mgraph" link="0"/>
+		<runtime id="3f4367ccd5c9a824258f5615e899c5839b5a9d37" name="gum" link="1" type="5"/>
+	</runtimes>
+</asset>

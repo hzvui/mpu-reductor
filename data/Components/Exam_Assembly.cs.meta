@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>76e62199198b0ec2dedaed45d0831451dab70314</guid>
+	<type>component</type>
+	<hash>1596bb0b</hash>
+	<runtimes>
+		<runtime id="76e62199198b0ec2dedaed45d0831451dab70314" name="Exam_Assembly.cs" link="0"/>
+		<runtime id="81d74dcf2a4e6e0cf594249be25b54ec0e7d6612" name="Exam_Assembly.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

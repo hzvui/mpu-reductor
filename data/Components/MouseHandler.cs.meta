@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>b4e45a37f0490f77512dd7d19c63c9aaac40f86f</guid>
+	<type>component</type>
+	<hash>f590e221</hash>
+	<runtimes>
+		<runtime id="b4e45a37f0490f77512dd7d19c63c9aaac40f86f" name="MouseHandler.cs" link="0"/>
+		<runtime id="b08d58bddeed6d5acd805747790b24c898fe8675" name="MouseHandler.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

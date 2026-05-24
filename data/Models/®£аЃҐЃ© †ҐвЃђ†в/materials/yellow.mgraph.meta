@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>1d50dd8b807b45d61ba96a93b8c1602143cf9bb0</guid>
+	<type>material_graph</type>
+	<hash>df222835</hash>
+	<runtimes>
+		<runtime id="1d50dd8b807b45d61ba96a93b8c1602143cf9bb0" name="yellow.mgraph" link="0"/>
+		<runtime id="24afffb570709ac1f60833fdd146669c85d13062" name="yellow" link="1" type="5"/>
+	</runtimes>
+</asset>

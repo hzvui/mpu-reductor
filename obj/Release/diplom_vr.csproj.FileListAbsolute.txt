@@ -1,0 +1,72 @@
+D:\UNIGINE\diplom_vr\bin\diplom_vr_x64.exe
+D:\UNIGINE\diplom_vr\bin\diplom_vr_x64.deps.json
+D:\UNIGINE\diplom_vr\bin\diplom_vr_x64.runtimeconfig.json
+D:\UNIGINE\diplom_vr\bin\diplom_vr_x64.dll
+D:\UNIGINE\diplom_vr\bin\diplom_vr_x64.pdb
+D:\UNIGINE\diplom_vr\bin\UnigineSharp_x64.pdb
+D:\UNIGINE\diplom_vr\bin\UnigineSharp_x64.xml
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.csproj.AssemblyReference.cache
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.AssemblyInfoInputs.cache
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.AssemblyInfo.cs
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.csproj.CoreCompileInputs.cache
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.csproj.Up2Date
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr_x64.dll
+D:\UNIGINE\diplom_vr\obj\Release\refint\diplom_vr_x64.dll
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr_x64.pdb
+D:\UNIGINE\diplom_vr\obj\Release\diplom_vr.genruntimeconfig.cache
+D:\UNIGINE\diplom_vr\obj\Release\ref\diplom_vr_x64.dll
+D:\Projects Unigine\diplom_vr\bin\diplom_vr_x64.exe
+D:\Projects Unigine\diplom_vr\bin\diplom_vr_x64.deps.json
+D:\Projects Unigine\diplom_vr\bin\diplom_vr_x64.runtimeconfig.json
+D:\Projects Unigine\diplom_vr\bin\diplom_vr_x64.dll
+D:\Projects Unigine\diplom_vr\bin\diplom_vr_x64.pdb
+D:\Projects Unigine\diplom_vr\bin\UnigineSharp_x64.pdb
+D:\Projects Unigine\diplom_vr\bin\UnigineSharp_x64.xml
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.csproj.AssemblyReference.cache
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.AssemblyInfoInputs.cache
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.AssemblyInfo.cs
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.csproj.CoreCompileInputs.cache
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.csproj.Up2Date
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr_x64.dll
+D:\Projects Unigine\diplom_vr\obj\Release\refint\diplom_vr_x64.dll
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr_x64.pdb
+D:\Projects Unigine\diplom_vr\obj\Release\diplom_vr.genruntimeconfig.cache
+D:\Projects Unigine\diplom_vr\obj\Release\ref\diplom_vr_x64.dll
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\diplom_vr_x64.exe
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\diplom_vr_x64.deps.json
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\diplom_vr_x64.runtimeconfig.json
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\diplom_vr_x64.dll
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\diplom_vr_x64.pdb
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\UnigineSharp_x64.pdb
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\bin\UnigineSharp_x64.xml
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.AssemblyInfo.cs
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.csproj.Up2Date
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr_x64.dll
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\refint\diplom_vr_x64.dll
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr_x64.pdb
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\diplom_vr.genruntimeconfig.cache
+C:\Users\User\Desktop\19 12 2025 maxim\diplom_vr\obj\Release\ref\diplom_vr_x64.dll
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\diplom_vr_x64.exe
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\diplom_vr_x64.deps.json
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\diplom_vr_x64.runtimeconfig.json
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\diplom_vr_x64.dll
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\diplom_vr_x64.pdb
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\UnigineSharp_x64.pdb
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\bin\UnigineSharp_x64.xml
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.AssemblyInfo.cs
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.csproj.Up2Date
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr_x64.dll
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\refint\diplom_vr_x64.dll
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr_x64.pdb
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\diplom_vr.genruntimeconfig.cache
+C:\Users\User\Desktop\Макс\2026 12 01 ВСЕ ГОТОВО ДЛЯ КП diplom_vr\diplom_vr\obj\Release\ref\diplom_vr_x64.dll

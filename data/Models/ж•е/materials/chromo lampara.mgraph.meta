@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>d754905eb1eb9ecadd3ce7cfe4146336edcf6b01</guid>
+	<type>material_graph</type>
+	<hash>e0f99993</hash>
+	<runtimes>
+		<runtime id="d754905eb1eb9ecadd3ce7cfe4146336edcf6b01" name="chromo lampara.mgraph" link="0"/>
+		<runtime id="54bcc8c0aeb1152155714b996224b96e4eea28db" name="chromo lampara" link="1" type="5"/>
+	</runtimes>
+</asset>

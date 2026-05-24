@@ -1,0 +1,109 @@
+{
+    "binary": "Release",
+    "config": "Release",
+    "delete_unused": false,
+    "exclude_dirs": [
+        "configs/"
+    ],
+    "exclude_extensions": [
+        "cache",
+        "gpu_cache",
+        "exe",
+        "bat",
+        "sh",
+        "ung",
+        "zip",
+        "db",
+        "render"
+    ],
+    "exclude_files": [
+    ],
+    "full_screen": "Enabled",
+    "launcher": "BinaryFile",
+    "main_debug": "D:/UNIGINE/diplom_vr/bin/diplom_vr_x64d.exe",
+    "main_dev": "D:/UNIGINE/diplom_vr/bin/diplom_vr_x64.exe",
+    "main_release": "D:/UNIGINE/diplom_vr/bin/diplom_vr_x64.exe",
+    "name": "Reductor_build",
+    "os": "Windows",
+    "pack_enabled": false,
+    "path": "C:/Users/user/Documents/",
+    "precision": "Float",
+    "precompile": true,
+    "resolutions": [
+        "1920;1080;16;9",
+        "1920;1200;16;10",
+        "1024;768;4;3",
+        "1280;960;4;3",
+        "1600;1200;4;3",
+        "2048;1536;4;3",
+        "2560;2048;5;4",
+        "2560;1080;21;9",
+        "3440;1440;21;9"
+    ],
+    "rules": [
+        {
+            "from": "",
+            "to": ""
+        }
+    ],
+    "selected_res": 0,
+    "vapi": "Auto",
+    "vdebug": "Disabled",
+    "vrmodes": [
+        "OpenVR",
+        "OpenXR"
+    ],
+    "wildcards": [
+        {
+            "pattern": "*.cs",
+            "primary": true,
+            "source": false
+        },
+        {
+            "pattern": "*.h",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.path",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.physics",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.prop",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.render",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.sound",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.track",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.usc",
+            "primary": false,
+            "source": true
+        },
+        {
+            "pattern": "*.world",
+            "primary": false,
+            "source": true
+        }
+    ],
+    "world": "4f132ee3371a4b5533a2300b300c528e648a845b"
+}

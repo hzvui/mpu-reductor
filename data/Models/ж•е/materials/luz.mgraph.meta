@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c22685b611b60f874fd71d07ec2ce297a1ecd1f9</guid>
+	<type>material_graph</type>
+	<hash>f7c3d6bb</hash>
+	<runtimes>
+		<runtime id="c22685b611b60f874fd71d07ec2ce297a1ecd1f9" name="luz.mgraph" link="0"/>
+		<runtime id="54c98dd870c4dab0cc0a93916ace617195944293" name="luz" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>bace8e51b0f0e763d25274c2cf6f382051230058</guid>
+	<type>component</type>
+	<hash>114c2ad7</hash>
+	<runtimes>
+		<runtime id="bace8e51b0f0e763d25274c2cf6f382051230058" name="TabledDisplay.cs" link="0"/>
+		<runtime id="1b2e4ff31b40c23d2cde0f856bae72a6ed6f3dd4" name="TabletDisplay.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

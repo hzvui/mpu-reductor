@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>73a23f66f1c198c30b5da27784ef2847e5ed1ae9</guid>
+	<type>material_graph</type>
+	<hash>7b82fab9</hash>
+	<runtimes>
+		<runtime id="73a23f66f1c198c30b5da27784ef2847e5ed1ae9" name="madwood.mgraph" link="0"/>
+		<runtime id="e4317f0839e7ba2b5b36b681e887c7a7187aa903" name="madwood" link="1" type="5"/>
+	</runtimes>
+</asset>

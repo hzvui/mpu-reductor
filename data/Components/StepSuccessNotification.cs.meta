@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>69a52c005d981c3f29a12abed50a8f4d9a9bd4e6</guid>
+	<type>component</type>
+	<hash>34411e94</hash>
+	<runtimes>
+		<runtime id="69a52c005d981c3f29a12abed50a8f4d9a9bd4e6" name="StepSuccessNotification.cs" link="0"/>
+		<runtime id="7a1d9c5e4f2b6a8d1e3c9b7f4a6d2c8e1f5b7a9c" name="StepSuccessNotification.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

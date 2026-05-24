@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9a6c3ce01a0fbdd48cab7e803043eaf596021f98</guid>
+	<type>component</type>
+	<hash>51debffa</hash>
+	<runtimes>
+		<runtime id="9a6c3ce01a0fbdd48cab7e803043eaf596021f98" name="AssemblyGuide.cs" link="0"/>
+		<runtime id="29b31f7e73aeef3de90f401e9f0e44f33e490cf6" name="AssemblyGuide.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

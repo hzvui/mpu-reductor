@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="PCWorldSelectionMenu" guid="2f4fbb4a0e6c0ac3596f1dff7b9de92661a85938" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<parameter name="uiPath" type="file" filter=".ui">Components/pc_world_selection_menu.ui</parameter>
+	<parameter name="sandboxWorldName" type="string">learning</parameter>
+	<parameter name="trainingWorldName" type="string">diplom_vr</parameter>
+	<parameter name="examWorldName" type="string">exam</parameter>
+	<parameter name="panelWidth" type="int">664</parameter>
+	<parameter name="panelHeight" type="int">928</parameter>
+	<parameter name="buttonWidth" type="int">428</parameter>
+	<parameter name="buttonHeight" type="int">116</parameter>
+	<parameter name="gearWidth" type="int">180</parameter>
+	<parameter name="gearHeight" type="int">140</parameter>
+	<parameter name="titleTop" type="int">78</parameter>
+	<parameter name="firstButtonTop" type="int">196</parameter>
+	<parameter name="buttonSpacing" type="int">194</parameter>
+	<parameter name="gearTop" type="int">734</parameter>
+	<parameter name="titleHeight" type="int">72</parameter>
+</property>

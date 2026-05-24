@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="61eb935bced687d32aa6de2aa176bd5e58d954a2" base_material="4dfec30f491f753f6e89094db6d3d695e89f9d6f">
+	<state name="transparent_opacity_depth">1</state>
+	<state name="transparent_velocity">1</state>
+	<state name="transparent_material_mask">1</state>
+	<state name="detail_mask">1</state>
+	<state name="detail_mapping">3</state>
+	<state name="detail_mask_mapping">5</state>
+	<texture name="albedo">guid://5dc4bf6c8e18ade227f2c397ca5a2ef9e256af6f</texture>
+	<texture name="shading">guid://3c4b341074a8fa12384bd2790cb01753e7c9a1f8</texture>
+	<texture name="normal">guid://7fd02afa6aae1c117243a2ad27b6e5f10849cb05</texture>
+	<texture name="detail_mask">guid://05e91fe9ba31c6dc354ebb8280addf2f3a344c36</texture>
+	<texture name="ambient_occlusion">guid://8901ff8bfea828e0a1ce9b37ad99e902b7a5034e</texture>
+	<parameter name="material_mask" expression="0">0</parameter>
+	<parameter name="specular" expression="0">0.42899999</parameter>
+	<parameter name="detail_albedo_color" expression="0">1 0.972549081 0.937254965 1</parameter>
+	<parameter name="detail_roughness" expression="0">0.800000012</parameter>
+	<parameter name="detail_albedo_color_visible" expression="0">0.0700000003</parameter>
+	<parameter name="detail_mask_uv_transform" expression="0">0.300000012 0.300000012 0 0</parameter>
+</material>

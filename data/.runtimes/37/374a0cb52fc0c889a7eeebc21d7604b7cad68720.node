@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="329859910" name="бвЃЂ">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="PlayerDummy" id="1051410925" name="Camera">
+			<fov>39.5977516</fov>
+			<znear>10</znear>
+			<oblique_frustum_plane>0 0 -1 0</oblique_frustum_plane>
+			<is_oblique_frustum>0</is_oblique_frustum>
+			<is_main>0</is_main>
+			<is_listener>1</is_listener>
+			<controlled>1</controlled>
+			<transform>32.401356 -30.542074 89.539574 0.0 -68.592072 -72.767624 1.9654268e-05 0.0 65.155815 -61.417053 -44.527138 0.0 -7.3588924 6.9257908 4.9583092 1.0</transform>
+		</node>
+		<node type="LightOmni" id="394967656" name="Light">
+			<attenuation_distance>10000</attenuation_distance>
+			<near_attenuation_distance>0</near_attenuation_distance>
+			<near_attenuation_gradient_length>0</near_attenuation_gradient_length>
+			<shadow_near_clipping_distance>0.00999999978</shadow_near_clipping_distance>
+			<shape>2 1 0.200000003</shape>
+			<shape_type>0</shape_type>
+			<texture replace="9550b773a99af08b93d635d42de15eea4b8a8609"/>
+			<intensity>1000</intensity>
+			<shadow_bias>1</shadow_bias>
+			<mode>0</mode>
+			<shadow_filter_mode>-1</shadow_filter_mode>
+			<shadow_filter>1</shadow_filter>
+			<shadow_penumbra_mode>-1</shadow_penumbra_mode>
+			<shadow_penumbra>0</shadow_penumbra>
+			<shadow_screen_space>0</shadow_screen_space>
+			<shadow_screen_space_num_rays>2</shadow_screen_space_num_rays>
+			<shadow_screen_space_num_steps>6</shadow_screen_space_num_steps>
+			<shadow_screen_space_noise_ray>0.150000006</shadow_screen_space_noise_ray>
+			<shadow_screen_space_noise_step>0.150000006</shadow_screen_space_noise_step>
+			<shadow_screen_space_step_size_near_distance>0</shadow_screen_space_step_size_near_distance>
+			<shadow_screen_space_step_size_far_distance>500</shadow_screen_space_step_size_far_distance>
+			<shadow_screen_space_step_size_near>2</shadow_screen_space_step_size_near>
+			<shadow_screen_space_step_size_far>30</shadow_screen_space_step_size_far>
+			<shadow_screen_space_threshold_near_distance>0</shadow_screen_space_threshold_near_distance>
+			<shadow_screen_space_threshold_far_distance>200</shadow_screen_space_threshold_far_distance>
+			<shadow_screen_space_threshold_near>3</shadow_screen_space_threshold_near>
+			<shadow_screen_space_threshold_far>0.5</shadow_screen_space_threshold_far>
+			<shadow_color_texture_mode>1</shadow_color_texture_mode>
+			<shadow_screen_space_softness>0.200000003</shadow_screen_space_softness>
+			<shadow_screen_space_translucent_depth_perspective_compensation>0.25</shadow_screen_space_translucent_depth_perspective_compensation>
+			<baked_depth_texture replace="83a521b97a96ed85b8b85d34f60d90571b624cd2"/>
+			<lens_flare_enabled>0</lens_flare_enabled>
+			<lens_flare_texture>core/textures/lens_flares_default.texture</lens_flare_texture>
+			<lens_flare_intensity>1</lens_flare_intensity>
+			<lens_flare_occlusion_fade>1</lens_flare_occlusion_fade>
+			<lens_flare_occlusion_fade_border>0.200000003</lens_flare_occlusion_fade_border>
+			<lens_flare_position_offset>0 0 0</lens_flare_position_offset>
+			<lens_flare_use_light_color>0</lens_flare_use_light_color>
+			<transform>-29.086479 95.51712 5.5189066 0.0 -77.110085 -19.988346 -60.452473 0.0 -56.639317 -21.839127 79.467224 0.0 -4.0762453 -1.0054541 5.9038625 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="1760025255" name="Sketchfab_model">
+			<transform>100 1.7484557e-05 1.3200474e-12 0.0 1.7484557e-05 -100.00002 -1.5099583e-05 0.0 -1.3200474e-12 1.5099583e-05 -100.00002 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="1268946906" name="329f635c1df04b87881af10e3abefcf5.fbx">
+				<transform>0.0254 2.2205391e-09 2.2205389e-09 0.0 2.2205391e-09 -7.1661024e-09 -0.025400003 0.0 -2.2205391e-09 0.025400003 -7.1661024e-09 0.0 0 0 0 1.0</transform>
+				<node type="NodeDummy" id="813401457" name="RootNode">
+					<transform>1.0000001 2.1316282e-14 -1.09268e-14 0.0 1.4210855e-14 1 0 0.0 -1.0926799e-14 -3.5527137e-15 1 0.0 0 0 0 1.0</transform>
+					<node type="NodeDummy" id="1911078940" name="Metal">
+						<transform>1.5031004 1.3140527e-07 -1.3140522e-07 0.0 1.3140522e-07 -4.2406967e-07 1.5031005 0.0 1.314052e-07 -1.5031005 -4.2406967e-07 0.0 -1.4901164e-10 5.8206364e-13 -2.5443248e-20 1.0</transform>
+						<node type="NodeDummy" id="76012747" name="Object_4">
+							<transform>0.99999994 -1.421086e-14 0 0.0 -5.8804936e-21 0.99999994 2.8421709e-14 0.0 5.0821977e-21 -2.8421709e-14 0.99999994 0.0 0.4721553 -0.20076659 -0.41409436 1.0</transform>
+							<node type="ObjectMeshStatic" id="690031534" immovable="1" name="Metal_WorkTable_Metal_M_0">
+								<mesh_name>guid://d346386996f1d11d8d1288201a11b7bb354a8fff</mesh_name>
+								<surface name="WorkTable_Metal_M" intersection="1" material="649f7e57e6a89c32a0823f4c4c16a38ff930ed9a"/>
+								<transform>0.99999994 -1.421086e-14 1.6940659e-21 0.0 1.4210849e-14 0.99999988 1.4210855e-14 0.0 1.6940659e-21 -1.4210855e-14 0.99999988 0.0 -2.9802322e-08 1.3628757e-08 0 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="566353717" name="Table">
+						<transform>1.5031004 1.3140527e-07 -1.3140522e-07 0.0 1.3140522e-07 -4.2406967e-07 1.5031005 0.0 1.314052e-07 -1.5031005 -4.2406967e-07 0.0 -2.6054019e-17 2.9802324e-10 -1.3027011e-17 1.0</transform>
+						<node type="NodeDummy" id="2120443664" name="Object_7">
+							<transform>0.99999994 -1.421086e-14 0 0.0 -5.8804936e-21 0.99999994 2.8421709e-14 0.0 5.0821977e-21 -2.8421709e-14 0.99999994 0.0 0.0036352905 0.014829244 -0.15212041 1.0</transform>
+							<node type="ObjectMeshStatic" id="1394315055" immovable="1" name="Wood_WorkTable_Wood_M_0">
+								<mesh_name>guid://afd14eef9973dc45f1d88ac424af387fb67edd52</mesh_name>
+								<surface name="Material.001" intersection="1" material="bc7e3483f5cae80f99183468b1a90c661992ead6"/>
+								<transform>0.99999994 -1.421086e-14 1.6940659e-21 0.0 1.4210849e-14 0.99999988 1.4210855e-14 0.0 1.6940659e-21 -1.4210855e-14 0.99999988 0.0 0 -2.4246205e-10 -1.4901161e-08 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+</nodes>

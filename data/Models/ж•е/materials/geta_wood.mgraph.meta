@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>f9606432ce1ea8f1148eedb39e3fbbdf26ea0d05</guid>
+	<type>material_graph</type>
+	<hash>4f13404b</hash>
+	<runtimes>
+		<runtime id="f9606432ce1ea8f1148eedb39e3fbbdf26ea0d05" name="geta_wood.mgraph" link="0"/>
+		<runtime id="7712d8b4f6edc1584b6fbc1dd1b36b0a60988d7f" name="geta_wood" link="1" type="5"/>
+	</runtimes>
+</asset>

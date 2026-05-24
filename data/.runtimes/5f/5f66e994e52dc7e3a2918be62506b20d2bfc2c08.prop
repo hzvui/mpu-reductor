@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRHandController" guid="5f66e994e52dc7e3a2918be62506b20d2bfc2c08" parent="7bb0bf379cf7932a38be2881d6d367ec869f425b" editable="0">
+	<parameter name="velocityBufferSize" type="int" title="Velocity Buffer Size" group="VR Controller" min="1" max="20">4</parameter>
+	<parameter name="handPositionOffset" type="vec3" title="Hand Position Offset" group="Hand Controller">0.00700000022 -0.0179999992 0.0179999992</parameter>
+	<parameter name="handRotationOffset" type="vec3" title="Hand Rotation Offset" group="Hand Controller">-33 0 0</parameter>
+	<parameter name="showHandTransform" type="toggle" title="Show Hand Transform" group="Hand Controller">0</parameter>
+	<parameter name="openXrDefaultControllerAdditionalTranslation" type="vec3" group="VR Hand Controller">0 0 0</parameter>
+	<parameter name="openXrDefaultControllerAdditionalRotation" type="vec3" group="VR Hand Controller">0 0 0</parameter>
+	<parameter name="openVrDefaultControllerAdditionalTranslation" type="vec3" group="VR Hand Controller">0 0 0</parameter>
+	<parameter name="openVrDefaultControllerAdditionalRotation" type="vec3" group="VR Hand Controller">0 0 0</parameter>
+	<parameter name="varjoDefaultControllerAdditionalTranslation" type="vec3" group="VR Hand Controller">0 0 0</parameter>
+	<parameter name="varjoDefaultControllerAdditionalRotation" type="vec3" group="VR Hand Controller">0 0 0</parameter>
+	<parameter name="defaultControllerObject" type="node" group="VR Hand Controller" filter="Object"/>
+	<parameter name="device" type="switch" title="Device" group="VR Controller" items="LEFT_CONTROLLER,RIGHT_CONTROLLER,HMD,BASESTATION_0,BASESTATION_1,BASESTATION_2,BASESTATION_3,GENERIC_TRACKER_0,GENERIC_TRACKER_1,GENERIC_TRACKER_2,GENERIC_TRACKER_3,TREADMILL,PC_HEAD,PC_HAND">0</parameter>
+</property>

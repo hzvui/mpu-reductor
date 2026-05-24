@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c8a6c28321d264eae57a8b0af4dfe0906803ba6c</guid>
+	<type>property</type>
+	<hash>f8640d64</hash>
+	<runtimes>
+		<runtime id="c8a6c28321d264eae57a8b0af4dfe0906803ba6c" name="UIC_ButtonSetLocalization" link="0" type="4"/>
+	</runtimes>
+</asset>

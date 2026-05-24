@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="Hud" guid="e4e9f02eefeac5fc18d0b2fbea493197e48c2644" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<parameter name="crosshairImage" type="file"/>
+	<parameter name="crosshairSize" type="int">16</parameter>
+</property>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>4073045b72cb5e73d7a3b3ba9b485fe75bb7e626</guid>
+	<type>component</type>
+	<hash>dd643e0a</hash>
+	<runtimes>
+		<runtime id="4073045b72cb5e73d7a3b3ba9b485fe75bb7e626" name="Scaling.cs" link="0"/>
+		<runtime id="6ac197414916b2a76b5a6548d2a99250c5ca99d4" name="Scaling.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

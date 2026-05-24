@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e568544a7d9770eb4975e896e4e233bc789f89a5</guid>
+	<type>material</type>
+	<hash>cef27c</hash>
+	<runtimes>
+		<runtime id="e568544a7d9770eb4975e896e4e233bc789f89a5" name="ui_rounded_rectangle_selection" link="0" type="5"/>
+	</runtimes>
+</asset>

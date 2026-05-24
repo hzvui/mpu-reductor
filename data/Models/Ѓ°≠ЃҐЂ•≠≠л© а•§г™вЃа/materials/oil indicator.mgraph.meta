@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>77fa05326c2862eefcd502fa07aba760f665fd37</guid>
+	<type>material_graph</type>
+	<hash>15316b66</hash>
+	<runtimes>
+		<runtime id="77fa05326c2862eefcd502fa07aba760f665fd37" name="oil indicator.mgraph" link="0"/>
+		<runtime id="aa1a23fa84516ad7af2e93cd983e8eb2e5ff9b2d" name="oil indicator" link="1" type="5"/>
+	</runtimes>
+</asset>

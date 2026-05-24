@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>a0806c1876a18437bd5906d12d6ebd6bb2491fd3</guid>
+	<type>material_graph</type>
+	<hash>1b9dd18e</hash>
+	<runtimes>
+		<runtime id="a0806c1876a18437bd5906d12d6ebd6bb2491fd3" name="khaki_green.mgraph" link="0"/>
+		<runtime id="880a770aab147026a41bde6ba2b2aa192c2dff7d" name="khaki_green" link="1" type="5"/>
+	</runtimes>
+</asset>

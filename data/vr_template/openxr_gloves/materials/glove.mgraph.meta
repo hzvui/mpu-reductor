@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e87e072226c54162d6e72d1be4c9be5a93e179ff</guid>
+	<type>material_graph</type>
+	<hash>0e2c34b</hash>
+	<runtimes>
+		<runtime id="e87e072226c54162d6e72d1be4c9be5a93e179ff" name="glove.mgraph" link="0"/>
+		<runtime id="81fa4c26ad479c55583e4cb31d7a5dd8a418832f" name="glove" link="1" type="5"/>
+	</runtimes>
+</asset>

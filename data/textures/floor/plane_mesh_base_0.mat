@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="38c858cefe2f1867b21f75ac61574ac2bbaf567e" base_material="f53eff5b244d57712bda22d52463fa6fafc43715">
+	<texture name="albedo">guid://e7bdb02faff8b41b11a78d84ddc9519904b0d28f</texture>
+	<parameter name="metalness" expression="0">0.847360015</parameter>
+	<parameter name="roughness" expression="0">0.705259979</parameter>
+</material>

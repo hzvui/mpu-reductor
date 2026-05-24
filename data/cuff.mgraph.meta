@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>f0058bb6c04ab1fb9c6a59a240e394911c666079</guid>
+	<type>material_graph</type>
+	<hash>6da17baf</hash>
+	<runtimes>
+		<runtime id="f0058bb6c04ab1fb9c6a59a240e394911c666079" name="cuff.mgraph" link="0"/>
+		<runtime id="25d403d8a79a840873967ba4b7273f92cb095513" name="cuff" link="1" type="5"/>
+	</runtimes>
+</asset>

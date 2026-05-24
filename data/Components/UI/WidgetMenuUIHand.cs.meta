@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>bd3b3c50fb3de9896da84df3bdc0acfb5ee5cb3b</guid>
+	<type>component</type>
+	<hash>6e10710c</hash>
+	<runtimes>
+		<runtime id="bd3b3c50fb3de9896da84df3bdc0acfb5ee5cb3b" name="WidgetMenuUIHand.cs" link="0"/>
+		<runtime id="06955d6ec70bcf22a58e9d195db513f1bfa41661" name="WidgetMenuUIHand.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

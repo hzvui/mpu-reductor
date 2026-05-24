@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>ef920340a2fba25ab3d40843fbd4691b008b2c13</guid>
+	<type>material_graph</type>
+	<hash>b067f916</hash>
+	<runtimes>
+		<runtime id="ef920340a2fba25ab3d40843fbd4691b008b2c13" name="bloktormozcolor.mgraph" link="0"/>
+		<runtime id="f98b1272bb395e725ab8392da5839aad002f15bd" name="bloktormozcolor" link="1" type="5"/>
+	</runtimes>
+</asset>

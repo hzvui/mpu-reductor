@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>bc127e9f45e2e22dcd16b5b192fe003497a77deb</guid>
+	<type>launch_settings</type>
+	<hash>2b88e6cc</hash>
+	<runtimes>
+		<runtime id="bc127e9f45e2e22dcd16b5b192fe003497a77deb" name="Release-Float.launch" link="0"/>
+	</runtimes>
+</asset>

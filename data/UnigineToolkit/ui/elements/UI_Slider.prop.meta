@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>db7098052827b16790dd0086559222e73aa8d85b</guid>
+	<type>property</type>
+	<hash>953dda8c</hash>
+	<runtimes>
+		<runtime id="db7098052827b16790dd0086559222e73aa8d85b" name="UI_Slider" link="0" type="4"/>
+	</runtimes>
+</asset>

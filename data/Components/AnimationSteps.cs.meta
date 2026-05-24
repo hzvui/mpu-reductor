@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>f99f54619c576f854482051a088f856e18c1920e</guid>
+	<type>component</type>
+	<hash>9dfbf936</hash>
+	<runtimes>
+		<runtime id="f99f54619c576f854482051a088f856e18c1920e" name="AnimationSteps.cs" link="0"/>
+		<runtime id="dcb58ec642dc9f18152a45bbe036eae83c21b2be" name="AnimationSteps.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e103e18e62402b48fa57eabfc7cab474eae32d71</guid>
+	<type>material_graph</type>
+	<hash>bf5049cf</hash>
+	<runtimes>
+		<runtime id="e103e18e62402b48fa57eabfc7cab474eae32d71" name="laterales.mgraph" link="0"/>
+		<runtime id="28fb1d7020fd1903a813280983b15d9b1355c4cb" name="laterales" link="1" type="5"/>
+	</runtimes>
+</asset>

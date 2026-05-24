@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>bbb1a63868272e8f17a3555b0e75647f90ddb52b</guid>
+	<type>material_graph</type>
+	<hash>e5394851</hash>
+	<runtimes>
+		<runtime id="bbb1a63868272e8f17a3555b0e75647f90ddb52b" name="braun.mgraph" link="0"/>
+		<runtime id="23fffe2a52b62eb171e69c05ceb02bdf15303695" name="braun" link="1" type="5"/>
+	</runtimes>
+</asset>

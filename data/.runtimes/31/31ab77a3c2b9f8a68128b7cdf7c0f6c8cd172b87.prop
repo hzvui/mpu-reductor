@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRHandShapeInteraction" guid="31ab77a3c2b9f8a68128b7cdf7c0f6c8cd172b87" parent="841c0b473848cffa6a691f118ecf4d3ca097c76b" editable="0">
+	<parameter name="showInteractTrigger" type="toggle" title="Show Interact Trigger" group="VR Hand Shape Interaction">0</parameter>
+	<parameter name="useThisNodeAsObject" type="toggle" group="VR Hand Shape Interaction">1</parameter>
+	<parameter name="contactObject" type="node" group="VR Hand Shape Interaction" useThisNodeAsObject="0" filter="Object"/>
+</property>

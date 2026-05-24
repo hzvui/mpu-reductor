@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>52d4f790f0e325ab11789b873e6e9b718eebdfe1</guid>
+	<type>material</type>
+	<hash>619dc97d</hash>
+	<runtimes>
+		<runtime id="52d4f790f0e325ab11789b873e6e9b718eebdfe1" name="ui_rounded_rectangle_tooltip" link="0" type="5"/>
+	</runtimes>
+</asset>

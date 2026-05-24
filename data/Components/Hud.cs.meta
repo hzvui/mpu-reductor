@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>4ca71d1047631da9c4cf62a5c9c7e91d0075dc16</guid>
+	<type>component</type>
+	<hash>453bc455</hash>
+	<runtimes>
+		<runtime id="4ca71d1047631da9c4cf62a5c9c7e91d0075dc16" name="Hud.cs" link="0"/>
+		<runtime id="e4e9f02eefeac5fc18d0b2fbea493197e48c2644" name="Hud.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

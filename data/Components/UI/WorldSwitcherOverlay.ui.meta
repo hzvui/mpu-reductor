@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>dcd5d95274bf35fcbc2de8c846200f5911d06cf1</guid>
+	<type>file</type>
+	<hash>367ff06d</hash>
+	<runtimes>
+		<runtime id="dcd5d95274bf35fcbc2de8c846200f5911d06cf1" name="WorldSwitcherOverlay.ui" link="0"/>
+	</runtimes>
+</asset>

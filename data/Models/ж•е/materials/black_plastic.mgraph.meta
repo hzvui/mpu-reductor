@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>b260c7165a881afcb9b54de782df9a01dc7619d9</guid>
+	<type>material_graph</type>
+	<hash>1bd86b1b</hash>
+	<runtimes>
+		<runtime id="b260c7165a881afcb9b54de782df9a01dc7619d9" name="black_plastic.mgraph" link="0"/>
+		<runtime id="3c9cee38634018027b6c6f71470529e569093573" name="black_plastic" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>3135ab36438ed41438c11d499b06be22c3d6eb31</guid>
+	<type>file</type>
+	<hash>2b814e87</hash>
+	<runtimes>
+		<runtime id="3135ab36438ed41438c11d499b06be22c3d6eb31" name="pc_world_selection_menu.ui" link="0"/>
+	</runtimes>
+</asset>

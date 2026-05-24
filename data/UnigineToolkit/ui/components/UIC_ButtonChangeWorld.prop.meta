@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c42610b62d5be8c3d452f9a8c98438a424c12e72</guid>
+	<type>property</type>
+	<hash>e9a60bcd</hash>
+	<runtimes>
+		<runtime id="c42610b62d5be8c3d452f9a8c98438a424c12e72" name="UIC_ButtonChangeWorld" link="0" type="4"/>
+	</runtimes>
+</asset>

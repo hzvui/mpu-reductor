@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>817181d69c8b7d5e0d8946dfc3f53be420953803</guid>
+	<type>material_graph</type>
+	<hash>c13e1dde</hash>
+	<runtimes>
+		<runtime id="817181d69c8b7d5e0d8946dfc3f53be420953803" name="lambert3.mgraph" link="0"/>
+		<runtime id="9bee87c0c2a5dfa41dca1ff570aa708320472691" name="lambert3" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRInput" guid="21eef5e42ece47f3d44e6cb6e180fc9dbff75558" parent="c42575c19f19d42c5394419bf53d0a3e02ab2c85" editable="0">
+	<parameter name="inputName" type="string" title="Input Name" group="Name"/>
+	<parameter name="leftControllerPresets" type="array" title="Left Controller Presets" group="Input Presets" array_type="property" filter="7a92b22a4ef8bb81a95edeec681e4d5b26ae22fe" flags="internal"/>
+	<parameter name="rightControllerPresets" type="array" title="Right Controller Presets" group="Input Presets" array_type="property" filter="7a92b22a4ef8bb81a95edeec681e4d5b26ae22fe" flags="internal"/>
+	<parameter name="generalPresets" type="array" title="General Presets" group="Input Presets" array_type="property" filter="2fe33f7b69472e9e7f0d4565c09eb7802d1b44df" flags="internal"/>
+	<parameter name="enableHandTracking" type="toggle" group="Input Presets">0</parameter>
+	<parameter name="leftHandTrackingControllerPresets" type="array" group="Input Presets" enableHandTracking="1" array_type="property" filter="2e68005a926ea66677b5ca857b4ead6e17b6b113" flags="internal"/>
+	<parameter name="rightHandTrackingControllerPresets" type="array" group="Input Presets" enableHandTracking="1" array_type="property" filter="2e68005a926ea66677b5ca857b4ead6e17b6b113" flags="internal"/>
+	<parameter name="openXrVelocityDefaultRotation" type="vec3" group="Velocity Input Settings">0 0 0</parameter>
+	<parameter name="openVrVelocityDefaultRotation" type="vec3" group="Velocity Input Settings">0 0 0</parameter>
+	<parameter name="varjoVelocityDefaultRotation" type="vec3" group="Velocity Input Settings">0 0 0</parameter>
+	<parameter name="joystickPressedValue" type="float" title="Joystick Pressed Value" group="Axes Pressed Values" min="0" max="1">0.5</parameter>
+	<parameter name="nonePressedValue" type="float" title="None Pressed Value" group="Axes Pressed Values" min="0" max="1">0.5</parameter>
+	<parameter name="trackpadPressedValue" type="float" title="Trackpad Value" group="Axes Pressed Values" min="0" max="1">0.5</parameter>
+	<parameter name="triggerPressedValue" type="float" title="Trigger Pressed Value" group="Axes Pressed Values" min="0" max="1">0.5</parameter>
+	<parameter name="joystickReleaseValue" type="float" title="Joystick Release Value" group="Axes Release Values" min="0" max="1">0.5</parameter>
+	<parameter name="noneReleaseValue" type="float" title="None Release Value" group="Axes Release Values" min="0" max="1">0.5</parameter>
+	<parameter name="trackpadReleaseValue" type="float" title="Trackpad Release Value" group="Axes Release Values" min="0" max="1">0.5</parameter>
+	<parameter name="triggerReleaseValue" type="float" title="Trigger Release Value" group="Axes Release Values" min="0" max="1">0.5</parameter>
+</property>

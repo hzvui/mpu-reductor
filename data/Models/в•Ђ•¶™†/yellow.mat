@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="a9bd12e36d9b1e4d11d6a751a1070b4a5a0c766d" base_material="4dfec30f491f753f6e89094db6d3d695e89f9d6f">
+	<parameter name="albedo_color" expression="0">0.541176498 0.525490224 0.0352941193 1</parameter>
+</material>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>8b723d7a01155394764bd79b590ea5145353022d</guid>
+	<type>material_graph</type>
+	<hash>186c2224</hash>
+	<runtimes>
+		<runtime id="8b723d7a01155394764bd79b590ea5145353022d" name="rin.mgraph" link="0"/>
+		<runtime id="205f433ce826d5677b0a68453757d9eda2bcc4e7" name="rin" link="1" type="5"/>
+	</runtimes>
+</asset>

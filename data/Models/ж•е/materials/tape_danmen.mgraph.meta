@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>002410b25444ef7d5ffa84332ec68cde72615785</guid>
+	<type>material_graph</type>
+	<hash>16a14a06</hash>
+	<runtimes>
+		<runtime id="002410b25444ef7d5ffa84332ec68cde72615785" name="tape_danmen.mgraph" link="0"/>
+		<runtime id="b63d593459de9d6d3690369daa7bf30ddd1ebbff" name="tape_danmen" link="1" type="5"/>
+	</runtimes>
+</asset>

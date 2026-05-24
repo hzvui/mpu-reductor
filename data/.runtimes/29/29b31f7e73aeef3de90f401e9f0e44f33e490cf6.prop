@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="AssemblyGuide" guid="29b31f7e73aeef3de90f401e9f0e44f33e490cf6" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<struct name="AssemblyStep">
+		<parameter name="Description" type="string">Выполните действие</parameter>
+		<parameter name="SourceObject" type="node" filter="ObjectMeshStatic"/>
+		<parameter name="InitialPosition" type="vec3">0 0 0</parameter>
+		<parameter name="TargetPosition" type="vec3">0 0 0</parameter>
+		<parameter name="PositionTolerance" type="float">0.100000001</parameter>
+		<parameter name="RotationTolerance" type="float" title="Допуск по углу (рад)" min="0.01" max="1.57">0.174500003</parameter>
+		<parameter name="texturePath" type="file"/>
+		<parameter name="imageWidth" type="int" title="Ширина картинки шага" group="Изображение шага">400</parameter>
+		<parameter name="imageHeight" type="int" title="Высота картинки шага" group="Изображение шага">425</parameter>
+		<parameter name="isKran" type="toggle" title="Установка с помощью крана" group="VR Object Switch">0</parameter>
+		<parameter name="CraneModel" type="node" title="Магнитный кран" group="VR Object Switch" isKran="1"/>
+		<parameter name="buttonUp" type="node" title="поднять кран" group="VR Object Switch" isKran="1"/>
+		<parameter name="buttonDown" type="node" title="опустить кран" group="VR Object Switch" isKran="1"/>
+		<parameter name="ThresholdZ" type="float" title="изначальное положение кнопки" group="VR Object Switch" isKran="1">0.610000014</parameter>
+		<parameter name="canBeSkipped" type="toggle" title="Пропуск шага" group="Skip Step">0</parameter>
+		<parameter name="skipToStepIndex" type="int" title="Перейти к шагу" group="Skip Step" min="0" max="100" canBeSkipped="1">0</parameter>
+	</struct>
+	<struct name="InfoWindow">
+		<parameter name="windowNodeReference" type="node" filter="NodeReference"/>
+		<parameter name="InstructionPosX" type="int">0</parameter>
+		<parameter name="InstructionPosY" type="int">5</parameter>
+		<parameter name="InstructionWidth" type="int" title="Ширина картинки по умолчанию">367</parameter>
+		<parameter name="InstructionHeight" type="int" title="Высота картинки по умолчанию">425</parameter>
+		<parameter name="DefaultInstructionImagePath" type="file"/>
+	</struct>
+	<struct name="TabletDisplay">
+		<parameter name="tabletMesh" type="node" filter="ObjectGui"/>
+	</struct>
+	<parameter name="Steps" type="array" array_type="AssemblyStep"/>
+	<parameter name="InfoWindowComponent" type="property" filter="ff417f460334bb8669f9667b3cb46a062f054e8b" flags="internal"/>
+	<parameter name="tabletDisplayComponent" type="property" filter="1b2e4ff31b40c23d2cde0f856bae72a6ed6f3dd4" flags="internal"/>
+	<parameter name="gui" type="node" filter="ObjectGui"/>
+	<parameter name="DefaultStepImageWidth" type="int" title="Ширина картинки по умолчанию" group="Изображение шага">400</parameter>
+	<parameter name="DefaultStepImageHeight" type="int" title="Высота картинки по умолчанию" group="Изображение шага">425</parameter>
+	<parameter name="EnableInstallSound" type="toggle" title="Включить звук установки" group="Звук">1</parameter>
+	<parameter name="InstallSoundPath" type="file">Components/Sounds/install_sound.mp3</parameter>
+	<parameter name="InstallSoundGain" type="float" title="Громкость звука установки" group="Звук" min="0" max="1">0.800000012</parameter>
+	<parameter name="currentStepIndex" type="int">-1</parameter>
+	<parameter name="KranDescentSpeed" type="float" title="Скорость опускания крана" min="0.1" max="5">1</parameter>
+	<parameter name="CraneLiftOffset" type="float" title="Подъем детали над посадочным местом" min="0.1" max="2">1</parameter>
+	<parameter name="CraneButtonPressDelta" type="float" title="Чувствительность кнопки крана" min="0.001" max="0.1">0.00999999978</parameter>
+	<parameter name="GreenMaterial" type="material"/>
+</property>

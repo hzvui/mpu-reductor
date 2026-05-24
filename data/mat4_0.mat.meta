@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>7f5c0c6d96bf6ed037f972ed7b3b468cc71dd78c</guid>
+	<type>material</type>
+	<hash>cb18decc</hash>
+	<runtimes>
+		<runtime id="7f5c0c6d96bf6ed037f972ed7b3b468cc71dd78c" name="mat4_0" link="0" type="5"/>
+	</runtimes>
+</asset>

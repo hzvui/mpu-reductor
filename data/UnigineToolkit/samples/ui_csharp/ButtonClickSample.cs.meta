@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>76cbb465655fc4affc928f42fae7336160f537af</guid>
+	<type>component</type>
+	<hash>6d1c35c4</hash>
+	<runtimes>
+		<runtime id="76cbb465655fc4affc928f42fae7336160f537af" name="ButtonClickSample.cs" link="0"/>
+		<runtime id="c79e9ebbb8d38a9e3b5777905eabe905e07313b5" name="ButtonClickSample.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

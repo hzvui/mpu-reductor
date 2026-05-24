@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9a9c83494bbee9e14e45d944328c246f247e765d</guid>
+	<type>sound</type>
+	<hash>8f5854fe</hash>
+	<runtimes>
+		<runtime id="9a9c83494bbee9e14e45d944328c246f247e765d" name="button_press.wav" link="0" type="7"/>
+	</runtimes>
+</asset>

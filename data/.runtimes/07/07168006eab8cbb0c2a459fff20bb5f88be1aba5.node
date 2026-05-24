@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="1472072865" name="М†£≠®в≠л© ™а†≠">
+		<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		<node type="NodeDummy" id="634830220" name="Магнитный кран">
+			<transform>0.99999994 0 0 0.0 0 0.99999994 0 0.0 0 0 0.99999994 0.0 0 -2.4416002e-08 0 1.0</transform>
+			<node type="NodeDummy" id="982014843" name="Магнитный кран">
+				<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+				<node type="NodeDummy" id="2027002526" name="xxRTG">
+					<transform>99.999969 -7.2759572e-12 5.0497228e-12 0.0 7.275962e-12 100.00004 -1.1924893e-06 0.0 -5.0497224e-12 1.1924884e-06 99.999969 0.0 -1.7089065 2.4073985 5.0661349 1.0</transform>
+					<node type="NodeDummy" id="2082259301" name="Cable 3-4">
+						<transform>0.16744389 5.9604602e-08 0.98588133 0.0 0.9858821 -3.1484802e-07 -0.16744401 0.0 3.0042247e-07 0.99999934 -1.1148253e-07 0.0 0.013440147 0.0069640167 -0.043234877 1.0</transform>
+						<node type="ObjectMeshStatic" id="1641022336" immovable="1" name="Body_1_51">
+							<mesh_name>guid://cc5bd4223146d2fbab5d045d13fd03fc046568c0</mesh_name>
+							<surface name="mtl61" intersection="1" material="ab1d9c042829e0ee7bffb3d5df23091cdde7dfcb"/>
+							<transform>0.99999994 2.9802322e-08 -5.9651541e-08 0.0 -7.4505806e-08 1.0000001 -3.3032438e-07 0.0 5.9651548e-08 3.3032404e-07 0.99999988 0.0 4.6566129e-10 0 -9.4632835e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1826889951" name="Cable 3-3">
+						<transform>-0.18693164 1.7763568e-15 0.98237282 0.0 0.98237348 -3.9947415e-07 0.18693177 0.0 3.9243258e-07 0.99999934 7.4674368e-08 0.0 0.013880869 0.0069640148 -0.04365325 1.0</transform>
+						<node type="ObjectMeshStatic" id="1592031410" immovable="1" name="Body_1_50">
+							<mesh_name>guid://620c70a89058aa940192a949ae73628a1811c51f</mesh_name>
+							<surface name="mtl61" intersection="1" material="ab1d9c042829e0ee7bffb3d5df23091cdde7dfcb"/>
+							<transform>1.0000001 1.4901161e-08 1.2815769e-07 0.0 0 1.0000001 -5.4412418e-08 0.0 -1.2815768e-07 5.4412332e-08 1.0000001 0.0 0 0 -8.1924756e-10 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1602355305" name="Cable 3-2">
+						<transform>0.21163683 1.4901158e-07 -0.97734833 0.0 -0.97734898 2.4396374e-07 -0.21163698 0.0 2.0690122e-07 0.99999934 1.9726804e-07 0.0 0.013250772 0.0069640167 -0.053824525 1.0</transform>
+						<node type="NodeDummy" id="1819528884" name="Body_1_49">
+							<transform>1 -5.9604645e-08 1.7903531e-08 0.0 5.9604645e-08 1.0000001 3.8245012e-08 0.0 -1.7903531e-08 -3.8244941e-08 0.99999982 0.0 2.3283064e-10 0 -8.8309999e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="306195075" immovable="1" name="Assembly~1610">
+								<mesh_name>guid://33a77a2407350efcd142aed7406c244fc9e74ff2</mesh_name>
+								<surface name="mtl61" intersection="1" material="ab1d9c042829e0ee7bffb3d5df23091cdde7dfcb"/>
+								<transform>0.99999988 4.4703484e-08 1.5916149e-07 0.0 -4.4703484e-08 0.99999994 6.8833309e-08 0.0 -1.591614e-07 -6.8833195e-08 1 0.0 0 4.6566129e-10 -3.4529435e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1634487814" name="Cable 3-1">
+						<transform>-0.24991781 -1.9967126e-07 -0.96826702 0.0 -0.96826774 -5.072792e-07 0.24991795 0.0 -5.4108318e-07 0.99999934 -6.6557135e-08 0.0 0.014026148 0.0069640167 -0.053803347 1.0</transform>
+						<node type="NodeDummy" id="1956335021" name="Body_1_48">
+							<transform>0.99999994 -1.0430813e-07 -3.3442996e-07 0.0 4.4703484e-08 0.99999982 -8.9528797e-08 0.0 3.3442996e-07 8.9528541e-08 1.0000001 0.0 0 0 -3.6840504e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="522834728" immovable="1" name="Assembly~1607">
+								<mesh_name>guid://6bffee1a710515b9e863d5a3fd26cc8475aa6ea9</mesh_name>
+								<surface name="mtl61" intersection="1" material="ab1d9c042829e0ee7bffb3d5df23091cdde7dfcb"/>
+								<transform>0.9999997 -8.9406967e-08 -3.3442973e-07 0.0 8.9406967e-08 0.99999994 -8.9528704e-08 0.0 3.3442981e-07 8.9528626e-08 0.99999976 0.0 0 0 -3.5276138e-10 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="446209127" name="Cable 2-5">
+						<transform>0.96721876 8.9406889e-08 0.25394383 0.0 0.25394404 1.5663187e-07 -0.96721935 0.0 -1.2625182e-07 0.99999934 1.2879299e-07 0.0 0.013486352 0.0069640167 -0.042935349 1.0</transform>
+						<node type="ObjectMeshStatic" id="714010266" immovable="1" name="Body_1_47">
+							<mesh_name>guid://13ceebf6f3652d5437a549e157d522c2ecaee7f4</mesh_name>
+							<surface name="mtl5b" intersection="1" material="6a21d1d2c6090a3bbb597bbb73ddf0a1a7c0e501"/>
+							<transform>0.99999994 1.4901161e-07 -4.9103346e-07 0.0 -1.6391277e-07 1 -8.3009297e-09 0.0 4.9103352e-07 8.3010008e-09 0.99999994 0.0 3.4924597e-10 0 -6.0928058e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="634154289" name="Cable 2-4">
+						<transform>0.93969256 1.6391263e-07 -0.34202003 0.0 -0.3420203 -1.9281742e-07 -0.93969327 0.0 -2.1997505e-07 0.99999934 -1.2512766e-07 0.0 0.013821154 0.0069640167 -0.043348826 1.0</transform>
+						<node type="NodeDummy" id="1159398620" name="Body_1_46">
+							<transform>0.99999988 8.9406967e-08 -6.2055662e-08 0.0 0 0.99999976 -6.3698479e-08 0.0 6.2055669e-08 6.3698394e-08 0.99999976 0.0 4.6566129e-10 -4.6566129e-10 1.579303e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="2084166283" immovable="1" name="Assembly~1601">
+								<mesh_name>guid://8b1124dc2cf436cd7804058d533810d4988ff2c3</mesh_name>
+								<surface name="mtl5b" intersection="1" material="6a21d1d2c6090a3bbb597bbb73ddf0a1a7c0e501"/>
+								<transform>1 5.9604645e-08 -1.0403792e-07 0.0 -8.9406967e-08 0.99999988 -1.9951425e-07 0.0 1.0403792e-07 1.9951392e-07 1 0.0 0 0 -2.8582647e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1879404142" name="Cable 2-3">
+						<transform>0.98403656 8.9406903e-08 0.17796658 0.0 0.1779667 1.6169572e-08 -0.98403722 0.0 -9.0857348e-08 0.99999934 0 0.0 0.013956821 0.0069640167 -0.054103576 1.0</transform>
+						<node type="ObjectMeshStatic" id="1601397493" immovable="1" name="Body_1_45">
+							<mesh_name>guid://25ee6e188c214228aec027fb1dcfa8150b82f946</mesh_name>
+							<surface name="mtl5b" intersection="1" material="6a21d1d2c6090a3bbb597bbb73ddf0a1a7c0e501"/>
+							<transform>1 1.4901161e-08 -7.4966817e-07 0.0 0 1 4.280659e-07 0.0 7.4966817e-07 -4.2806528e-07 1 0.0 0 0 3.2563577e-10 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="950376400" name="Cable 2-2">
+						<transform>0.98555976 1.0430803e-07 -0.16932636 0.0 -0.1693265 -1.5107894e-07 -0.98556054 0.0 -1.2838356e-07 0.99999934 -1.3123525e-07 0.0 0.013337469 0.0069640167 -0.054109387 1.0</transform>
+						<node type="ObjectMeshStatic" id="1789167855" immovable="1" name="Body_1_44">
+							<mesh_name>guid://cc1b156e64b62db41ee6c387a3c11e0c593d7fed</mesh_name>
+							<surface name="mtl5b" intersection="1" material="6a21d1d2c6090a3bbb597bbb73ddf0a1a7c0e501"/>
+							<transform>1 0 -5.920557e-07 0.0 1.4901161e-08 1 3.140544e-07 0.0 5.9205587e-07 -3.1405403e-07 0.99999976 0.0 0 0 -2.7500271e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="347087234" name="Cable 1-9">
+						<transform>0.99990708 8.9406896e-08 -0.013633709 0.0 -0.013633719 2.6509707e-07 -0.99990773 0.0 -8.5784393e-08 0.99999934 2.6629135e-07 0.0 0.014699629 0.0069640167 -0.054225348 1.0</transform>
+						<node type="ObjectMeshStatic" id="1013740281" immovable="1" name="Body_1_43">
+							<mesh_name>guid://c28ad90a67be500b68d1dfa5b68907dec3abe068</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>0.99999994 1.6950071e-07 4.6093341e-08 0.0 -1.6950071e-07 1 -2.5700771e-08 0.0 -4.6093334e-08 2.5700743e-08 0.99999988 0.0 0 0 -1.0014806e-08 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1041301508" name="Cable 1-8">
+						<transform>0.99990708 8.9406896e-08 -0.013633709 0.0 -0.013633719 2.6509707e-07 -0.99990773 0.0 -8.5784393e-08 0.99999934 2.6629135e-07 0.0 0.012667894 0.0069640167 -0.054236881 1.0</transform>
+						<node type="ObjectMeshStatic" id="699501459" immovable="1" name="Body_1_42">
+							<mesh_name>guid://a947b450afd77804564d9e117438851491bac8a7</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>0.99999994 2.4214387e-08 5.2839573e-07 0.0 -2.4214387e-08 1 -2.4839068e-08 0.0 -5.2839573e-07 2.4839039e-08 0.99999988 0.0 4.6566129e-10 -2.3283064e-10 -9.8434487e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="963288022" name="Cable 1-7">
+						<transform>0.99990708 8.9406896e-08 -0.013633709 0.0 -0.013633719 2.6509707e-07 -0.99990773 0.0 -8.5784393e-08 0.99999934 2.6629135e-07 0.0 0.012164969 0.0069640167 -0.05352664 1.0</transform>
+						<node type="ObjectMeshStatic" id="1490428221" immovable="1" name="Body_1_41">
+							<mesh_name>guid://b05bb94c0c1d39f9fe05eb5fc32f067ea72cadda</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>0.99999994 -2.4214387e-08 3.6947623e-10 0.0 2.514571e-08 1 5.7375189e-09 0.0 -3.6945647e-10 -5.7375189e-09 0.99999988 0.0 0 0 -3.0641825e-10 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1333916024" name="Cable 1-6">
+						<transform>0.99990708 8.9406896e-08 -0.013633709 0.0 -0.013633719 2.6509707e-07 -0.99990773 0.0 -8.5784393e-08 0.99999934 2.6629135e-07 0.0 0.015195996 0.0069640167 -0.053502515 1.0</transform>
+						<node type="ObjectMeshStatic" id="552994423" immovable="1" name="Body_1_40">
+							<mesh_name>guid://c0810a029d4686bbe1afc7abc1626da18142a371</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>0.99999994 0 7.8820381e-09 0.0 0 1 5.5671455e-07 0.0 -7.8820168e-09 -5.5671376e-07 0.99999976 0.0 0 6.9849193e-10 -4.2855874e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="287289706" name="Cable 1-5">
+						<transform>0.99983758 8.7544251e-08 -0.018019829 0.0 -0.018019842 1.3158026e-07 -0.99983823 0.0 -8.5159044e-08 0.99999934 1.3313642e-07 0.0 0.015079261 0.0069640148 -0.044002749 1.0</transform>
+						<node type="ObjectMeshStatic" id="253047233" immovable="1" name="Body_1_39">
+							<mesh_name>guid://d1e26f5ef03eaf8e3d3749a98b8ab34d4ff9461c</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>1 -1.5087426e-07 -5.7572929e-06 0.0 1.5459955e-07 1 8.241075e-08 0.0 5.7572925e-06 -8.2411468e-08 0.99999982 0.0 0 0 -8.8439056e-10 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1311662124" name="Cable 1-4">
+						<transform>0.99983758 8.7544251e-08 -0.018019829 0.0 -0.018019842 1.3158026e-07 -0.99983823 0.0 -8.5159044e-08 0.99999934 1.3313642e-07 0.0 0.014629117 0.0069640167 -0.0432509 1.0</transform>
+						<node type="ObjectMeshStatic" id="325541275" immovable="1" name="Body_1_38">
+							<mesh_name>guid://330753048de1c312eb2ab6d54042bf1976c2aacb</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>1 -2.7008355e-07 1.6873777e-06 0.0 2.7380884e-07 0.99999982 2.447909e-07 0.0 -1.6873779e-06 -2.4479021e-07 1.0000001 0.0 0 1.3969839e-09 -4.4802144e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="203257406" name="Cable 1-3">
+						<transform>0.99990708 8.9406896e-08 -0.013633709 0.0 -0.013633719 2.6509707e-07 -0.99990773 0.0 -8.5784393e-08 0.99999934 2.6629135e-07 0.0 0.012297704 0.0069640167 -0.04357902 1.0</transform>
+						<node type="ObjectMeshStatic" id="588818565" immovable="1" name="Body_1_37">
+							<mesh_name>guid://24964fc0869fa44c13341d038ae6747f823181ae</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>0.99999994 1.6391277e-07 -1.4677659e-07 0.0 -1.6391277e-07 1 -1.1907787e-08 0.0 1.4677656e-07 1.1907844e-08 0.99999976 0.0 0 0 -3.3754002e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1288798240" name="Cable 1-2">
+						<transform>0.99990708 8.9406896e-08 -0.013633709 0.0 -0.013633719 2.6509707e-07 -0.99990773 0.0 -8.5784393e-08 0.99999934 2.6629135e-07 0.0 0.01271983 0.0069640167 -0.042814732 1.0</transform>
+						<node type="ObjectMeshStatic" id="524236031" immovable="1" name="Body_1_36">
+							<mesh_name>guid://f8b41fd699bffbb46223c60f19f412f13c9bdd35</mesh_name>
+							<surface name="mtl59" intersection="1" material="ca4f1df03400053fbfe5e831a098682d233865c7"/>
+							<transform>0.99999994 -1.3969839e-08 2.1451967e-07 0.0 1.4901161e-08 1 -3.1735269e-08 0.0 -2.1451963e-07 3.1735254e-08 0.99999976 0.0 4.6566129e-10 9.3132257e-10 -1.3545578e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="782843474" name="Polea Chica-3">
+						<transform>0.96708727 8.9406903e-08 -0.25444451 0.0 -0.25444472 2.4279279e-07 -0.96708804 0.0 -2.4687044e-08 0.99999934 2.5755094e-07 0.0 0.014043579 0.0069640167 -0.054169483 1.0</transform>
+						<node type="NodeDummy" id="534628745" name="Body_1_35">
+							<transform>1 -7.4505806e-08 -2.8641065e-07 0.0 2.9802322e-08 0.99999988 -4.878051e-07 0.0 2.8641074e-07 4.8780441e-07 0.99999988 0.0 0 4.6566129e-10 -7.8650142e-10 1.0</transform>
+							<node type="ObjectMeshStatic" id="1734329684" immovable="1" name="Assembly~1376">
+								<mesh_name>guid://b1adc2f294c269de1a6a4bed9985ac7804a94d10</mesh_name>
+								<surface name="mtl49" intersection="1" material="23d9df86fd92ac0c898eaf7fb1c7a575d387e525"/>
+								<transform>1 -1.4901161e-08 -2.8641068e-07 0.0 5.9604645e-08 1.0000001 -4.8780521e-07 0.0 2.8641071e-07 4.8780464e-07 1.0000001 0.0 2.3283064e-10 9.3132257e-10 -1.2040841e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1780445347" name="Body_2_8">
+							<transform>1 -7.4505806e-08 -2.8641065e-07 0.0 2.9802322e-08 0.99999988 -4.878051e-07 0.0 2.8641074e-07 4.8780441e-07 0.99999988 0.0 0 4.6566129e-10 -7.8650142e-10 1.0</transform>
+							<node type="NodeDummy" id="651402662" name="Assembly~1374">
+								<transform>1 -1.4901161e-08 -2.8641068e-07 0.0 5.9604645e-08 1.0000001 -4.8780521e-07 0.0 2.8641071e-07 4.8780464e-07 1.0000001 0.0 2.3283064e-10 9.3132257e-10 -1.2040841e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1798576333" immovable="1" name="3DGeom~17398_3">
+									<mesh_name>guid://e4b274f8dbddeca7b582d3d920007e55744c3d2f</mesh_name>
+									<surface name="mtl4a" intersection="1" material="1dbc66841ea2218f76fcd05590e31fcc79dae84b"/>
+									<transform>0.99999994 -2.9802322e-08 -2.8641091e-07 0.0 5.9604645e-08 1 -4.8780532e-07 0.0 2.8641094e-07 4.8780498e-07 1.0000001 0.0 -2.3283064e-10 4.6566129e-10 2.1036246e-09 1.0</transform>
+								</node>
+							</node>
+							<node type="NodeDummy" id="1543168968" name="Assembly~1372">
+								<transform>1 -1.4901161e-08 -2.8641068e-07 0.0 5.9604645e-08 1.0000001 -4.8780521e-07 0.0 2.8641071e-07 4.8780464e-07 1.0000001 0.0 2.3283064e-10 9.3132257e-10 -1.2040841e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="494285959" immovable="1" name="3DGeom~17397_3">
+									<mesh_name>guid://7fcc65742620c2ca672520e7f35fc5867e45c8c2</mesh_name>
+									<surface name="mtl49" intersection="1" material="23d9df86fd92ac0c898eaf7fb1c7a575d387e525"/>
+									<transform>0.99999994 -2.9802322e-08 -2.8641091e-07 0.0 5.9604645e-08 1 -4.8780532e-07 0.0 2.8641094e-07 4.8780498e-07 1.0000001 0.0 -2.3283064e-10 4.6566129e-10 2.1036246e-09 1.0</transform>
+								</node>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1972135994" name="Polea Chica-2">
+						<transform>0.9648177 1.0430805e-07 0.2629194 0.0 0.26291957 2.9474077e-07 -0.96481842 0.0 -1.781314e-07 0.99999934 2.5694652e-07 0.0 0.013450166 0.0069640167 -0.054120354 1.0</transform>
+						<node type="ObjectMeshStatic" id="1405180497" immovable="1" name="Body_1_34">
+							<mesh_name>guid://3eb3eaea90ac4426512de2b3c78ba3f70ee97139</mesh_name>
+							<surface name="mtl49" intersection="1" material="23d9df86fd92ac0c898eaf7fb1c7a575d387e525"/>
+							<transform>0.99999994 0 6.9350943e-07 0.0 -2.9802322e-08 0.99999994 2.3197174e-07 0.0 -6.9350938e-07 -2.3197137e-07 0.99999982 0.0 0 2.3283064e-10 -1.9932356e-10 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1495650172" name="Body_2_7">
+							<transform>0.99999994 0 6.9350943e-07 0.0 -2.9802322e-08 0.99999994 2.3197174e-07 0.0 -6.9350938e-07 -2.3197137e-07 0.99999982 0.0 0 2.3283064e-10 -1.9932356e-10 1.0</transform>
+							<node type="ObjectMeshStatic" id="388097195" immovable="1" name="Assembly~1366">
+								<mesh_name>guid://161e27c68cbb53b770c3ea71408e0aca0ff76944</mesh_name>
+								<surface name="mtl4a" intersection="1" material="1dbc66841ea2218f76fcd05590e31fcc79dae84b"/>
+								<transform>1 2.9802322e-08 6.9350926e-07 0.0 0 0.99999988 2.3197165e-07 0.0 -6.9350932e-07 -2.319714e-07 0.99999988 0.0 -9.3132257e-10 2.3283064e-10 2.3139868e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1056354830" immovable="1" name="Assembly~1364">
+								<mesh_name>guid://faeace2cd74ae463beadb91d1a778fd0e79463d3</mesh_name>
+								<surface name="mtl49" intersection="1" material="23d9df86fd92ac0c898eaf7fb1c7a575d387e525"/>
+								<transform>1 2.9802322e-08 6.9350926e-07 0.0 0 0.99999988 2.3197165e-07 0.0 -6.9350932e-07 -2.319714e-07 0.99999988 0.0 -9.3132257e-10 2.3283064e-10 2.3139868e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="491098645" name="Polea Grande-3">
+						<transform>0.82173955 8.9406889e-08 -0.56986302 0.0 -0.56986338 7.1155775e-08 -0.82174015 0.0 -3.2920198e-08 0.99999934 1.0942126e-07 0.0 0.014744977 0.0069640167 -0.054336414 1.0</transform>
+						<node type="NodeDummy" id="892910704" name="Body_1_33">
+							<transform>0.99999994 -1.1920929e-07 1.994063e-06 0.0 1.1920929e-07 1.0000002 -7.5898248e-07 0.0 -1.9940635e-06 7.5898174e-07 1 0.0 -2.3283064e-10 4.6566129e-10 -4.0064263e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1918182671" immovable="1" name="Assembly~1360">
+								<mesh_name>guid://04a76e685ba30df39e919b0bf1e08807de591716</mesh_name>
+								<surface name="mtl50" intersection="1" material="a303d8529285472ff736843bc8a0e269e3739981"/>
+								<transform>0.99999976 -5.9604645e-08 1.9940619e-06 0.0 8.9406967e-08 1.0000001 -7.5898248e-07 0.0 -1.9940626e-06 7.5898129e-07 0.99999982 0.0 -4.3655746e-11 4.6566129e-10 2.6897169e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="368889634" name="Body_2_6">
+							<transform>0.99999994 -1.1920929e-07 1.994063e-06 0.0 1.1920929e-07 1.0000002 -7.5898248e-07 0.0 -1.9940635e-06 7.5898174e-07 1 0.0 -2.3283064e-10 4.6566129e-10 -4.0064263e-09 1.0</transform>
+							<node type="NodeDummy" id="1327432729" name="Assembly~1358">
+								<transform>0.99999976 -5.9604645e-08 1.9940619e-06 0.0 8.9406967e-08 1.0000001 -7.5898248e-07 0.0 -1.9940626e-06 7.5898129e-07 0.99999982 0.0 -4.3655746e-11 4.6566129e-10 2.6897169e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="51715748" immovable="1" name="3DGeom~17431_3">
+									<mesh_name>guid://94513f3ee755ce15fb2381976cff7107474de37d</mesh_name>
+									<surface name="mtl51" intersection="1" material="a868007061e80e19bd3efcb1070fc3a2a5cfe647"/>
+									<transform>0.99999988 -8.9406967e-08 1.9940633e-06 0.0 2.9802322e-08 1.0000002 -7.5898282e-07 0.0 -1.9940635e-06 7.5898072e-07 1 0.0 2.7648639e-10 4.6566129e-10 -7.3779449e-09 1.0</transform>
+								</node>
+							</node>
+							<node type="NodeDummy" id="1287313843" name="Assembly~1356">
+								<transform>0.99999976 -5.9604645e-08 1.9940619e-06 0.0 8.9406967e-08 1.0000001 -7.5898248e-07 0.0 -1.9940626e-06 7.5898129e-07 0.99999982 0.0 -4.3655746e-11 4.6566129e-10 2.6897169e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1461998454" immovable="1" name="3DGeom~17430_3">
+									<mesh_name>guid://fad231da03bbb92a8f2569357d1c71b41b3c4eb8</mesh_name>
+									<surface name="mtl50" intersection="1" material="a303d8529285472ff736843bc8a0e269e3739981"/>
+									<transform>0.99999988 -8.9406967e-08 1.9940633e-06 0.0 2.9802322e-08 1.0000002 -7.5898282e-07 0.0 -1.9940635e-06 7.5898072e-07 1 0.0 2.7648639e-10 4.6566129e-10 -7.3779449e-09 1.0</transform>
+								</node>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1225667677" name="Polea Grande-2">
+						<transform>0.87595791 1.0430805e-07 -0.48238757 0.0 -0.48238787 -5.744219e-08 -0.87595838 0.0 -1.1907892e-07 0.99999934 0 0.0 0.012349308 0.0069640148 -0.043684103 1.0</transform>
+						<node type="NodeDummy" id="941206040" name="Body_1_32">
+							<transform>0.99999994 -5.9604645e-08 1.9644636e-07 0.0 1.1920929e-07 1.0000002 -3.3955868e-07 0.0 -1.9644639e-07 3.3955826e-07 1.0000001 0.0 0 -6.9849193e-10 -3.2440879e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1809458839" immovable="1" name="Assembly~1352">
+								<mesh_name>guid://a80552a048a3d97210f76aa189cc48f155d442b7</mesh_name>
+								<surface name="mtl50" intersection="1" material="a303d8529285472ff736843bc8a0e269e3739981"/>
+								<transform>1 -5.9604645e-08 2.5332963e-07 0.0 2.9802322e-08 0.99999982 -5.3588309e-07 0.0 -2.5332969e-07 5.3588246e-07 1 0.0 4.6566129e-10 -2.3283064e-10 -6.7915198e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1721897738" name="Body_2_5">
+							<transform>0.99999994 -5.9604645e-08 1.9644636e-07 0.0 1.1920929e-07 1.0000002 -3.3955868e-07 0.0 -1.9644639e-07 3.3955826e-07 1.0000001 0.0 0 -6.9849193e-10 -3.2440879e-09 1.0</transform>
+							<node type="NodeDummy" id="1647961825" name="Assembly~1350">
+								<transform>1 -2.9802322e-08 2.5332963e-07 0.0 0 0.99999988 -5.3588309e-07 0.0 -2.5332972e-07 5.3588246e-07 1 0.0 4.6566129e-10 -2.3283064e-10 -6.7915198e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1465275084" immovable="1" name="3DGeom~17431_2">
+									<mesh_name>guid://8c801e9c8c866b3fbb746f6f79a05ba1aeaa40aa</mesh_name>
+									<surface name="mtl51" intersection="1" material="a868007061e80e19bd3efcb1070fc3a2a5cfe647"/>
+									<transform>1.0000002 -1.7881393e-07 1.2184387e-10 0.0 1.4901161e-07 1.0000005 -3.9644237e-07 0.0 -1.2184387e-10 3.9644175e-07 1.0000001 0.0 4.6566129e-10 -1.3969839e-09 -1.3491195e-09 1.0</transform>
+								</node>
+							</node>
+							<node type="NodeDummy" id="649752507" name="Assembly~1348">
+								<transform>1 -2.9802322e-08 2.5332963e-07 0.0 0 0.99999988 -5.3588309e-07 0.0 -2.5332972e-07 5.3588246e-07 1 0.0 4.6566129e-10 -2.3283064e-10 -6.7915198e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1705910750" immovable="1" name="3DGeom~17430_2">
+									<mesh_name>guid://7dc230d2b140412859e846bbdf9bbd724171f801</mesh_name>
+									<surface name="mtl50" intersection="1" material="a303d8529285472ff736843bc8a0e269e3739981"/>
+									<transform>1.0000002 -1.7881393e-07 1.2184387e-10 0.0 1.4901161e-07 1.0000005 -3.9644237e-07 0.0 -1.2184387e-10 3.9644175e-07 1.0000001 0.0 4.6566129e-10 -1.3969839e-09 -1.3491195e-09 1.0</transform>
+								</node>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="376643493" name="Polea Grande-1">
+						<transform>0.81670833 8.9406903e-08 0.57705045 0.0 0.57705086 -6.9986996e-08 -0.81670898 0.0 -3.2633395e-08 0.99999934 -1.087513e-07 0.0 0.012780646 0.0069640167 -0.05423034 1.0</transform>
+						<node type="ObjectMeshStatic" id="1442860224" immovable="1" name="Body_1_31">
+							<mesh_name>guid://af29b52eb60a77422afc4c39e0a7fb4f3021f16c</mesh_name>
+							<surface name="mtl50" intersection="1" material="a303d8529285472ff736843bc8a0e269e3739981"/>
+							<transform>1.0000001 5.9604645e-08 -8.3402199e-08 0.0 0 1 9.6680829e-08 0.0 8.3402192e-08 -9.6680665e-08 0.99999976 0.0 0 8.7311491e-11 -6.8792927e-09 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="935811359" name="Body_2_4">
+							<transform>1.0000001 5.9604645e-08 -8.3402199e-08 0.0 0 1 9.6680829e-08 0.0 8.3402192e-08 -9.6680665e-08 0.99999976 0.0 0 8.7311491e-11 -6.8792927e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="857199602" immovable="1" name="Assembly~1342">
+								<mesh_name>guid://f8be36546818f41a8e642c6529698d43c7e53ddb</mesh_name>
+								<surface name="mtl51" intersection="1" material="a868007061e80e19bd3efcb1070fc3a2a5cfe647"/>
+								<transform>1 -2.9802322e-08 -8.3402298e-08 0.0 -8.9406967e-08 1 9.6680964e-08 0.0 8.3402242e-08 -9.6680765e-08 1 0.0 -1.3969839e-09 5.2386895e-10 -7.3859674e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="96019113" immovable="1" name="Assembly~1340">
+								<mesh_name>guid://83d26a104520833f9caec213ead9011dc41b597e</mesh_name>
+								<surface name="mtl50" intersection="1" material="a303d8529285472ff736843bc8a0e269e3739981"/>
+								<transform>1 -2.9802322e-08 -8.3402298e-08 0.0 -8.9406967e-08 1 9.6680964e-08 0.0 8.3402242e-08 -9.6680765e-08 1 0.0 -1.3969839e-09 5.2386895e-10 -7.3859674e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="757468148" name="Polea Chica-1">
+						<transform>0.98743337 8.1956301e-08 -0.15803385 0.0 -0.15803395 2.5319932e-07 -0.98743409 0.0 -4.0912404e-08 0.99999934 2.6296951e-07 0.0 0.013499837 0.0069640167 -0.043499738 1.0</transform>
+						<node type="NodeDummy" id="1525991107" name="Body_1_30">
+							<transform>1.0000001 1.7881393e-07 -3.5678912e-08 0.0 -1.937151e-07 0.9999997 -1.5649377e-08 0.0 3.5678916e-08 1.5649377e-08 0.99999976 0.0 0 9.3132257e-10 -1.7805586e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1259978054" immovable="1" name="Assembly~1336">
+								<mesh_name>guid://cd7613a67e2e0af90152161f631725d3d4c8b2c5</mesh_name>
+								<surface name="mtl49" intersection="1" material="23d9df86fd92ac0c898eaf7fb1c7a575d387e525"/>
+								<transform>1 1.6391277e-07 -1.2837983e-08 0.0 -1.4901161e-07 0.99999976 1.1961573e-07 0.0 1.2838008e-08 -1.1961563e-07 0.99999994 0.0 -9.3132257e-10 4.6566129e-10 -7.6371158e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1241347053" name="Body_2_3">
+							<transform>1.0000001 1.7881393e-07 -3.5678912e-08 0.0 -1.937151e-07 0.9999997 -1.5649377e-08 0.0 3.5678916e-08 1.5649377e-08 0.99999976 0.0 0 9.3132257e-10 -1.7805586e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1285768296" immovable="1" name="Assembly~1334">
+								<mesh_name>guid://ffd9c5c2c36162086086577d93f505f277178560</mesh_name>
+								<surface name="mtl4a" intersection="1" material="1dbc66841ea2218f76fcd05590e31fcc79dae84b"/>
+								<transform>1 1.6391277e-07 -1.2837983e-08 0.0 -1.4901161e-07 0.99999976 1.1961573e-07 0.0 1.2838008e-08 -1.1961563e-07 0.99999994 0.0 -9.3132257e-10 4.6566129e-10 -7.6371158e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1545788583" immovable="1" name="Assembly~1332">
+								<mesh_name>guid://9c2ced48b652b9ffabb48269431e6990ae24f93f</mesh_name>
+								<surface name="mtl49" intersection="1" material="23d9df86fd92ac0c898eaf7fb1c7a575d387e525"/>
+								<transform>1 1.6391277e-07 -1.2837983e-08 0.0 -1.4901161e-07 0.99999976 1.1961573e-07 0.0 1.2838008e-08 -1.1961563e-07 0.99999994 0.0 -9.3132257e-10 4.6566129e-10 -7.6371158e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1517138394" name="Spreader-1">
+						<transform>1 8.742272e-08 8.7422748e-08 0.0 8.7422819e-08 -1.3315805e-07 -1.0000007 0.0 -8.7422769e-08 0.99999934 -1.3315805e-07 0.0 0.015947575 0.0053640157 -0.036930852 1.0</transform>
+						<node type="ObjectMeshStatic" id="1730664305" immovable="1" name="Body_1_29">
+							<mesh_name>guid://c5f184c4f12a56572febf6f766cfee0726c5b592</mesh_name>
+							<surface name="mtl42" intersection="1" material="cc5a7e5e2c0b65c12f8bcf374284423387d3a01d"/>
+							<transform>0.99999988 -1.1056684e-09 -5.7385415e-15 0.0 1.1056684e-09 0.99999994 4.8666507e-08 0.0 5.7818571e-15 -4.8666429e-08 0.99999988 0.0 0 -1.8626451e-09 1.8330188e-09 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1666509340" name="Магнит">
+							<transform>0.99999988 -1.1056684e-09 -5.7385415e-15 0.0 1.1056684e-09 0.99999994 4.8666507e-08 0.0 5.7818571e-15 -4.8666429e-08 0.99999988 0.0 0 -1.8626451e-09 1.8330188e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="2042756811" immovable="1" name="Assembly~1326">
+								<mesh_name>guid://85297bba58160a7b09cd13c329294390b61357c9</mesh_name>
+								<surface name="mtl43" intersection="1" material="8634a59c240a1495a5a8554d8988c52bd4e4dc83"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="413189550" immovable="1" name="Assembly~1324">
+								<mesh_name>guid://d1c0b796571ebc2e2f558f014a97d3b7c3057e94</mesh_name>
+								<surface name="mtl46" intersection="1" material="e8e25daa4dbdbc52541a0c734c861de28a5954f9"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1499091253" immovable="1" name="Assembly~1322">
+								<mesh_name>guid://42f82b7c9211fd7bd3a930ad459e52d1b09958e3</mesh_name>
+								<surface name="texture45" intersection="1" material="b142020885a8d4ec7b1df629a02ad08c348cc6ff"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="814559504" immovable="1" name="Assembly~1320">
+								<mesh_name>guid://cbfbe2b8b0c600b7f9c5b21b7ddd0c68fbcde8e6</mesh_name>
+								<surface name="texture44" intersection="1" material="49b14236dde1f62f7716f7efd4cbc9d62b385415"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1068945711" immovable="1" name="Assembly~1318">
+								<mesh_name>guid://a03a3d0e3656396b5d3fa3a7484d8541cf256b0d</mesh_name>
+								<surface name="mtl42" intersection="1" material="cc5a7e5e2c0b65c12f8bcf374284423387d3a01d"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1034374338" immovable="1" name="Assembly~1316">
+								<mesh_name>guid://c1fa1eaa717d7039b71436c592bbf7421e419108</mesh_name>
+								<surface name="mtl41" intersection="1" material="1b7f01b498b5f788f1c53b45594551711ce2e1bb"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="91563321" immovable="1" name="Assembly~1314">
+								<mesh_name>guid://89c9e4f053ff5e9376873b315aee70710f5480c7</mesh_name>
+								<surface name="mtl47" intersection="1" material="c43a38022a63aaaeb99e8dabfce7bc5f8f827971"/>
+								<transform>0.99999994 -1.1056542e-09 -1.5367778e-15 0.0 1.1056542e-09 0.99999988 4.86665e-08 0.0 -1.1332661e-14 -4.8666436e-08 0.99999994 0.0 0 1.8626451e-09 6.3858974e-10 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1388809540" name="Кабина">
+						<transform>-0.99999988 -2.6631591e-07 2.3841851e-07 0.0 2.3841881e-07 -3.9947412e-07 1.0000007 0.0 -2.6631596e-07 0.99999911 3.9947409e-07 0.0 0.0095475754 0.021104012 -0.042730846 1.0</transform>
+						<node type="ObjectMeshStatic" id="1048459219" immovable="1" name="Body_4_2">
+							<mesh_name>guid://e30f37ecc7a2c722d827d77ff53dcd524277c77a</mesh_name>
+							<surface name="mtl38" intersection="1" material="e3d98b0e5aa109da882f09a74e9c454ae1c3e10d"/>
+							<transform>0.99999994 -6.5937797e-08 5.60842e-08 0.0 6.5937911e-08 1.0000001 3.3978901e-07 0.0 -5.608425e-08 -3.3978839e-07 1 0.0 9.3132257e-10 -9.3132257e-10 -2.3686906e-09 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="649124630" name="Body_3.001">
+							<transform>0.99999994 -6.5937797e-08 5.6084215e-08 0.0 6.5937911e-08 1.0000001 3.3978901e-07 0.0 -5.6084264e-08 -3.3978839e-07 1 0.0 9.3132257e-10 -9.3132257e-10 -2.3686906e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="266000253" immovable="1" name="Assembly~1305">
+								<mesh_name>guid://db3b6ba2bfb79ca70a2e69cb6bc93c37d0e8b091</mesh_name>
+								<surface name="mtl36" intersection="1" material="4817dacc1893455bd0e7623d1fb96bdc0577d7f3"/>
+								<transform>0.99999976 2.3648141e-09 5.6084225e-08 0.0 -2.3647999e-09 1 3.3978893e-07 0.0 -5.6084211e-08 -3.3978833e-07 1 0.0 4.6566129e-10 9.3132257e-10 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1201451704" immovable="1" name="Assembly~1303">
+								<mesh_name>guid://9f32cefe868c2853b888d2c9c9163ba6ccc2b0bc</mesh_name>
+								<surface name="mtl38" intersection="1" material="e3d98b0e5aa109da882f09a74e9c454ae1c3e10d"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1116821175" immovable="1" name="Assembly~1301">
+								<mesh_name>guid://a3034da44be5b4c409dbe5f5c62f46d87718d4eb</mesh_name>
+								<surface name="mtl40" intersection="1" material="dca0c75af37dbb8bf164e7e3c25bd39f80dee6e9"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="2117878954" immovable="1" name="Assembly~1299">
+								<mesh_name>guid://5dbc78600a7f11af22f48b23b365009bf87a654e</mesh_name>
+								<surface name="texture3b" intersection="1" material="ce69cc380807519f19ea3c19dc5936a628526b6f"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1567894529" immovable="1" name="Assembly~1297">
+								<mesh_name>guid://ccc95b76666cafc581204a2f8443c22183a12c55</mesh_name>
+								<surface name="mtl3a" intersection="1" material="8b62b8e64aa9c8b552f6e45f65e5eebad9282705"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="284595564" immovable="1" name="Assembly~1295">
+								<mesh_name>guid://d03cdc92fb53ce851eda270d702765d3779511b0</mesh_name>
+								<surface name="mtl39" intersection="1" material="8eef90e48fd0b7058e26aa357ad6b7e6524a9f2b"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1879675355" name="Body_2.001">
+							<transform>0.99999994 -6.5937797e-08 5.6084215e-08 0.0 6.5937911e-08 1.0000001 3.3978901e-07 0.0 -5.6084264e-08 -3.3978839e-07 1 0.0 9.3132257e-10 -9.3132257e-10 -2.3686906e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="2070650238" immovable="1" name="Assembly~1292">
+								<mesh_name>guid://33b0d998722e77a37c80b4f95a095de46e3cf94f</mesh_name>
+								<surface name="mtl36" intersection="1" material="4817dacc1893455bd0e7623d1fb96bdc0577d7f3"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="1123296965" immovable="1" name="Assembly~1290">
+								<mesh_name>guid://f4bbd814721826d48ee8310705738ff379941662</mesh_name>
+								<surface name="mtl38" intersection="1" material="e3d98b0e5aa109da882f09a74e9c454ae1c3e10d"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="864315744" immovable="1" name="Assembly~1288">
+								<mesh_name>guid://e39da08acbb16301e04268d33d6e355599712259</mesh_name>
+								<surface name="mtl37" intersection="1" material="0eff6bb2429b7303d8f1fb1b1565075bc3c27d61"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1719962943" name="Body_1_7.001">
+							<transform>0.99999994 -6.5937797e-08 5.6084215e-08 0.0 6.5937911e-08 1.0000001 3.3978901e-07 0.0 -5.6084264e-08 -3.3978839e-07 1 0.0 9.3132257e-10 -9.3132257e-10 -2.3686906e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="211302802" immovable="1" name="Assembly~1285">
+								<mesh_name>guid://fbe39b6680c23cb4951337918b613948758e27e4</mesh_name>
+								<surface name="mtl38" intersection="1" material="e3d98b0e5aa109da882f09a74e9c454ae1c3e10d"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+							<node type="ObjectMeshStatic" id="643566537" immovable="1" name="Assembly~1283">
+								<mesh_name>guid://17be3ccca3406041e2df6c3d94cba6cebdcfd1f3</mesh_name>
+								<surface name="mtl37" intersection="1" material="0eff6bb2429b7303d8f1fb1b1565075bc3c27d61"/>
+								<transform>0.99999994 -6.5937783e-08 5.6084222e-08 0.0 6.5937904e-08 1.0000001 3.3978893e-07 0.0 -5.6084225e-08 -3.397883e-07 0.99999994 0.0 4.6566129e-10 1.8626451e-09 1.9642292e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+</nodes>

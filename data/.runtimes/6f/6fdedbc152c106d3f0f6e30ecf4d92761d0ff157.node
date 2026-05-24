@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="40805012" name="ѓаЃђ•¶гвЃз≠л© ™аЃ≠ив•©≠ §Ґ®£†в•Ђп а†І§•Ђ">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="NodeDummy" id="1363684579" name="Подвешивание Двигателя 2">
+			<transform>-2.54 -1.8167495e-06 -2.2205386e-07 0.0 -2.2205387e-07 3.028903e-08 2.54 0.0 -1.8167495e-06 2.54 -3.02892e-08 0.0 -0.10894326 0.96130085 0.40683231 1.0</transform>
+			<node type="ObjectMeshStatic" id="19311846" immovable="1" name="Промежуточный кронштейн двиг_50a7.001">
+				<mesh_name>guid://1c975cc5e252088263ede93c124ecde9a1e5deca</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="381640461" immovable="1" name="Промежуточный кронштейн двиг_50a7.002">
+				<mesh_name>guid://1eda4cdb43a3d03b8fb18af0803d2cd1cd99bfa1</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Material #38" intersection="1" material="76c1d3ba8c8c7e31730f0f55959af91ae10605e5"/>
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1816851720" immovable="1" name="Промежуточный кронштейн двиг_50a7.003">
+				<mesh_name>guid://6b39fd7f3535d6636f5eb0ce109bcc70a650d48c</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="128357575" name="Промежуточный кронштейн двиг_50a7.004">
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="110807930" immovable="1" name="Промежуточный кронштейн двиг_50a7.005">
+				<mesh_name>guid://94a8cf853baced32d44611a26b87b87fa4e5867b</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="508028049" immovable="1" name="Промежуточный кронштейн двиг_50a7d">
+				<mesh_name>guid://65c1f8c902352fc41c6ffeb0d436874031aec99e</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1028674748" immovable="1" name="Промежуточный кронштейн двиг_50a7d0">
+				<mesh_name>guid://02e09e3f0195c17b8de8f3a489676e9617122465</mesh_name>
+				<surface name="Gray" intersection="1" material="80bdafca69b9599b6ca55c13a9752922d60a1973"/>
+				<transform>-3.25629e-07 1.0000004 -8.7422784e-08 0.0 -0.86602539 -2.3829151e-07 0.50000006 0.0 -0.50000006 -2.3852482e-07 -0.86602539 0.0 0.026029747 -0.05005493 0.053936955 1.0</transform>
+			</node>
+		</node>
+	</node>
+</nodes>

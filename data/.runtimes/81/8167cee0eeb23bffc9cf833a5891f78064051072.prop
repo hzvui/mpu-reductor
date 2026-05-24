@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="GetterModels" guid="8167cee0eeb23bffc9cf833a5891f78064051072" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<parameter name="storedGui" type="node" filter="ObjectGui"/>
+	<parameter name="nodee" type="node"/>
+	<parameter name="vrPlayer" type="node"/>
+</property>

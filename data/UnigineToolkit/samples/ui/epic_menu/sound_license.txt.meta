@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>050b6e4330a06700df88d4242f8effa109190418</guid>
+	<type>file</type>
+	<hash>f51aa708</hash>
+	<runtimes>
+		<runtime id="050b6e4330a06700df88d4242f8effa109190418" name="sound_license.txt" link="0"/>
+	</runtimes>
+</asset>

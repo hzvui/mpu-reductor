@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="1.0">
+    <window name="world_switcher_window"
+            width="432"
+            height="603"
+            background="0"
+            movable="0"
+            sizeable="0">
+
+        <vbox name="menu_root"
+              width="432"
+              height="603"
+              align="overlap"
+              space="0"
+              padding="0"
+              background="0">
+
+            <sprite name="world_switcher_panel"
+                    width="432"
+                    height="603"
+                    texture="Components/UI/WorldSwitcherAssets/world_switcher_panel.png" />
+
+            <button name="sandboxButton"
+                    align="overlap,left,top"
+                    pos_x="77"
+                    pos_y="124"
+                    width="278"
+                    height="75"
+                    background="0">
+                <text color="#00000000"></text>
+            </button>
+
+            <button name="instructionButton"
+                    align="overlap,left,top"
+                    pos_x="77"
+                    pos_y="228"
+                    width="278"
+                    height="75"
+                    background="0">
+                <text color="#00000000"></text>
+            </button>
+
+            <button name="examButton"
+                    align="overlap,left,top"
+                    pos_x="77"
+                    pos_y="332"
+                    width="278"
+                    height="75"
+                    background="0">
+                <text color="#00000000"></text>
+            </button>
+
+            <button name="closeButton"
+                    align="overlap,left,top"
+                    pos_x="153"
+                    pos_y="442"
+                    width="117"
+                    height="91"
+                    background="0">
+                <text color="#00000000"></text>
+            </button>
+        </vbox>
+    </window>
+</ui>

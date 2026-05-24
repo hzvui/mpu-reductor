@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="52d4f790f0e325ab11789b873e6e9b718eebdfe1" base_material="b585e8fa6555e59e9003b75c3a8db54d37752459">
+	<parameter name="outline_size" expression="0">2</parameter>
+	<parameter name="outline_color" expression="0">0.305882365 0.450980395 0.56078434 1</parameter>
+</material>

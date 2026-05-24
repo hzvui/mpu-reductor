@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>4a6e53a5956113563768b70343d06b9f315fa3bf</guid>
+	<type>material</type>
+	<hash>3995f13</hash>
+	<runtimes>
+		<runtime id="4a6e53a5956113563768b70343d06b9f315fa3bf" name="bagro" link="0" type="5"/>
+	</runtimes>
+	<parameters>
+		<parameter type="bool" name="unchanged">1</parameter>
+	</parameters>
+</asset>

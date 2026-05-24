@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRInstructionDisplay" guid="dcc2d3b567be47b9b6a169e6c60f0022f9d229fe" parent="3b473469bc2f72b4e61f7e83d33b9206f539c1ad" editable="0">
+	<parameter name="vrOnly" type="toggle">0</parameter>
+	<parameter name="showDescription" type="toggle">1</parameter>
+	<parameter name="panelPadding" type="int">20</parameter>
+	<parameter name="titleHeight" type="int">70</parameter>
+	<parameter name="imageAreaX" type="int">20</parameter>
+	<parameter name="imageAreaY" type="int">85</parameter>
+	<parameter name="imageAreaWidth" type="int">472</parameter>
+	<parameter name="imageAreaHeight" type="int">407</parameter>
+	<parameter name="fontSize" type="int">24</parameter>
+</property>

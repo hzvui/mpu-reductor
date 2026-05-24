@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="QuizController" guid="c4cc469f6dd55932c141ed9b8dfd0f91a32b60b5" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<struct name="QuizQuestion">
+		<parameter name="Question" type="string" title="Question Text">Введите вопрос</parameter>
+		<parameter name="Answer1" type="string" title="Answer 1">Вариант ответа 1</parameter>
+		<parameter name="Answer2" type="string" title="Answer 2">Вариант ответа 2</parameter>
+		<parameter name="Answer3" type="string" title="Answer 3">Вариант ответа 3</parameter>
+		<parameter name="Answer4" type="string" title="Answer 4">Вариант ответа 4</parameter>
+		<parameter name="CorrectAnswerIndex" type="int" title="Correct Answer (1-4)">1</parameter>
+	</struct>
+	<parameter name="ShowQuizOnStart" type="toggle">1</parameter>
+	<parameter name="CorrectAnswersToPass" type="int">3</parameter>
+	<parameter name="Questions" type="array" array_type="QuizQuestion"/>
+	<parameter name="ans1node" type="node" title="Кнопка A"/>
+	<parameter name="ans2node" type="node" title="Кнопка B"/>
+	<parameter name="ans3node" type="node" title="Кнопка C"/>
+	<parameter name="ans4node" type="node" title="Кнопка D"/>
+	<parameter name="ButtonPressThreshold" type="float" title="Порог нажатия по Z (м)">0.0199999996</parameter>
+	<parameter name="DelayBeforeNextQuestion" type="float" title="Задержка после ответа (с)">1</parameter>
+</property>

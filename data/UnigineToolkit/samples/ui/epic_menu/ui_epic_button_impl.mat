@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="bc2df70ad5fdcd393cee7bd40c095a26fcc13646" base_material="db6c77bda256b9236b012229cad1f6c04d93adbb">
+	<texture name="offset_texture">guid://8bdce5c628c9753998ceb2708da5cfe8df02f5c2</texture>
+	<texture name="distortion_texture">guid://8baa0631703930d425599a934979dc1b77548c3c</texture>
+</material>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9cb32970bf369ef175439bf32b835c5f43dfddde</guid>
+	<type>fbx</type>
+	<hash>9cf704f4</hash>
+	<runtimes>
+		<runtime id="9cb32970bf369ef175439bf32b835c5f43dfddde" name="М†£≠®в≠л© ™а†≠.fbx" link="0"/>
+		<runtime id="07168006eab8cbb0c2a459fff20bb5f88be1aba5" name="М†£≠®в≠л© ™а†≠.node" link="1" type="3">
+			<parameters>
+				<parameter type="string" name="id">aaf814ac</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="cc5bd4223146d2fbab5d045d13fd03fc046568c0" name="body_1_51.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="620c70a89058aa940192a949ae73628a1811c51f" name="body_1_50.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="33a77a2407350efcd142aed7406c244fc9e74ff2" name="assembly~1610.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="6bffee1a710515b9e863d5a3fd26cc8475aa6ea9" name="assembly~1607.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="13ceebf6f3652d5437a549e157d522c2ecaee7f4" name="body_1_47.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="8b1124dc2cf436cd7804058d533810d4988ff2c3" name="assembly~1601.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="25ee6e188c214228aec027fb1dcfa8150b82f946" name="body_1_45.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="cc1b156e64b62db41ee6c387a3c11e0c593d7fed" name="body_1_44.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="c28ad90a67be500b68d1dfa5b68907dec3abe068" name="body_1_43.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="a947b450afd77804564d9e117438851491bac8a7" name="body_1_42.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="b05bb94c0c1d39f9fe05eb5fc32f067ea72cadda" name="body_1_41.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="c0810a029d4686bbe1afc7abc1626da18142a371" name="body_1_40.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="d1e26f5ef03eaf8e3d3749a98b8ab34d4ff9461c" name="body_1_39.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="330753048de1c312eb2ab6d54042bf1976c2aacb" name="body_1_38.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="24964fc0869fa44c13341d038ae6747f823181ae" name="body_1_37.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="f8b41fd699bffbb46223c60f19f412f13c9bdd35" name="body_1_36.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="b1adc2f294c269de1a6a4bed9985ac7804a94d10" name="assembly~1376.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="e4b274f8dbddeca7b582d3d920007e55744c3d2f" name="3dgeom~17398_3.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="7fcc65742620c2ca672520e7f35fc5867e45c8c2" name="3dgeom~17397_3.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="3eb3eaea90ac4426512de2b3c78ba3f70ee97139" name="body_1_34.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="161e27c68cbb53b770c3ea71408e0aca0ff76944" name="assembly~1366.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="faeace2cd74ae463beadb91d1a778fd0e79463d3" name="assembly~1364.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="04a76e685ba30df39e919b0bf1e08807de591716" name="assembly~1360.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="94513f3ee755ce15fb2381976cff7107474de37d" name="3dgeom~17431_3.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="fad231da03bbb92a8f2569357d1c71b41b3c4eb8" name="3dgeom~17430_3.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="a80552a048a3d97210f76aa189cc48f155d442b7" name="assembly~1352.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="8c801e9c8c866b3fbb746f6f79a05ba1aeaa40aa" name="3dgeom~17431_2.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="7dc230d2b140412859e846bbdf9bbd724171f801" name="3dgeom~17430_2.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="af29b52eb60a77422afc4c39e0a7fb4f3021f16c" name="body_1_31.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="f8be36546818f41a8e642c6529698d43c7e53ddb" name="assembly~1342.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="83d26a104520833f9caec213ead9011dc41b597e" name="assembly~1340.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="cd7613a67e2e0af90152161f631725d3d4c8b2c5" name="assembly~1336.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="ffd9c5c2c36162086086577d93f505f277178560" name="assembly~1334.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="9c2ced48b652b9ffabb48269431e6990ae24f93f" name="assembly~1332.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="c5f184c4f12a56572febf6f766cfee0726c5b592" name="body_1_29.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="85297bba58160a7b09cd13c329294390b61357c9" name="assembly~1326.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="d1c0b796571ebc2e2f558f014a97d3b7c3057e94" name="assembly~1324.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="42f82b7c9211fd7bd3a930ad459e52d1b09958e3" name="assembly~1322.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="cbfbe2b8b0c600b7f9c5b21b7ddd0c68fbcde8e6" name="assembly~1320.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="a03a3d0e3656396b5d3fa3a7484d8541cf256b0d" name="assembly~1318.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="c1fa1eaa717d7039b71436c592bbf7421e419108" name="assembly~1316.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="89c9e4f053ff5e9376873b315aee70710f5480c7" name="assembly~1314.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="e30f37ecc7a2c722d827d77ff53dcd524277c77a" name="body_4_2.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="db3b6ba2bfb79ca70a2e69cb6bc93c37d0e8b091" name="assembly~1305.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="9f32cefe868c2853b888d2c9c9163ba6ccc2b0bc" name="assembly~1303.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="a3034da44be5b4c409dbe5f5c62f46d87718d4eb" name="assembly~1301.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="5dbc78600a7f11af22f48b23b365009bf87a654e" name="assembly~1299.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="ccc95b76666cafc581204a2f8443c22183a12c55" name="assembly~1297.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="d03cdc92fb53ce851eda270d702765d3779511b0" name="assembly~1295.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="33b0d998722e77a37c80b4f95a095de46e3cf94f" name="assembly~1292.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="f4bbd814721826d48ee8310705738ff379941662" name="assembly~1290.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="e39da08acbb16301e04268d33d6e355599712259" name="assembly~1288.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="fbe39b6680c23cb4951337918b613948758e27e4" name="assembly~1285.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="17be3ccca3406041e2df6c3d94cba6cebdcfd1f3" name="assembly~1283.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">a9f57e2f</parameter>
+			</parameters>
+		</runtime>
+	</runtimes>
+	<parameters>
+		<parameter type="float" name="angular_deflection">0.699999988</parameter>
+		<parameter type="bool" name="asset_name_as_prefix">0</parameter>
+		<parameter type="string" name="base_material_mode">unique_material_graph</parameter>
+		<parameter type="float" name="bound_size">10000</parameter>
+		<parameter type="bool" name="create_transform_bones_for_joints">0</parameter>
+		<parameter type="float" name="fps">30</parameter>
+		<parameter type="string" name="front_axis">default</parameter>
+		<parameter type="bool" name="import_animations">1</parameter>
+		<parameter type="bool" name="import_bones_without_skin">1</parameter>
+		<parameter type="bool" name="import_cameras">1</parameter>
+		<parameter type="bool" name="import_lights">1</parameter>
+		<parameter type="bool" name="import_materials">1</parameter>
+		<parameter type="string" name="import_materials_mode">take_by_name_or_create</parameter>
+		<parameter type="bool" name="import_meshes">1</parameter>
+		<parameter type="bool" name="import_morph_targets">0</parameter>
+		<parameter type="bool" name="import_tangent_space">0</parameter>
+		<parameter type="bool" name="import_textures">1</parameter>
+		<parameter type="bool" name="invert_gchannel_for_normal_maps">0</parameter>
+		<parameter type="bool" name="joints_reorientation">0</parameter>
+		<parameter type="string" name="lightmaps">{&quot;guid://7fcc65742620c2ca672520e7f35fc5867e45c8c2&quot;:{&quot;mtl49&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://e4b274f8dbddeca7b582d3d920007e55744c3d2f&quot;:{&quot;mtl4a&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://7dc230d2b140412859e846bbdf9bbd724171f801&quot;:{&quot;mtl50&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://fad231da03bbb92a8f2569357d1c71b41b3c4eb8&quot;:{&quot;mtl50&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://8c801e9c8c866b3fbb746f6f79a05ba1aeaa40aa&quot;:{&quot;mtl51&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://94513f3ee755ce15fb2381976cff7107474de37d&quot;:{&quot;mtl51&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://17be3ccca3406041e2df6c3d94cba6cebdcfd1f3&quot;:{&quot;mtl37&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://fbe39b6680c23cb4951337918b613948758e27e4&quot;:{&quot;mtl38&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://e39da08acbb16301e04268d33d6e355599712259&quot;:{&quot;mtl37&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://f4bbd814721826d48ee8310705738ff379941662&quot;:{&quot;mtl38&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://33b0d998722e77a37c80b4f95a095de46e3cf94f&quot;:{&quot;mtl36&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://d03cdc92fb53ce851eda270d702765d3779511b0&quot;:{&quot;mtl39&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://ccc95b76666cafc581204a2f8443c22183a12c55&quot;:{&quot;mtl3a&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://5dbc78600a7f11af22f48b23b365009bf87a654e&quot;:{&quot;texture3b&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://a3034da44be5b4c409dbe5f5c62f46d87718d4eb&quot;:{&quot;mtl40&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://9f32cefe868c2853b888d2c9c9163ba6ccc2b0bc&quot;:{&quot;mtl38&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://db3b6ba2bfb79ca70a2e69cb6bc93c37d0e8b091&quot;:{&quot;mtl36&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://89c9e4f053ff5e9376873b315aee70710f5480c7&quot;:{&quot;mtl47&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://c1fa1eaa717d7039b71436c592bbf7421e419108&quot;:{&quot;mtl41&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://a03a3d0e3656396b5d3fa3a7484d8541cf256b0d&quot;:{&quot;mtl42&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://cbfbe2b8b0c600b7f9c5b21b7ddd0c68fbcde8e6&quot;:{&quot;texture44&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://42f82b7c9211fd7bd3a930ad459e52d1b09958e3&quot;:{&quot;texture45&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://d1c0b796571ebc2e2f558f014a97d3b7c3057e94&quot;:{&quot;mtl46&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://85297bba58160a7b09cd13c329294390b61357c9&quot;:{&quot;mtl43&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://9c2ced48b652b9ffabb48269431e6990ae24f93f&quot;:{&quot;mtl49&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://ffd9c5c2c36162086086577d93f505f277178560&quot;:{&quot;mtl4a&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://cd7613a67e2e0af90152161f631725d3d4c8b2c5&quot;:{&quot;mtl49&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://83d26a104520833f9caec213ead9011dc41b597e&quot;:{&quot;mtl50&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://f8be36546818f41a8e642c6529698d43c7e53ddb&quot;:{&quot;mtl51&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://a80552a048a3d97210f76aa189cc48f155d442b7&quot;:{&quot;mtl50&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://04a76e685ba30df39e919b0bf1e08807de591716&quot;:{&quot;mtl50&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://faeace2cd74ae463beadb91d1a778fd0e79463d3&quot;:{&quot;mtl49&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://161e27c68cbb53b770c3ea71408e0aca0ff76944&quot;:{&quot;mtl4a&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://b1adc2f294c269de1a6a4bed9985ac7804a94d10&quot;:{&quot;mtl49&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://8b1124dc2cf436cd7804058d533810d4988ff2c3&quot;:{&quot;mtl5b&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://6bffee1a710515b9e863d5a3fd26cc8475aa6ea9&quot;:{&quot;mtl61&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://33a77a2407350efcd142aed7406c244fc9e74ff2&quot;:{&quot;mtl61&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://c5f184c4f12a56572febf6f766cfee0726c5b592&quot;:{&quot;mtl42&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://af29b52eb60a77422afc4c39e0a7fb4f3021f16c&quot;:{&quot;mtl50&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://3eb3eaea90ac4426512de2b3c78ba3f70ee97139&quot;:{&quot;mtl49&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://f8b41fd699bffbb46223c60f19f412f13c9bdd35&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://24964fc0869fa44c13341d038ae6747f823181ae&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://330753048de1c312eb2ab6d54042bf1976c2aacb&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://d1e26f5ef03eaf8e3d3749a98b8ab34d4ff9461c&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://c0810a029d4686bbe1afc7abc1626da18142a371&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://b05bb94c0c1d39f9fe05eb5fc32f067ea72cadda&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://a947b450afd77804564d9e117438851491bac8a7&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://c28ad90a67be500b68d1dfa5b68907dec3abe068&quot;:{&quot;mtl59&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://cc1b156e64b62db41ee6c387a3c11e0c593d7fed&quot;:{&quot;mtl5b&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://25ee6e188c214228aec027fb1dcfa8150b82f946&quot;:{&quot;mtl5b&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://13ceebf6f3652d5437a549e157d522c2ecaee7f4&quot;:{&quot;mtl5b&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://620c70a89058aa940192a949ae73628a1811c51f&quot;:{&quot;mtl61&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://cc5bd4223146d2fbab5d045d13fd03fc046568c0&quot;:{&quot;mtl61&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://e30f37ecc7a2c722d827d77ff53dcd524277c77a&quot;:{&quot;mtl38&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}}}</parameter>
+		<parameter type="float" name="linear_deflection">0.200000003</parameter>
+		<parameter type="string" name="lods">_lod_0,-1e+09,3,0,0,100,0,0,60;_lod_1,3,9,0,0,60,0,1,60;_lod_2,9,1e+09,0,0,30,0,1,60</parameter>
+		<parameter type="string" name="lods_mode">off</parameter>
+		<parameter type="string" name="material_guids">mtl36,4817dacc1893455bd0e7623d1fb96bdc0577d7f3,mtl37,0eff6bb2429b7303d8f1fb1b1565075bc3c27d61,mtl38,e3d98b0e5aa109da882f09a74e9c454ae1c3e10d,mtl39,8eef90e48fd0b7058e26aa357ad6b7e6524a9f2b,mtl3a,8b62b8e64aa9c8b552f6e45f65e5eebad9282705,mtl40,dca0c75af37dbb8bf164e7e3c25bd39f80dee6e9,mtl41,1b7f01b498b5f788f1c53b45594551711ce2e1bb,mtl42,cc5a7e5e2c0b65c12f8bcf374284423387d3a01d,mtl43,8634a59c240a1495a5a8554d8988c52bd4e4dc83,mtl46,e8e25daa4dbdbc52541a0c734c861de28a5954f9,mtl47,c43a38022a63aaaeb99e8dabfce7bc5f8f827971,mtl49,23d9df86fd92ac0c898eaf7fb1c7a575d387e525,mtl4a,1dbc66841ea2218f76fcd05590e31fcc79dae84b,mtl50,a303d8529285472ff736843bc8a0e269e3739981,mtl51,a868007061e80e19bd3efcb1070fc3a2a5cfe647,mtl59,ca4f1df03400053fbfe5e831a098682d233865c7,mtl5b,6a21d1d2c6090a3bbb597bbb73ddf0a1a7c0e501,mtl61,ab1d9c042829e0ee7bffb3d5df23091cdde7dfcb,texture3b,ce69cc380807519f19ea3c19dc5936a628526b6f,texture44,49b14236dde1f62f7716f7efd4cbc9d62b385415,texture45,b142020885a8d4ec7b1df629a02ad08c348cc6ff</parameter>
+		<parameter type="bool" name="merge_similar_materials">0</parameter>
+		<parameter type="bool" name="merge_static_meshes">0</parameter>
+		<parameter type="bool" name="merge_surfaces_by_materials">0</parameter>
+		<parameter type="float" name="morph_targets_normals_angle">180</parameter>
+		<parameter type="string" name="morph_targets_normals_mode">import</parameter>
+		<parameter type="bool" name="need_repivot">0</parameter>
+		<parameter type="bool" name="need_split">0</parameter>
+		<parameter type="bool" name="need_triagulate">1</parameter>
+		<parameter type="int" name="num_lods">3</parameter>
+		<parameter type="string" name="prefix_materials"/>
+		<parameter type="string" name="resolution">256</parameter>
+		<parameter type="float" name="scale">1</parameter>
+		<parameter type="bool" name="skip_empty_nodes">0</parameter>
+		<parameter type="int" name="smooth_animation_size">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_0">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_1">0</parameter>
+		<parameter type="string" name="up_axis">default</parameter>
+		<parameter type="bool" name="use_instances">1</parameter>
+		<parameter type="int" name="uv_ch">1</parameter>
+		<parameter type="string" name="uv_unwrap_version">xatlas_v1</parameter>
+		<parameter type="bool" name="vertex_cache">1</parameter>
+		<parameter type="string" name="workflow">metalness</parameter>
+	</parameters>
+</asset>

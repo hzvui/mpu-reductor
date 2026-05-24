@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="WidgetMenuUIHand" guid="06955d6ec70bcf22a58e9d195db513f1bfa41661" parent="657ecdbbfc83135a26777f86012da3587b67be0c" editable="0">
+	<struct name="DrugObject">
+		<parameter name="cloneMaterial" type="material"/>
+		<parameter name="snapDistance" type="float" title="Snap Distance" group="VR Transform Movable Object" min="0.01" max="1">0.200000003</parameter>
+		<parameter name="isLearningWorld" type="toggle" title="Мир изучения" group="Миры">0</parameter>
+		<parameter name="isAssemblyWorld" type="toggle" title="Мир последовательной сборки" group="Миры">0</parameter>
+		<parameter name="isExamWorld" type="toggle" title="Мир экзамена" group="Миры">0</parameter>
+	</struct>
+	<parameter name="UiPath" type="file" filter=".ui"/>
+	<parameter name="drugObject" type="property" filter="11b271e3bd5f3617937b461bd6d95673c5c9d8b0" flags="internal"/>
+	<parameter name="objectGui" type="node" filter="ObjectGui"/>
+	<parameter name="movingAllObject" type="toggle">0</parameter>
+</property>

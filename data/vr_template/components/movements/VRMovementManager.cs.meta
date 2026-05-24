@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>d5da5e3e4e2070851de6a82013423cff9000a652</guid>
+	<type>component</type>
+	<hash>f8eda4a6</hash>
+	<runtimes>
+		<runtime id="d5da5e3e4e2070851de6a82013423cff9000a652" name="VRMovementManager.cs" link="0"/>
+		<runtime id="b7b50bc8d9da3c8729d0d03ae4aaa251afae777c" name="VRMovementManager.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

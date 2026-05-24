@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>3f495ba6d6e98c1628aefe1f5b3d88d1bf8d5ac5</guid>
+	<type>material_graph</type>
+	<hash>6ac148b8</hash>
+	<runtimes>
+		<runtime id="3f495ba6d6e98c1628aefe1f5b3d88d1bf8d5ac5" name="texture6.mgraph" link="0"/>
+		<runtime id="352175489d046e1ce00baa69839e6d491657e13f" name="texture6" link="1" type="5"/>
+	</runtimes>
+</asset>

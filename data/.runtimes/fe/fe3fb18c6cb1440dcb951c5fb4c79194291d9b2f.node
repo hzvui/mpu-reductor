@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="1158808778" name="Bogie765">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="ObjectMeshStatic" id="1677438369" immovable="1" name="Рама тележки">
+			<mesh_name>guid://70fb9f024ead2e8e282a32eb95494c5a465b8ec2</mesh_name>
+			<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+			<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.43392047 -0.37076923 0.6092391 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="203287180" name="Подвешивание Двигателя 1">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.74997306 -1.7072424 0.40683243 1.0</transform>
+			<node type="ObjectMeshStatic" id="756262011" immovable="1" name="Промежуточный кронштейн двигателя">
+				<mesh_name>guid://5cdc119e0d7cd821cbae72a9e46ca5973ae87f39</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Material #38" intersection="1" material="76c1d3ba8c8c7e31730f0f55959af91ae10605e5"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>-2.0641963e-07 1 -8.7422777e-08 0.0 -0.86602539 -1.3505324e-07 0.49999997 0.0 -0.49999997 -1.7892015e-07 -0.86602539 0.0 0.066115618 -0.1271396 0.13699976 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1778012062" name="Подвешивание Двигателя 2">
+			<transform>-1 -6.5168274e-07 -8.7422755e-08 0.0 -8.7422812e-08 8.742272e-08 1 0.0 -6.5168274e-07 1 -8.7422777e-08 0.0 -0.10894326 0.96130085 0.40683228 1.0</transform>
+			<node type="ObjectMeshStatic" id="541848165" immovable="1" name="Промежуточный кронштейн двигателя 1">
+				<mesh_name>guid://38508004058277819fca041509a47864497f1f44</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Material #38" intersection="1" material="76c1d3ba8c8c7e31730f0f55959af91ae10605e5"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>-2.0641961e-07 1 -8.7422777e-08 0.0 -0.86602539 -1.3505324e-07 0.50000006 0.0 -0.50000006 -1.7892016e-07 -0.86602539 0.0 0.066115528 -0.12713954 0.13699985 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1320910976" name="Тормоза">
+			<transform>0.96274197 8.4165578e-08 -8.4165585e-08 0.0 8.4165578e-08 7.1054274e-15 0.96274197 0.0 8.4165578e-08 -0.96274197 0 0.0 -0.42449868 -0.4210816 0.43779033 1.0</transform>
+			<node type="ObjectMeshStatic" id="2108127711" immovable="1" name="Блок тормоз">
+				<mesh_name>guid://e229ac0072b5a5cf7f63fe03319995b5abfca1d3</mesh_name>
+				<surface name="Material #1172" intersection="1" material="3a128cae0ddcd52df88fd579c52d60e3af1f5609"/>
+				<surface name="BlokTormozColor" intersection="1" material="f98b1272bb395e725ab8392da5839aad002f15bd"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Braun" intersection="1" material="23fffe2a52b62eb171e69c05ceb02bdf15303695"/>
+				<transform>0.040913999 3.5768164e-09 -3.5768155e-09 0.0 3.576816e-09 -6.6657355e-09 0.040913999 0.0 3.5768157e-09 -0.040913999 -6.6657364e-09 0.0 -0.85059613 -1.4901161e-07 0.33679581 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1061551538" immovable="1" name="Блок тормоз со стояночным">
+				<mesh_name>guid://b2bda4d61b602dbb810ec54f779c5f6d6e583d16</mesh_name>
+				<surface name="7600_255_48_48_1" intersection="1" material="90205c9ab728604ef6988cb527b284e8e1682b45"/>
+				<surface name="BlokTormozColor" intersection="1" material="6e8876e2dcb852d39b3a97dd563c7dc6855bc86d"/>
+				<surface name="Material #1172" intersection="1" material="7251ef0ac4af0c1d2657e1654827dc3449f0e3f5"/>
+				<surface name="7600_152_170_175_1" intersection="1" material="5845c65679ac9d87e129ba8166a91cf867cf8111"/>
+				<surface name="7600_125_125_125_1" intersection="1" material="b1d78f52b4f5e00ba6a8da8d927aa56fdaefbf1d"/>
+				<surface name="7600_225_245_255_1" intersection="1" material="afe002e6ef7792a02419b8d10dd04cdaf4662361"/>
+				<surface name="7600_153_255_255_1" intersection="1" material="af14761e1d5fbda9db1ae529c908972e1ace11b9"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="7600_255_232_98_1" intersection="1" material="a5ddd38ea11a1f7b756098d9fa6f415c2286d169"/>
+				<surface name="Braun" intersection="1" material="23fffe2a52b62eb171e69c05ceb02bdf15303695"/>
+				<transform>0.040913999 3.5768164e-09 -3.5768155e-09 0.0 3.576816e-09 -6.6657355e-09 0.040913999 0.0 3.5768157e-09 -0.040913999 -6.6657364e-09 0.0 -0.84888327 -0.00013777614 -0.45044827 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="477348201" immovable="1" name="Болт блоктормоза ">
+				<mesh_name>guid://45dd6932128d6fb4f011a4edd614ea17f666d17d</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.040913999 3.5768164e-09 -3.5768155e-09 0.0 3.576816e-09 -6.6657355e-09 0.040913999 0.0 3.5768157e-09 -0.040913999 -6.6657364e-09 0.0 -0.89497066 0.32765198 -0.57345086 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="815831988" immovable="1" name="Болт блоктормоза 1">
+				<mesh_name>guid://454411f81c515ab1289cd519d0f8779b2c5464b8</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.040913999 3.5768164e-09 -3.5768155e-09 0.0 3.576816e-09 -6.6657355e-09 0.040913999 0.0 3.5768157e-09 -0.040913999 -6.6657364e-09 0.0 -0.84768629 0.1364367 -0.40198076 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1731498883" immovable="1" name="Болт блоктормоза 2">
+				<mesh_name>guid://5c3d65b461fc56bbfea0b1e7d19d6c90f2d160b7</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.040913999 3.5768164e-09 -3.5768155e-09 0.0 3.576816e-09 -6.6657355e-09 0.040913999 0.0 3.5768157e-09 -0.040913999 -6.6657364e-09 0.0 -0.84768611 0.1364367 0.29462376 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1420534534" immovable="1" name="Болт блоктормоза 3">
+				<mesh_name>guid://915b5feadf6fd940456ab5f35e8567a26f78c6aa</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.040913999 3.5768164e-09 -3.5768155e-09 0.0 3.576816e-09 -6.6657355e-09 0.040913999 0.0 3.5768157e-09 -0.040913999 -6.6657364e-09 0.0 -0.89649129 0.32765201 0.46587148 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1471192749" immovable="1" name="Гайка блоктормоза 4">
+				<mesh_name>guid://25dc12065f01402c243e7371e2b652bf6b52c601</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-8.4723212e-08 -0.51934987 0.89954072 0.0 1.0387 -1.6906418e-07 2.2070308e-10 0.0 1.4630353e-07 0.89954072 0.51934987 0.0 -0.98325264 0.0048542619 0.46041408 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="243593256" immovable="1" name="Гайка блоктормоза 3">
+				<mesh_name>guid://0e6bdb2c8ce47b8f1185ae5d05c64b6800a0676c</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>5.2582328e-07 -0.51934987 -0.8995406 0.0 -1.0387 -3.5067632e-07 -4.0470536e-07 0.0 -1.0134193e-07 0.8995406 -0.51934987 0.0 -0.83972788 0.3285087 0.46585914 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1690768743" immovable="1" name="Гайка блоктормоза 2">
+				<mesh_name>guid://758852a8e02cea46a2b3dc0b62ce0c5f47553bdb</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>5.2582328e-07 -0.51934987 -0.8995406 0.0 -1.0387 -3.5067632e-07 -4.0470536e-07 0.0 -1.0134193e-07 0.8995406 -0.51934987 0.0 -0.74159282 0.13672 0.29433936 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1143018394" immovable="1" name="Гайка блоктормоза 5">
+				<mesh_name>guid://2195a43eb12b5bf73d2768d786f1867aa9ff3f7e</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-8.4723212e-08 -0.51934987 0.89954072 0.0 1.0387 -1.6906418e-07 2.2070308e-10 0.0 1.4630353e-07 0.89954072 0.51934987 0.0 -0.98325253 0.0048542321 -0.56809211 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1240878641" immovable="1" name="Гайка блоктормоза 1">
+				<mesh_name>guid://1d7aa01a8f5fc80d1b4622356f8a2f5ac4ff60c5</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>5.2582328e-07 -0.51934987 -0.8995406 0.0 -1.0387 -3.5067632e-07 -4.0470536e-07 0.0 -1.0134193e-07 0.8995406 -0.51934987 0.0 -0.74159288 0.13672 -0.4016892 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1138848220" immovable="1" name="Гайка блоктормоза ">
+				<mesh_name>guid://328ccfa03b0bbb28e28493e1c5de03c571325b60</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>5.2582328e-07 -0.51934987 -0.8995406 0.0 -1.0387 -3.5067632e-07 -4.0470536e-07 0.0 -1.0134193e-07 0.8995406 -0.51934987 0.0 -0.83700645 0.32850868 -0.57317185 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="549151627" name="Тормоза001">
+			<transform>0.96274197 8.4165578e-08 -8.4165585e-08 0.0 8.4165578e-08 7.1054274e-15 0.96274197 0.0 8.4165578e-08 -0.96274197 0 0.0 0.70394576 -0.42108148 0.43779033 1.0</transform>
+			<node type="ObjectMeshStatic" id="1211065198" immovable="1" name="Болт блоктормоза 4">
+				<mesh_name>guid://6c0726dc3fc956250d48606fee9a8b5cf8c5d73f</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.040913999 -3.5768151e-09 -5.0944505e-23 0.0 1.0268265e-15 -1.0242552e-08 -0.040913999 0.0 3.5768148e-09 -0.040913999 1.0242552e-08 0.0 -0.32336006 0.13643679 -0.40198073 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2117260277" immovable="1" name="Болт блоктормоза 5">
+				<mesh_name>guid://499285d21d999c886efc81fb23e814e9b764fb92</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.040913999 -3.5768151e-09 -5.0944505e-23 0.0 1.0268265e-15 -1.0242552e-08 -0.040913999 0.0 3.5768148e-09 -0.040913999 1.0242552e-08 0.0 -0.3260251 0.13643679 0.29462382 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="409228496" immovable="1" name="Болт блоктормоза 6">
+				<mesh_name>guid://e95ce76e93b2fb23d1c635392b979bdf5a0de5c9</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.040913999 -3.5768151e-09 -5.0944505e-23 0.0 1.0268265e-15 -1.0242552e-08 -0.040913999 0.0 3.5768148e-09 -0.040913999 1.0242552e-08 0.0 -0.27767599 0.32765207 -0.5734508 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1000481263" immovable="1" name="Болт блоктормоза 7">
+				<mesh_name>guid://11d3235459268a176e91c9a543f8bf91c952b494</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.040913999 -3.5768151e-09 -5.0944505e-23 0.0 1.0268265e-15 -1.0242552e-08 -0.040913999 0.0 3.5768148e-09 -0.040913999 1.0242552e-08 0.0 -0.27804628 0.3276521 0.46587148 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="763815554" immovable="1" name="Гайка блоктормоза 6">
+				<mesh_name>guid://1319d6500148068257ef6313846287890c0916e3</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-8.4723212e-08 -0.51934987 0.89954072 0.0 1.0387 -6.1830548e-08 6.2132038e-08 0.0 2.2480833e-08 0.89954072 0.51934987 0.0 -0.33384895 0.32850876 -0.57317185 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1322415097" immovable="1" name="Гайка блоктормоза 7">
+				<mesh_name>guid://7cb158a664253758a0d3e55fb9693d6fb42e8ee6</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>9.6888897e-08 -0.51934987 -0.8995406 0.0 -1.0387 -2.4344266e-07 2.8674002e-08 0.0 -2.2516454e-07 0.8995406 -0.51934987 0.0 -0.42632887 0.13672003 -0.4016892 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1789201668" immovable="1" name="Гайка блоктормоза 8">
+				<mesh_name>guid://0fbbfc023ba469e7be2c707db0bb22a0e431d90d</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-8.4723212e-08 -0.51934987 0.89954072 0.0 1.0387 -6.1830548e-08 6.2132038e-08 0.0 2.2480833e-08 0.89954072 0.51934987 0.0 -0.4280808 0.13672003 0.29433939 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="795096211" immovable="1" name="Гайка блоктормоза 9">
+				<mesh_name>guid://05c64a4833b01b5442a1d3a9b77d455fe1b72708</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-8.4723212e-08 -0.51934987 0.89954072 0.0 1.0387 -6.1830548e-08 6.2132038e-08 0.0 2.2480833e-08 0.89954072 0.51934987 0.0 -0.33499381 0.32850879 0.46585914 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="869478614" immovable="1" name="Гайка блоктормоза 10">
+				<mesh_name>guid://5337950425576ae7f60447f7a496e13f7c111ec7</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-2.248119e-07 -0.51934987 -0.8995406 0.0 -1.0387 -1.3620904e-07 3.3823073e-07 0.0 -2.8707586e-07 0.8995406 -0.51934987 0.0 -0.1876539 0.0048543513 0.46041411 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1216590397" immovable="1" name="Гайка блоктормоза 11">
+				<mesh_name>guid://8c9eb0baf40c570f166db70306d5599c5cffcd7a</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-8.4723212e-08 -0.51934987 0.89954072 0.0 1.0387 4.5403045e-08 1.2404337e-07 0.0 -1.0134187e-07 0.89954072 0.51934987 0.0 -0.18891943 0.0048543215 -0.56809181 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1276661368" immovable="1" name="Блок тормоз 1">
+				<mesh_name>guid://bf3a31d60f27b2a67d3ad801365dcd83f234fe91</mesh_name>
+				<surface name="Material #1172" intersection="1" material="b9475bc24692afe02e56013d4140364e424df9cd"/>
+				<surface name="BlokTormozColor" intersection="1" material="f98b1272bb395e725ab8392da5839aad002f15bd"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Braun" intersection="1" material="23fffe2a52b62eb171e69c05ceb02bdf15303695"/>
+				<transform>-0.040913999 -3.5768151e-09 -5.0944505e-23 0.0 1.0268265e-15 -1.0242552e-08 -0.040913999 0.0 3.5768148e-09 -0.040913999 1.0242552e-08 0.0 -0.3223722 -8.9406967e-08 -0.47584453 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1923530615" immovable="1" name="Блок тормоз со стояночным 1">
+				<mesh_name>guid://307cf87c9bb61e49fce975ed52e449d482b6a6bc</mesh_name>
+				<surface name="7600_255_48_48_1" intersection="1" material="90205c9ab728604ef6988cb527b284e8e1682b45"/>
+				<surface name="BlokTormozColor" intersection="1" material="6e8876e2dcb852d39b3a97dd563c7dc6855bc86d"/>
+				<surface name="Material #1172" intersection="1" material="2e0da4fe21c55d646f43f089f9bad18de6bc9519"/>
+				<surface name="7600_152_170_175_1" intersection="1" material="5845c65679ac9d87e129ba8166a91cf867cf8111"/>
+				<surface name="7600_125_125_125_1" intersection="1" material="b1d78f52b4f5e00ba6a8da8d927aa56fdaefbf1d"/>
+				<surface name="7600_225_245_255_1" intersection="1" material="afe002e6ef7792a02419b8d10dd04cdaf4662361"/>
+				<surface name="7600_153_255_255_1" intersection="1" material="af14761e1d5fbda9db1ae529c908972e1ace11b9"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="7600_255_232_98_1" intersection="1" material="a5ddd38ea11a1f7b756098d9fa6f415c2286d169"/>
+				<surface name="Braun" intersection="1" material="23fffe2a52b62eb171e69c05ceb02bdf15303695"/>
+				<transform>-0.040913999 -3.5768151e-09 -5.0944505e-23 0.0 1.0268265e-15 -1.0242552e-08 -0.040913999 0.0 3.5768148e-09 -0.040913999 1.0242552e-08 0.0 -0.3253437 -0.00014203787 0.34204602 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="835655274" name="Связь кузова с тележкой">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.43332821 -1.6352495 0.64047122 1.0</transform>
+			<node type="ObjectMeshStatic" id="2000376513" immovable="1" name="Труба">
+				<mesh_name>guid://3ce2d6f8da40a0d4ecd0b31b09174db7ee8052eb</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 1.7484558e-07 7.7622384e-14 0.0 1.7484558e-07 -1 -8.6625153e-07 0.0 -7.6267429e-14 8.6625153e-07 -1 0.0 2.9802322e-08 -1.1324883e-06 -1.2683681 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="38014252" immovable="1" name="Гайка нижняя шкворня связь с кузовом">
+				<mesh_name>guid://63a8620e91f765b2f2445ae74a025c5292efcb4e</mesh_name>
+				<surface name="Material #1158" intersection="1" material="979a7dc674aa3ade2fdde0310828dcb0e13462c1"/>
+				<transform>1 1.7484558e-07 7.7622384e-14 0.0 1.7484558e-07 -1 -8.6625153e-07 0.0 -7.6267429e-14 8.6625153e-07 -1 0.0 0 -1.1324883e-06 -9.3874419e-08 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1081026203" name="Установка держателя редуктора">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.91464746 0.10369574 0.42955577 1.0</transform>
+			<node type="ObjectMeshStatic" id="278440766" immovable="1" name="Болт держателя редуктора 2">
+				<mesh_name>guid://f2f71cea842faf833ecbafc576dc6dde183b5a55</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>5.5233505e-07 2.1855701e-07 1 0.0 4.3711488e-08 -1 2.1855696e-07 0.0 1 4.371136e-08 -5.5233505e-07 0.0 -0.074637294 0.1968933 0.037679866 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="561535365" immovable="1" name="Болт держателя редуктора 1">
+				<mesh_name>guid://d71121f0c2efbb139061b4711d710ea4efbd67b0</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>5.5233505e-07 2.1855701e-07 1 0.0 4.3711488e-08 -1 2.1855696e-07 0.0 1 4.371136e-08 -5.5233505e-07 0.0 0.0692361 0.19601908 0.037679862 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="557022496" immovable="1" name="Тяга держателя редуктора">
+				<mesh_name>guid://62dd502c26b7883945f0887f6ba92fe9008d574f</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="361d29366de6db13563929e168e852d29027c871"/>
+				<transform>0.042109001 3.6812862e-09 -3.6812857e-09 0.0 3.6812862e-09 -6.860426e-09 0.042109001 0.0 3.6812859e-09 -0.042109001 -6.8604269e-09 0.0 0 -0.010788321 0.0052344752 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="671550975" immovable="1" name="Болт держателя редуктора 3">
+				<mesh_name>guid://bc5180a278a0c90adcb0750b0eda8bd91b1cdc62</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-1.2440492e-07 -1.0013301e-07 -0.763592 0.0 -3.3377685e-08 0.763592 -1.0013301e-07 0.0 0.763592 3.3377663e-08 -1.2440493e-07 0.0 -0.070705354 -0.19340894 -0.024974527 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1917141842" immovable="1" name="Болт держателя редуктора 4">
+				<mesh_name>guid://afe3913ef831698876d57bc96b5cf7e8a2473059</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-1.2440492e-07 -1.0013301e-07 -0.763592 0.0 -3.3377685e-08 0.763592 -1.0013301e-07 0.0 0.763592 3.3377663e-08 -1.2440493e-07 0.0 0.071838498 -0.19340892 -0.024974531 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="902302345" name="Установка держателя редуктора 1">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 0.05996434 -0.83699942 0.42955577 1.0</transform>
+			<node type="ObjectMeshStatic" id="858460756" immovable="1" name="Тяга держателя редуктора 2">
+				<mesh_name>guid://7b53faa4000943a5b88bd3354ce3c61f9000dde4</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="361d29366de6db13563929e168e852d29027c871"/>
+				<transform>-0.042109001 -3.6812839e-09 2.0079135e-08 0.0 -2.0079135e-08 -1.0541714e-08 -0.042109001 0.0 3.6812893e-09 -0.042109001 1.0541712e-08 0.0 -0.0057813339 -0.010788321 -0.0052343924 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1226856867" immovable="1" name="Болт держателя редуктора 5">
+				<mesh_name>guid://6f9bf4a01240fbe6dff5ec2394ae8ce190270ff3</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-6.3975784e-07 1.3113409e-07 -1 0.0 1.3113406e-07 -1 -1.3113419e-07 0.0 -1 -1.3113413e-07 6.3975784e-07 0.0 -0.075017437 0.19601902 -0.037679728 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="397767334" immovable="1" name="Болт держателя редуктора 6">
+				<mesh_name>guid://2a2660765eeb87b2d54ce96f34dd36c3ad8094b6</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-6.3975784e-07 1.3113409e-07 -1 0.0 1.3113406e-07 -1 -1.3113419e-07 0.0 -1 -1.3113413e-07 6.3975784e-07 0.0 0.068855956 0.1968933 -0.037679717 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1854532045" immovable="1" name="Болт держателя редуктора 007">
+				<mesh_name>guid://6f55a2d2ef83723096af000d8cf91270ccfd049d</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.4651211e-07 -3.2891663e-08 0.75247401 0.0 -9.8675038e-08 0.75247401 3.2891691e-08 0.0 -0.75247401 -9.8675038e-08 1.4651209e-07 0.0 0.075913996 -0.19181778 0.022399953 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="563904712" immovable="1" name="Болт держателя редуктора 008">
+				<mesh_name>guid://28c1f6985923a232217556391eb4f536e873bd58</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.4651211e-07 -3.2891663e-08 0.75247401 0.0 -9.8675038e-08 0.75247401 3.2891691e-08 0.0 -0.75247401 -9.8675038e-08 1.4651209e-07 0.0 -0.064296395 -0.19181779 0.023068884 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1614359943" name="Правое подвешивание буксовое">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 0.75927037 0.98042011 0.48380628 1.0</transform>
+			<node type="ObjectMeshStatic" id="1504251194" immovable="1" name="Буксовый демпфер">
+				<mesh_name>guid://29faf8549fc29b65014d42070744675aa558a0d7</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-1.2270961e-08 2.3668418e-09 0.043494001 0.0 0.043494001 3.49117e-08 1.2270959e-08 0.0 3.49117e-08 -0.043494001 2.3668518e-09 0.0 0.0099959373 0 2.4955703e-08 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1878244177" name="Левое подвешивание буксовое">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 0.75927061 -1.7217065 0.4838064 1.0</transform>
+			<node type="ObjectMeshStatic" id="1398455420" immovable="1" name="Левоый буксовый демпфер">
+				<mesh_name>guid://07d0958a53d145c3529adc13350c038aa703c84a</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-1.2270961e-08 2.3668418e-09 0.043494001 0.0 0.043494001 3.49117e-08 1.2270959e-08 0.0 3.49117e-08 -0.043494001 2.3668518e-09 0.0 0.0099959373 0 -9.4253551e-08 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="121630123" name="Подвешивание буксовое 3">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -1.6321582 -1.7217065 0.4838064 1.0</transform>
+			<node type="ObjectMeshStatic" id="1225991950" immovable="1" name="буксовый демпфер">
+				<mesh_name>guid://0adca5a6c3e9f279d2934091111bc9b5c8a79b21</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-3.2837062e-09 1.9011837e-09 0.043494001 0.0 -0.043494001 -1.2789622e-08 -3.2837058e-09 0.0 1.2789622e-08 -0.043494001 1.9011848e-09 0.0 -0.010896206 0 2.9090108e-07 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1683325717" name="Подвешивание буксовое 4">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -1.6321584 0.98041987 0.48380628 1.0</transform>
+			<node type="ObjectMeshStatic" id="873331056" immovable="1" name=" буксовый демпфер">
+				<mesh_name>guid://a8b6c9cce39df84807fc017d514db0d15af9fa0c</mesh_name>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-3.2837062e-09 1.9011837e-09 0.043494001 0.0 -0.043494001 -1.2789622e-08 -3.2837058e-09 0.0 1.2789622e-08 -0.043494001 1.9011848e-09 0.0 -0.010896206 0 -7.1221535e-09 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1316437519" name="БУКСА 4">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -1.4798275 0.65305054 0.40860924 1.0</transform>
+			<node type="ObjectMeshStatic" id="1252922402" immovable="1" name="Пружина внутренняя 4">
+				<mesh_name>guid://5d31cf48e8b2802a51612e2b635a8b1fdfed6dfb</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>0.43670151 -3.4902506e-08 -0.43670124 0.0 3.2751295e-09 0.617589 -4.6084477e-08 0.0 0.43670124 3.027079e-08 0.43670151 0.0 0.024463654 0.058831275 -0.33624303 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1520272665" immovable="1" name="Пружина Наружная 4">
+				<mesh_name>guid://1e6af3de0d08ca3313e5b0f7e4687e3cf2d28b1e</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-0.9396925 -1.8452349e-07 -0.34202045 0.0 -1.5462312e-07 1 -1.1468703e-07 0.0 0.34202045 -5.4886282e-08 -0.9396925 0.0 0.024288654 0.053983033 -0.3359859 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="417835940" immovable="1" name="Букса001">
+				<mesh_name>guid://bd552dbab0162671376581555a234d3e0a7bf7e5</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Material #1194" intersection="1" material="8be6dc326eed804a3fd50bed92af44603b19787d"/>
+				<transform>-1 -1.7484555e-07 7.6427427e-15 0.0 -1.7484555e-07 1 -8.7422777e-08 0.0 -7.1054274e-15 8.7422777e-08 1 0.0 -0.0025817156 -0.033185691 1.6397024e-08 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="295305907" immovable="1" name="Болт крышки шарнира буксы 005">
+				<mesh_name>guid://91e168407d360d545651d90106cdd8235edcc800</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.9470718e-07 -1 4.3711385e-08 0.0 1 1.9470718e-07 4.3711381e-08 0.0 -4.3711392e-08 4.3711381e-08 1 0.0 -0.072229266 0.039986581 0.31875107 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1104111734" immovable="1" name="Крышка шарнира буксы 004">
+				<mesh_name>guid://58072d7cdd2904a41bfe948f3ce6ee208d551b5f</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-2.5034348e-07 4.3711378e-08 1 0.0 1 -3.1786513e-08 2.5034348e-07 0.0 3.1786506e-08 1 -4.3711367e-08 0.0 -0.072532535 0.0085478127 0.36923012 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1797014877" immovable="1" name="Болт крышки шарнира буксы001">
+				<mesh_name>guid://1a158f7234568d7149670c1b1e2bc068fef03132</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.9470718e-07 -1 4.3711385e-08 0.0 1 1.9470718e-07 4.3711381e-08 0.0 -4.3711392e-08 4.3711381e-08 1 0.0 -0.072229266 0.039986581 0.41975287 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="915834648" name="БУКСА 3">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -1.4806188 -1.4013505 0.40860933 1.0</transform>
+			<node type="ObjectMeshStatic" id="759127959" immovable="1" name="Букса003">
+				<mesh_name>guid://0d3d0f0e41d9976f94b54659d38ee87db01d5ee9</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Material #1158" intersection="1" material="979a7dc674aa3ade2fdde0310828dcb0e13462c1"/>
+				<transform>-1 -1.7484555e-07 8.7422784e-08 0.0 -1.7484555e-07 1 -8.7422769e-08 0.0 -8.7422769e-08 -8.7422784e-08 -1 0.0 -0.0017901659 -0.033185691 -4.3207592e-08 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="511440906" immovable="1" name="Болт крышки шарнира буксы 007">
+				<mesh_name>guid://66f805f487cb366180c120c5cc7963ed267e9b34</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.9470718e-07 -1 4.3711385e-08 0.0 1 1.9470718e-07 4.3711381e-08 0.0 -4.3711392e-08 4.3711381e-08 1 0.0 -0.071437836 0.039986551 -0.4255439 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1720223713" immovable="1" name="Крышка шарнира буксы 003">
+				<mesh_name>guid://f74506f0b2e80bc102f89933957488b7cac78d03</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-2.5034348e-07 4.3711378e-08 1 0.0 1 -3.1786513e-08 2.5034348e-07 0.0 3.1786506e-08 1 -4.3711367e-08 0.0 -0.071741223 0.0085477829 -0.37506479 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="477790156" immovable="1" name="Болт крышки шарнира буксы 006">
+				<mesh_name>guid://1fc9bc4689956047f6aad17f03a1878ed00b4e86</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.9470718e-07 -1 4.3711385e-08 0.0 1 1.9470718e-07 4.3711381e-08 0.0 -4.3711392e-08 4.3711381e-08 1 0.0 -0.071437836 0.039986551 -0.32454211 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2021570747" immovable="1" name="Пружина Наружная 3">
+				<mesh_name>guid://b4475da24bfdc2cfff02539d04eee561f961542d</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-0.9396925 -1.8452349e-07 -0.34202045 0.0 -1.5462312e-07 1 -1.1468703e-07 0.0 0.34202045 -5.4886282e-08 -0.9396925 0.0 0.023497224 0.053983063 0.33407003 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1656477406" immovable="1" name="Пружина внутренняя 3">
+				<mesh_name>guid://38ac16e88754df01a6b05cc963bb1f20e64f27a8</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>0.43670151 -3.4902506e-08 -0.43670124 0.0 3.2751295e-09 0.617589 -4.6084477e-08 0.0 0.43670124 3.027079e-08 0.43670151 0.0 0.023672223 0.058831304 0.33381289 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="323178661" name="БУКСА 2">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 0.60851061 0.65305072 0.40860924 1.0</transform>
+			<node type="ObjectMeshStatic" id="1763232192" immovable="1" name="Пружина Наружная 2">
+				<mesh_name>guid://6f6c8fa416e1ca54820ca0171c98839157a8e6e7</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-0.9396925 -1.8452349e-07 -0.34202045 0.0 -1.5462312e-07 1 -1.1468703e-07 0.0 0.34202045 -5.4886282e-08 -0.9396925 0.0 -0.025054872 0.053983033 -0.3359859 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="651407903" immovable="1" name="Пружина внутренняя 2">
+				<mesh_name>guid://186e0e5afe7b4c82b3332523d130f4258891b71a</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>0.43670151 -3.4902506e-08 -0.43670124 0.0 3.2751295e-09 0.617589 -4.6084477e-08 0.0 0.43670124 3.027079e-08 0.43670151 0.0 -0.024879694 0.058831275 -0.33624303 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1932417266" immovable="1" name="Букса">
+				<mesh_name>guid://d8306d767359d8d7ee40ad21cd1faa9e1c539bb1</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Material #1086" intersection="1" material="e482ea6ef92126aa58e7ec39bd1619dbd2225cc9"/>
+				<transform>1 0 5.3731366e-16 0.0 0 1 0 0.0 5.373145e-16 0 1 0.0 0.003867805 -0.033185691 2.0715248e-08 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1021043625" name="Центральное подвешивание правое">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -1.354776 -0.3816981 0.75891876 1.0</transform>
+			<node type="ObjectMeshStatic" id="735041780" immovable="1" name="Пневморессора Правая">
+				<mesh_name>guid://7ede4f1cfb4a1378bbe6510d9060f7fc30ff615c</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>0.045598 3.9863042e-09 -3.9863037e-09 0.0 3.9863042e-09 -7.4288571e-09 0.045598 0.0 3.9863037e-09 -0.045598 -7.4288575e-09 0.0 0 0.11836272 -1.6318722e-08 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1984049091" immovable="1" name="центральный Демпфер 1">
+				<mesh_name>guid://49aa3b9895d33469e9064d3bf2d61d69fc2d8d0b</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.041212 3.602868e-09 -3.6028676e-09 0.0 3.6028682e-09 -6.7142873e-09 0.041212 0.0 3.6028678e-09 -0.041212 -6.7142878e-09 0.0 -0.29116988 -0.062500715 -0.34340462 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1188958790" immovable="1" name="Болт центрального Демпфера 5">
+				<mesh_name>guid://852a59ae3b7580ae2d5c6b07411e10eaf7047eee</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.97109002 -1.6979078e-07 -3.7815641e-07 0.0 -1.6979075e-07 0.97109002 -8.4895419e-08 0.0 3.7815641e-07 -8.4895348e-08 -0.97109002 0.0 -0.21658492 -0.13918138 -0.39349714 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="433308909" immovable="1" name="Болт центрального Демпфера 6">
+				<mesh_name>guid://28d1d28a20ef53d53c9c96e57d995e18f77a3975</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.97109002 -1.6979078e-07 -3.7815641e-07 0.0 -1.6979075e-07 0.97109002 -8.4895419e-08 0.0 3.7815641e-07 -8.4895348e-08 -0.97109002 0.0 -0.22380042 -0.25566536 -0.39349714 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="667640168" immovable="1" name="Болт центрального Демпфера 8">
+				<mesh_name>guid://1d12a29091909a04be0e0191e114edf91cf57c50</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.97109002 -1.6979078e-07 -3.7815641e-07 0.0 -1.6979075e-07 0.97109002 -8.4895419e-08 0.0 3.7815641e-07 -8.4895348e-08 -0.97109002 0.0 -0.22380042 -0.25502491 -0.29259351 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1304057255" immovable="1" name="Болт центрального Демпфера 7">
+				<mesh_name>guid://4809beccc45fd6a9b023849f12a6e00fa83e236f</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.97109002 -1.6979078e-07 -3.7815641e-07 0.0 -1.6979075e-07 0.97109002 -8.4895419e-08 0.0 3.7815641e-07 -8.4895348e-08 -0.97109002 0.0 -0.21609807 -0.14121181 -0.29510462 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1247074010" name="Центральное подвешивание левое">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 0.4895269 -0.38169795 0.75037253 1.0</transform>
+			<node type="ObjectMeshStatic" id="1268955249" immovable="1" name="Пневморессора Левая">
+				<mesh_name>guid://f0fbb242a4e392a01381472bc6635e0aff8bfa02</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<transform>0.045598 3.9863042e-09 -3.9863037e-09 0.0 3.9863042e-09 -7.4288571e-09 0.045598 0.0 3.9863037e-09 -0.045598 -7.4288575e-09 0.0 -2.9802322e-08 0.12690902 -4.096254e-09 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1815631644" immovable="1" name="центральный Демпфер">
+				<mesh_name>guid://b77660dee8f59cbf897e94e96e02525a66597179</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>-0.045598 -3.9863024e-09 -3.9863037e-09 0.0 -3.9863024e-09 -1.4313963e-08 0.045598 0.0 3.9863037e-09 -0.045598 -1.4313962e-08 0.0 0.29894668 -0.044332147 -0.33805689 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="800884683" immovable="1" name="Болт центрального Демпфера 1">
+				<mesh_name>guid://c624454467b3bb753a7ab2550e6310c42700ec84</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.97109002 -7.1054274e-15 3.1636257e-16 0.0 0 0.97109002 0 0.0 3.1636257e-16 0 0.97109002 0.0 0.21856493 -0.13063508 -0.39349714 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="166705838" immovable="1" name="Болт центрального Демпфера 3">
+				<mesh_name>guid://24ea0d40a0c2fa2c4ab86a433be4f11fae9b8e13</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.97109002 -7.1054274e-15 3.1636257e-16 0.0 0 0.97109002 0 0.0 3.1636257e-16 0 0.97109002 0.0 0.22778976 -0.25989339 -0.39349714 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2096808501" immovable="1" name="Болт центрального Демпфера 2">
+				<mesh_name>guid://53886c165f2d2ab9475e9d8f881407daf4cbbc56</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.97109002 -7.1054274e-15 3.1636257e-16 0.0 0 0.97109002 0 0.0 3.1636257e-16 0 0.97109002 0.0 0.21856493 -0.13063508 -0.28361952 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1975053840" immovable="1" name="Болт центрального Демпфера 4">
+				<mesh_name>guid://9b6e2c7208b92520c4cf6b2d92c804de3c37c7bd</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>0.97109002 -7.1054274e-15 3.1636257e-16 0.0 0 0.97109002 0 0.0 3.1636257e-16 0 0.97109002 0.0 0.22778976 -0.25989339 -0.28361949 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="624781871" name="Установка двигателя 1">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.65174979 -0.99917322 0.41166523 1.0</transform>
+			<node type="ObjectMeshStatic" id="2004029890" immovable="1" name="Электродвигатель001">
+				<mesh_name>guid://3339ab38bf88b5bea82be75952e83391064e65f8</mesh_name>
+				<surface name="Material #46" intersection="1" material="23e4afea15629f43e10ab6c5ce88ba7b3040a155"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Material #53" intersection="1" material="414cc8a6602b98755a7e9791ddb0587ac67cb221"/>
+				<surface name="Material #47" intersection="1" material="b20510a239fa9325f4f8fa9d346fceb333353b2d"/>
+				<surface name="Material #54" intersection="1" material="635ca3debf95c2c45aaf8be9f37f167149ab2879"/>
+				<surface name="Material #91" intersection="1" material="5fe3de5a579ab9208ba43775e1868f1ff5cda605"/>
+				<surface name="Material #90" intersection="1" material="7be85c16ec67c498b33129419f9be676a8461fd1"/>
+				<surface name="Material #61" intersection="1" material="a530f912e48c0b5823d4cd4d610f83c336c441dd"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="Material #1158" intersection="1" material="979a7dc674aa3ade2fdde0310828dcb0e13462c1"/>
+				<transform>1 -7.1054274e-15 -8.7422784e-08 0.0 0 1 -7.1054274e-15 0.0 -8.7422777e-08 -7.1054274e-15 -1 0.0 -0.056207776 0 0.0046032881 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1649157689" immovable="1" name="Болт крепления двигателя 1">
+				<mesh_name>guid://61b15af44b819748dc136227352c3194c042f0f7</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 1.4210855e-14 3.8941442e-07 0.0 1.6342483e-13 1 -4.768371e-07 0.0 3.8941442e-07 -4.768371e-07 -1 0.0 -0.056207776 0 0.0046032881 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1293457988" immovable="1" name="Болт крепления двигателя 2">
+				<mesh_name>guid://f9341b2a05a9511d7fb792330a0d6bad33f699ea</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 1.4210855e-14 3.8941442e-07 0.0 1.6342483e-13 1 -4.768371e-07 0.0 3.8941442e-07 -4.768371e-07 -1 0.0 -0.056207776 0 0.0046032881 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="80339155" immovable="1" name="Болт крепления двигателя 3">
+				<mesh_name>guid://b7e28946e172ff70e67c1db1aecaee2a29220041</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 1.4210855e-14 3.8941442e-07 0.0 1.6342483e-13 1 -4.768371e-07 0.0 3.8941442e-07 -4.768371e-07 -1 0.0 -0.056207776 0 0.0046032881 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1591635990" immovable="1" name="Болт крепления двигателя 4">
+				<mesh_name>guid://e1f8886ce25c8c8b5a11649d9ff6ce51e59bdcac</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 1.4210855e-14 3.8941442e-07 0.0 1.6342483e-13 1 -4.768371e-07 0.0 3.8941442e-07 -4.768371e-07 -1 0.0 -0.056207776 0 0.0046032881 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="545876093" name="Установка двигателя 2">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.23190537 0.25458834 0.41166517 1.0</transform>
+			<node type="ObjectMeshStatic" id="1463816120" immovable="1" name="Болт крепления двигателя 8">
+				<mesh_name>guid://98c11be8137a64f172a1104b0166ce538c11b01b</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 0 5.3731366e-16 0.0 0 1 0 0.0 5.373145e-16 0 1 0.0 0.013731137 -2.9802322e-08 4.5423327e-09 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="971706295" immovable="1" name="Болт крепления двигателя 7">
+				<mesh_name>guid://c473937ec99f07cbbc3989172d87b9149822a6be</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 0 5.3731366e-16 0.0 0 1 0 0.0 5.373145e-16 0 1 0.0 0.013731137 -2.9802322e-08 4.5423327e-09 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1585490346" immovable="1" name="Болт крепления двигателя 6">
+				<mesh_name>guid://36ea0b5a7db3549f1639f0751d869cfa0d2f1f05</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 0 5.3731366e-16 0.0 0 1 0 0.0 5.373145e-16 0 1 0.0 0.013731137 -2.9802322e-08 4.5423327e-09 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1579896065" immovable="1" name="Болт крепления двигателя 5">
+				<mesh_name>guid://4df9d0e0171b10280d8f2e21e7eef003b5ac84a0</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1 0 5.3731366e-16 0.0 0 1 0 0.0 5.373145e-16 0 1 0.0 0.013731137 -2.9802322e-08 4.5423327e-09 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1248412268" immovable="1" name="Электродвигатель">
+				<mesh_name>guid://06aa041cc4788577ad5058afd646150c26a96f7f</mesh_name>
+				<surface name="Material #46" intersection="1" material="23e4afea15629f43e10ab6c5ce88ba7b3040a155"/>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Material #53" intersection="1" material="414cc8a6602b98755a7e9791ddb0587ac67cb221"/>
+				<surface name="Material #47" intersection="1" material="b20510a239fa9325f4f8fa9d346fceb333353b2d"/>
+				<surface name="Material #54" intersection="1" material="635ca3debf95c2c45aaf8be9f37f167149ab2879"/>
+				<surface name="Material #91" intersection="1" material="5fe3de5a579ab9208ba43775e1868f1ff5cda605"/>
+				<surface name="Material #90" intersection="1" material="7be85c16ec67c498b33129419f9be676a8461fd1"/>
+				<surface name="Material #61" intersection="1" material="a530f912e48c0b5823d4cd4d610f83c336c441dd"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="Material #1158" intersection="1" material="979a7dc674aa3ade2fdde0310828dcb0e13462c1"/>
+				<transform>1 0 5.3731366e-16 0.0 0 1 0 0.0 5.373145e-16 0 1 0.0 0.013731137 -2.9802322e-08 4.5423327e-09 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1892309723" name="Колёсная пара с редуктором 2">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 -0.42447963 0.70887148 0.42999998 1.0</transform>
+			<node type="ObjectMeshStatic" id="1984680574" immovable="1" name="ReduktorZF">
+				<mesh_name>guid://dc60e912c9a2958e2fa0263b8e5620b298dd36d2</mesh_name>
+				<surface name="Material #50" intersection="1" material="cb3040cafc2eb44680971c25ff685eca47376eb5"/>
+				<surface name="Material #25" intersection="1" material="b1f9d14ea700b42ce53dcf9915ce73085c89f829"/>
+				<surface name="Material #37" intersection="1" material="cdeee386e1691c68f713def1441c4f97dbd71181"/>
+				<surface name="Material #57" intersection="1" material="40399582d533566d0ebb83fd8c59b173a0298c8d"/>
+				<surface name="Material #35" intersection="1" material="b4f972bee66ca1756175b74972fcbeca7431cbd9"/>
+				<surface name="Material #36" intersection="1" material="bb38d73a2bdd0e49da5664d598c8898c8800fb65"/>
+				<surface name="Material #56" intersection="1" material="b49f5ef6c86031f28d29b8a19bebbae339c28731"/>
+				<surface name="Material #43" intersection="1" material="2f2de5f251d1019e14401eadb96e03b8c8081b3d"/>
+				<surface name="Metall" intersection="1" material="9e3a882e611eb389e07a42f9607181910455a389"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-2.5034348e-07 4.3711399e-08 1 0.0 1 -2.7020508e-07 2.5034348e-07 0.0 2.7020508e-07 1 -4.3711328e-08 0.0 -0.45691025 0.018534958 0.10215586 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="41211845" immovable="1" name="Колёсная пара 003">
+				<mesh_name>guid://8ddc86ae237d3840c78a6779ad3eceb27e046809</mesh_name>
+				<surface name="Gray" intersection="1" material="8eaca1aa3c4ed46f27951185be37dec571ed4c15"/>
+				<surface name="White" intersection="1" material="b278ce66edf9dadf5cb5b6511de630aa7cdb80e1"/>
+				<surface name="Metall" intersection="1" material="9e3a882e611eb389e07a42f9607181910455a389"/>
+				<transform>1 -7.1054274e-15 -8.7422784e-08 0.0 0 1 -7.1054274e-15 0.0 8.7422777e-08 7.1054274e-15 1 0.0 -2.9802322e-08 0 4.4508297e-08 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="2090034784" name="Колёсная пара с редуктором 1">
+			<transform>-1 -4.7683716e-07 -8.7422762e-08 0.0 -8.7422805e-08 8.7422734e-08 1 0.0 -4.7683716e-07 1 -8.7422777e-08 0.0 -0.42460579 -1.4421748 0.43000007 1.0</transform>
+			<node type="ObjectMeshStatic" id="1242916415" immovable="1" name="Колёсная пара 004">
+				<mesh_name>guid://d97db89465224074594187e5e2d053048cfcd1d4</mesh_name>
+				<surface name="Gray" intersection="1" material="8eaca1aa3c4ed46f27951185be37dec571ed4c15"/>
+				<surface name="White" intersection="1" material="b278ce66edf9dadf5cb5b6511de630aa7cdb80e1"/>
+				<surface name="Metall" intersection="1" material="9e3a882e611eb389e07a42f9607181910455a389"/>
+				<transform>1 0 5.3538144e-24 0.0 0 1 0 0.0 5.3535221e-24 -4.6322114e-23 1 0.0 -5.9604645e-08 0 -3.5950791e-08 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="40451730" immovable="1" name="ReduktorZF001">
+				<mesh_name>guid://3ea00790c35b2a27ef365f53637332ea9e941323</mesh_name>
+				<surface name="Material #50" intersection="1" material="cb3040cafc2eb44680971c25ff685eca47376eb5"/>
+				<surface name="Material #25" intersection="1" material="b1f9d14ea700b42ce53dcf9915ce73085c89f829"/>
+				<surface name="Material #37" intersection="1" material="cdeee386e1691c68f713def1441c4f97dbd71181"/>
+				<surface name="Material #57" intersection="1" material="40399582d533566d0ebb83fd8c59b173a0298c8d"/>
+				<surface name="Material #35" intersection="1" material="b4f972bee66ca1756175b74972fcbeca7431cbd9"/>
+				<surface name="Material #36" intersection="1" material="bb38d73a2bdd0e49da5664d598c8898c8800fb65"/>
+				<surface name="Material #56" intersection="1" material="b49f5ef6c86031f28d29b8a19bebbae339c28731"/>
+				<surface name="Material #43" intersection="1" material="2f2de5f251d1019e14401eadb96e03b8c8081b3d"/>
+				<surface name="Metall" intersection="1" material="9e3a882e611eb389e07a42f9607181910455a389"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-2.5034348e-07 1.3311835e-07 1 0.0 1 -1.5099579e-07 2.503435e-07 0.0 1.5099585e-07 1 -1.3311832e-07 0.0 -0.45691016 0.018534988 0.1021565 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1727483081" name="БУКСА 1">
+			<transform>1 8.7422777e-08 -8.7422777e-08 0.0 8.7422777e-08 7.1054274e-15 1 0.0 8.7422777e-08 -1 0 0.0 0.60851079 -1.4015231 0.40860933 1.0</transform>
+			<node type="ObjectMeshStatic" id="2134306708" immovable="1" name="Букса002">
+				<mesh_name>guid://1c8f6fe6a7f6380084194d9f404b460927fede26</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<surface name="18 - Rubber" intersection="1" material="ab6a33765e821df4c2eadb21ac260443c9a549b1"/>
+				<surface name="Material #1122" intersection="1" material="5f5cea62244599585f359d5d12d4f4ddb542eded"/>
+				<transform>1 1.4210855e-14 3.8941442e-07 0.0 1.6342483e-13 1 -4.768371e-07 0.0 3.8941442e-07 -4.768371e-07 -1 0.0 0.003867805 -0.033185691 2.0715273e-08 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2065831395" immovable="1" name="Пружина внутренняя 1">
+				<mesh_name>guid://1ee70f42db7e7a4c8dff46bd944479d182995f4d</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>0.43670151 -3.4902506e-08 -0.43670124 0.0 3.2751295e-09 0.617589 -4.6084477e-08 0.0 0.43670124 3.027079e-08 0.43670151 0.0 -0.024879694 0.058831304 0.3336401 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="890077670" immovable="1" name="Пружина Наружная 1">
+				<mesh_name>guid://d95fb388d8b5dc938000f5e95a7249b248b67848</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-0.93969238 -1.8452349e-07 -0.34202066 0.0 -1.5462311e-07 1 -1.1468704e-07 0.0 0.34202066 -5.4886254e-08 -0.93969238 0.0 -0.025054872 0.053983063 0.33389723 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2136354829" immovable="1" name="Крышка шарнира буксы 1">
+				<mesh_name>guid://3e2e5a44ded774c585728837a5f8b73a60a7bf07</mesh_name>
+				<surface name="Gray" intersection="1" material="fe506202fe850c1ae00ebe7d351b70c29846a70d"/>
+				<transform>-2.5034348e-07 4.3711378e-08 1 0.0 1 -3.1786513e-08 2.5034348e-07 0.0 3.1786506e-08 1 -4.3711367e-08 0.0 0.08162272 0.0085478127 -0.37523755 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="1010405896" immovable="1" name="Болт крышки шарнира буксы 2">
+				<mesh_name>guid://da1fbbfa48aec2c09de92343b1c8dd9ea2bf70ba</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.9470718e-07 -1 4.3711385e-08 0.0 1 1.9470718e-07 4.3711381e-08 0.0 -4.3711392e-08 4.3711381e-08 1 0.0 0.081926167 0.039986581 -0.32471487 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2119339463" immovable="1" name="Болт крышки шарнира буксы 4">
+				<mesh_name>guid://cbdff9163443ae87adbe9241293416d3c93bc8d1</mesh_name>
+				<surface name="Metall" intersection="1" material="5479173ebddeac595e1c69c95005ca9f59479e59"/>
+				<transform>1.9470718e-07 -1 4.3711385e-08 0.0 1 1.9470718e-07 4.3711381e-08 0.0 -4.3711392e-08 4.3711381e-08 1 0.0 0.081926227 0.039986581 -0.42571661 1.0</transform>
+			</node>
+		</node>
+	</node>
+</nodes>

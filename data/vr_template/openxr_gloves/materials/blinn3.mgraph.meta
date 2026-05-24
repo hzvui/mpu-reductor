@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>a2fbf2d28f46e2c782587e8b0830a28016645e6f</guid>
+	<type>material_graph</type>
+	<hash>9a211664</hash>
+	<runtimes>
+		<runtime id="a2fbf2d28f46e2c782587e8b0830a28016645e6f" name="blinn3.mgraph" link="0"/>
+		<runtime id="4133d784c904bd8b2369034907360ff9c8f401a5" name="blinn3" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>07f170d9c9bc9bbb80e6cec0944ec08cc94ceeeb</guid>
+	<type>file</type>
+	<hash>c29aa33f</hash>
+	<runtimes>
+		<runtime id="07f170d9c9bc9bbb80e6cec0944ec08cc94ceeeb" name="vr_world_selection_menu.ui" link="0"/>
+	</runtimes>
+</asset>

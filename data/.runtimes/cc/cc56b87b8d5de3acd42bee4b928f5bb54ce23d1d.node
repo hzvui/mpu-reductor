@@ -1,0 +1,2391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="448523542" name="а•§3">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="NodeDummy" id="529973629" name="SimLabBlender">
+			<transform>0.1 8.7422798e-09 -8.7422771e-09 0.0 8.7422807e-09 -2.8212996e-08 0.1 0.0 8.742278e-09 -0.1 -2.8212996e-08 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="1298371768" name="_23050000">
+				<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+				<node type="NodeDummy" id="1572262071" name="New.167">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+					<node type="NodeDummy" id="935294634" name="_23050001">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1896461825" immovable="1" name="New.032">
+							<mesh_name>guid://03fe997eaa1cb636cbc1fbee89b4f0fa401a9bd8</mesh_name>
+							<surface name="RGBA144144144255" intersection="1" material="a0ea59f68401133a20f49759d152e44680fa71b9"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="512399212" name="New1.035">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1264167899" name="New10.005">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="316206974" name="New11.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="70078661" name="New12.005">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1680313184" name="New13">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="811157311" name="New14.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="948022162" name="New15.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="111334857" name="New16">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1417864340" name="New17.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="10192611" name="New18">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1748909798" name="New19">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2031995149" name="New2.047">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1666340616" name="New20.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="370314951" name="New21.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="833781114" name="New22.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="560459409" name="New23.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="602724028" name="New24.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1700840171" name="New25.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2029353806" name="New26.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="983910997" name="New27">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1421776816" name="New28">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1253885775" name="New29">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="908430434" name="New3.039">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="668475481" name="New30.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="134024676" name="New31.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1393917939" name="New32.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="71058614" name="New33.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="749008029" name="New34">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="496692568" name="New35.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="628494551" name="New36">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1394767946" name="New37">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1884719905" name="New38.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="41691660" name="New39.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1890180603" name="New4.040">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1359231774" name="New40.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1327622117" name="New41">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1760163840" name="New42">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="18910047" name="New43">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1592058162" name="New44.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1034571497" name="New45.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1850133300" name="New46.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1662123267" name="New47.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="611516038" name="New48.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1120224301" name="New49">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1644320680" name="New5.015">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="887248615" name="New50.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="387737370" name="New51.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1266584497" name="New52">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="567120220" name="New53.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="231079179" name="New54">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="140652270" name="New55.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1566321013" name="New56.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1057926224" name="New57">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="480613231" name="New58.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="258779650" name="New59.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1793220985" name="New6.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1637162116" name="New60.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1665269267" name="New61">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1642032214" name="New62">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1314371517" name="New63">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="462263800" name="New64.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="832069879" name="New65">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1877821930" name="New66">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="784920641" name="New67">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="582356140" name="New68.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1166417947" name="New69">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1470912190" name="New7.007">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1397559045" name="New70.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="584168608" name="New71.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="850190207" name="New72">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="61466322" name="New73">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="680089609" name="New74">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="492634580" name="New75">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1989575459" name="New8.004">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="146705958" name="New9.004">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2088062797" name="New1.029">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.604208e-07 1.835 -8.0210441e-08 1.0</transform>
+					<node type="NodeDummy" id="176269384" name="_23050002">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 2.3841858e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1561931527" immovable="1" name="New.166">
+							<mesh_name>guid://4e01e425fc5cf212b7a3fe758f014adf4ff8ed57</mesh_name>
+							<surface name="RGBA144144144255_75" intersection="1" material="5de1ccba4b1392520565918d3d2969e81aee98ed"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="388112570" name="New1.027">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="878622929" name="New10.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="793418748" name="New100">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="419120939" name="New101">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="314552974" name="New102">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="19765397" name="New103">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1561858288" name="New104">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="886534031" name="New105">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="650745762" name="New106">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1441280665" name="New107">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="240352036" name="New108">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1077972019" name="New109">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1754096630" name="New11.004">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="611781341" name="New110">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="342068888" name="New111">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1562755351" name="New112">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1569188746" name="New113">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="615048545" name="New114">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1256210252" name="New115">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="292975163" name="New116">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2025407070" name="New117">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="695649829" name="New118">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="67551552" name="New119">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="17187743" name="New12.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1664662642" name="New120">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1216868649" name="New121">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="577603700" name="New122">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1940986179" name="New123">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="604564934" name="New124">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1475734125" name="New125">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="335038696" name="New126">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1270814503" name="New127">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2066459226" name="New128">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="105936369" name="New129">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="571209372" name="New13.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1351131467" name="New130">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="66455086" name="New131">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="283219893" name="New132">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1258472848" name="New133">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1901747119" name="New134">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1923372354" name="New135">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1546752953" name="New136">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="417343940" name="New137">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1687759443" name="New138">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="19803030" name="New139">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1925901821" name="New14.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="692377400" name="New140">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1193685303" name="New141">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1599757610" name="New142">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="775842433" name="New143">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1520615916" name="New144">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="537056347" name="New145">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="974323198" name="New146">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="241634629" name="New147">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1387339232" name="New148">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1815394239" name="New149">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="771318290" name="New15.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="49158729" name="New150">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1377853204" name="New16.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="384417635" name="New17.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="960109926" name="New18.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="722408845" name="New19.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="160315784" name="New2.006">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="31199047" name="New20.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="10552314" name="New21.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1335608081" name="New22">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1673109820" name="New23">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="32901995" name="New24">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2079140302" name="New25">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="457189077" name="New26">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2029439536" name="New27.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1949718479" name="New28.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1566892770" name="New29.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1426490585" name="New3.019">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="534980708" name="New30.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1322506355" name="New31">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1219085110" name="New32">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="555442461" name="New33">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1331261400" name="New34.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1386328407" name="New35.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="751607498" name="New36.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="198279073" name="New37.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1168479372" name="New38.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1085490811" name="New39.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1436649886" name="New4.019">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1659233381" name="New40">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="687393408" name="New41.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="943733727" name="New42.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="139712434" name="New43.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="553898857" name="New44">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="354256308" name="New45">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="550008195" name="New46">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1060773126" name="New47">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1871237293" name="New48.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1248557608" name="New49.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1148720999" name="New5.008">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1491742106" name="New50">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="42508337" name="New51.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1912314844" name="New52.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2127267211" name="New53">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1317870958" name="New54.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1393640949" name="New55">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="723263184" name="New56">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="594764783" name="New57.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1165181058" name="New58.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2075067897" name="New59.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1443133188" name="New6.006">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="24680083" name="New60.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="266873558" name="New61.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="993027133" name="New62.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1338595448" name="New63.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="648036727" name="New64">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1900458090" name="New65.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1638540481" name="New66.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="328251180" name="New67.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1192216731" name="New68">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="961340734" name="New69.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="733694853" name="New7">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1963312928" name="New70">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1831915519" name="New71">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="179314002" name="New72.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1343298697" name="New73.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1745681492" name="New74.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1440037795" name="New75.001">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1626401958" name="New76">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1126898637" name="New77">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="163056328" name="New78">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="479932295" name="New79">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="695150394" name="New8.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1969163601" name="New80">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1585047164" name="New81">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="479268779" name="New82">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="62775566" name="New83">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="253555989" name="New84">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2040185712" name="New85">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="689537039" name="New86">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2100784674" name="New87">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1869813529" name="New88">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="32249252" name="New89">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="51340467" name="New9.003">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1540448886" name="New90">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1892808541" name="New91">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1203540248" name="New92">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="774496663" name="New93">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1278251530" name="New94">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="940595681" name="New95">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1611409868" name="New96">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="178281147" name="New97">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="117248222" name="New98">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="296698533" name="New99">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 1.1920929e-07 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2030048192" name="New10.004">
+					<transform>7.4102566e-08 -1.3179574e-07 -1 0.0 0.015960818 0.99987262 -1.3059619e-07 0.0 0.99987262 -0.015960818 7.6196677e-08 0.0 -1.604208e-07 1.835 -0.84999996 1.0</transform>
+					<node type="NodeDummy" id="1460565023" name="_75122736587">
+						<transform>0.99999976 1.4210855e-14 1.110223e-14 0.0 0 0.99999988 1.8626451e-09 0.0 -1.2878587e-14 -1.8626451e-09 0.99999988 0.0 1.9051612e-08 0 3.7252903e-09 1.0</transform>
+						<node type="NodeDummy" id="1098265330" name="New.101">
+							<transform>0.99999988 -5.6843419e-14 4.4408921e-16 0.0 -1.4210855e-14 0.99999982 7.4505806e-09 0.0 -8.8817842e-16 -7.4505806e-09 0.99999982 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="NodeDummy" id="559805865" name="New.102">
+								<transform>0.99999982 0 -8.8817842e-16 0.0 -1.4210855e-14 0.99999988 9.3132257e-09 0.0 1.3322676e-15 -9.3132257e-09 0.99999988 0.0 2.5747045e-07 0 7.4505806e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1536606964" immovable="1" name="New.103">
+									<mesh_name>guid://709046e02b7f717b6373fed049c0d29fa822aaca</mesh_name>
+									<surface name="RGBA135135145255_238.001" intersection="1" material="228121eae0307b843a0feffd67bae977a1ac675d"/>
+									<transform>0.99999988 0 1.3322676e-15 0.0 1.4210855e-14 1 9.3132257e-09 0.0 -2.220446e-15 -9.3132257e-09 1 0.0 1.9051924e-08 0 5.5879354e-09 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="2123895235" name="New1.021">
+							<transform>0.99999988 -5.6843419e-14 4.4408921e-16 0.0 -1.4210855e-14 0.99999982 7.4505806e-09 0.0 -8.8817842e-16 -7.4505806e-09 0.99999982 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="NodeDummy" id="2101775430" name="New.099">
+								<transform>0.99999982 0 -8.8817842e-16 0.0 -1.4210855e-14 0.99999988 9.3132257e-09 0.0 1.3322676e-15 -9.3132257e-09 0.99999988 0.0 2.5747045e-07 0 7.4505806e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1740502765" immovable="1" name="New.100">
+									<mesh_name>guid://0d4483dfc3c55073144d16af5ec5f96d43f81ba1</mesh_name>
+									<surface name="RGBA135135145255_239.023" intersection="1" material="5261fc6e2cca3d6d1b240af107e30d6fab0c7d51"/>
+									<transform>0.99999988 0 1.3322676e-15 0.0 1.4210855e-14 1 9.3132257e-09 0.0 -2.220446e-15 -9.3132257e-09 1 0.0 1.9051924e-08 0 5.5879354e-09 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1318841192" name="New10.006">
+							<transform>0.99999988 1.3113407e-07 -7.571041e-08 0.0 1.3113421e-07 -0.50000006 0.86602533 0.0 7.5710275e-08 -0.86602533 -0.50000006 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1464686503" immovable="1" name="New.089">
+								<mesh_name>guid://ef104f12e29ded1a3ea958825dcfdd673dc3808c</mesh_name>
+								<surface name="RGBA135135145255_239.015" intersection="1" material="7b6841527b186e2bbe90a2c528fa363582bf3625"/>
+								<transform>0.99999988 0 2.8421709e-14 0.0 -2.8421709e-14 1.0000001 8.9406967e-08 0.0 -2.8421709e-14 -8.9406967e-08 1.0000001 0.0 1.426605e-07 5.9604645e-08 3.5762787e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="194506970" name="New11.003">
+							<transform>0.99999988 8.7422791e-08 -8.7422777e-08 0.0 8.7422812e-08 -2.8125942e-07 0.99999982 0.0 8.7422777e-08 -0.99999982 -2.8125942e-07 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1650920049" immovable="1" name="New.088">
+								<mesh_name>guid://19be96294f5a344c71f9557907fb8ff5d240427b</mesh_name>
+								<surface name="RGBA135135145255_239.014" intersection="1" material="9e4d1856c15fa57007e19839513512fcc863a299"/>
+								<transform>0.99999982 0 -2.8421709e-14 0.0 -2.220446e-15 0.99999988 9.3132257e-09 0.0 0 -9.3132257e-09 0.99999988 0.0 2.416175e-07 5.5879354e-09 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1323073820" name="New12.004">
+							<transform>0.99999988 4.3711339e-08 -7.5710325e-08 0.0 4.3711367e-08 0.49999982 0.86602539 0.0 7.5710318e-08 -0.86602539 0.49999982 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="885959115" immovable="1" name="New.087">
+								<mesh_name>guid://5d0f8e9440ee42f29c434584955ad73b0232559e</mesh_name>
+								<surface name="RGBA135135145255_239.013" intersection="1" material="afe04e9a288f3f363f8e77ed4bc4e0e82513bf4d"/>
+								<transform>0.99999952 -2.8421709e-14 0 0.0 -2.8421709e-14 1 0 0.0 0 0 1 0.0 -1.3694898e-07 -5.9604645e-08 -1.1920929e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1466397870" name="New13.002">
+							<transform>0.99999988 1.1712359e-08 -4.3711392e-08 0.0 1.1712487e-08 0.86602509 0.50000006 0.0 4.3711367e-08 -0.50000006 0.86602509 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1244345397" immovable="1" name="New.086">
+								<mesh_name>guid://748b3d8350b3375df702fd53c84364a9c3884065</mesh_name>
+								<surface name="RGBA135135145255_239.012" intersection="1" material="e16f081ef17f0bfc57be55e1aee27b91c57a6041"/>
+								<transform>1 0 0 0.0 -1.4210855e-14 1 2.9802322e-08 0.0 0 -2.9802322e-08 1 0.0 2.2063554e-07 3.5762787e-07 2.9802322e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1352316944" name="New2.030">
+							<transform>0.99999988 -5.6843419e-14 4.4408921e-16 0.0 -1.4210855e-14 0.99999982 7.4505806e-09 0.0 -8.8817842e-16 -7.4505806e-09 0.99999982 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="NodeDummy" id="1932569647" name="New.097">
+								<transform>0.99999982 0 -8.8817842e-16 0.0 -1.4210855e-14 0.99999988 9.3132257e-09 0.0 1.3322676e-15 -9.3132257e-09 0.99999988 0.0 2.5747045e-07 0 7.4505806e-09 1.0</transform>
+								<node type="ObjectMeshStatic" id="1259957186" immovable="1" name="New.098">
+									<mesh_name>guid://f3e935e6b74cca7238a45656d389caf2bddf7680</mesh_name>
+									<surface name="RGBA135135145255_240.001" intersection="1" material="500a8e32a490acc71f2f0825ab266ad2852bbb85"/>
+									<transform>0.99999988 0 1.3322676e-15 0.0 1.4210855e-14 1 9.3132257e-09 0.0 -2.220446e-15 -9.3132257e-09 1 0.0 1.9051924e-08 0 5.5879354e-09 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="865777721" name="New3">
+							<transform>0.99999988 1.1712402e-08 4.3711388e-08 0.0 1.1712444e-08 0.86602515 -0.50000006 0.0 -4.3711367e-08 0.50000006 0.86602515 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="2118255684" immovable="1" name="New.096">
+								<mesh_name>guid://3b2d606d1d1b9872300114bd9f68fcdf7c7ef7df</mesh_name>
+								<surface name="RGBA135135145255_239.022" intersection="1" material="3f277b36e991b19d39e97b99eb2318abd2d275f9"/>
+								<transform>1 0 -2.8421709e-14 0.0 0 0.99999994 -2.9802322e-08 0.0 1.4210855e-14 2.9802322e-08 0.99999994 0.0 2.1807517e-07 -1.1920929e-07 3.5762787e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1579172563" name="New4.002">
+							<transform>0.99999988 4.3711353e-08 7.5710325e-08 0.0 4.3711402e-08 0.49999955 -0.86602563 0.0 -7.5710318e-08 0.86602563 0.49999955 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1699572246" immovable="1" name="New.095">
+								<mesh_name>guid://1ee2e9889ed5b38d5ca88f7825ed14015a6b63b2</mesh_name>
+								<surface name="RGBA135135145255_239.021" intersection="1" material="b136a77a47e061a94fe0394dcf4bc9e1494f40ad"/>
+								<transform>0.99999988 -1.4210855e-14 -5.6843419e-14 0.0 1.4210855e-14 1 5.9604645e-08 0.0 5.6843419e-14 -5.9604645e-08 1 0.0 -2.2174675e-08 0 -3.5762787e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="365435517" name="New5.003">
+							<transform>0.99999988 8.7422734e-08 8.7422784e-08 0.0 8.7422819e-08 -2.8312206e-07 -0.99999982 0.0 -8.7422777e-08 0.99999982 -2.8312206e-07 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="677059000" immovable="1" name="New.094">
+								<mesh_name>guid://010d4967fd439d5f434d0637c27811ee59fdef69</mesh_name>
+								<surface name="RGBA135135145255_239.020" intersection="1" material="a54b36fe975c1414a9a855418a1fe97a882aefa1"/>
+								<transform>0.99999982 -4.8849813e-15 2.8421709e-14 0.0 -9.3258734e-15 0.99999994 7.4505806e-09 0.0 2.8421709e-14 -7.4505806e-09 0.99999994 0.0 2.3649653e-07 -5.5879354e-09 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="407278007" name="New6.005">
+							<transform>0.99999988 1.311341e-07 7.5710304e-08 0.0 1.3113413e-07 -0.5 -0.86602533 0.0 -7.5710346e-08 0.86602533 -0.5 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1358054314" immovable="1" name="New.093">
+								<mesh_name>guid://f409e1fa1d8b631b0b1a896a697948395cf8f1b4</mesh_name>
+								<surface name="RGBA135135145255_239.019" intersection="1" material="43118dc255bc9889bd53237503ec6241e51c96d5"/>
+								<transform>1 -1.4210855e-14 2.8421709e-14 0.0 -2.8421709e-14 1.0000002 -2.9802322e-08 0.0 -5.6843419e-14 2.9802322e-08 1.0000002 0.0 -4.058785e-08 -5.9604645e-08 7.1525574e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="2068586241" name="New7.006">
+							<transform>0.99999988 1.6313301e-07 4.3711378e-08 0.0 1.6313307e-07 -0.86602545 -0.49999979 0.0 -4.3711353e-08 0.49999979 -0.86602545 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1522527340" immovable="1" name="New.092">
+								<mesh_name>guid://87ef46f1e8d860c782c1404128a1bf42bff4f183</mesh_name>
+								<surface name="RGBA135135145255_239.018" intersection="1" material="35134fc60c5c8cff222237e9966e977e403d8a49"/>
+								<transform>0.99999988 0 0 0.0 -5.6843419e-14 1 2.9802322e-08 0.0 1.4210855e-14 -2.9802322e-08 1 0.0 1.9787353e-07 3.5762787e-07 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1726807259" name="New8.002">
+							<transform>0.99999988 1.7484548e-07 7.1054274e-15 0.0 1.7484551e-07 -0.99999982 -1.5087426e-07 0.0 -2.0428104e-14 1.5087426e-07 -0.99999982 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="345640062" immovable="1" name="New.091">
+								<mesh_name>guid://84150bbc60a4d20866ed90ac277d2e9229e46906</mesh_name>
+								<surface name="RGBA135135145255_239.017" intersection="1" material="c63b610ad8858988c27b669d3649c95c347d5dfd"/>
+								<transform>0.99999982 -2.8421709e-14 -1.3322676e-15 0.0 2.8421709e-14 0.99999988 7.4505806e-09 0.0 3.9968029e-15 -7.4505806e-09 0.99999988 0.0 1.6103888e-07 0 -3.7252903e-09 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1636420037" name="New9.005">
+							<transform>0.99999988 1.6313304e-07 -4.3711367e-08 0.0 1.6313308e-07 -0.86602539 0.49999976 0.0 4.3711346e-08 -0.49999976 -0.86602539 0.0 -2.1936674e-07 5.9604645e-07 3.7252903e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1259319392" immovable="1" name="New.090">
+								<mesh_name>guid://2e0b4b8b1af8799f4458d55b38ba004ca076acad</mesh_name>
+								<surface name="RGBA135135145255_239.016" intersection="1" material="2699e58e498c1e70a01cc3918b71f3fe3855e5f1"/>
+								<transform>0.99999976 -2.8421709e-14 4.2632564e-14 0.0 -5.6843419e-14 1 -2.9802322e-08 0.0 -1.4210855e-14 2.9802322e-08 1 0.0 -3.7984364e-08 1.1920929e-07 -2.9802322e-07 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="98641983" name="New11.006">
+					<transform>1.1491192e-06 -3.969177e-08 1 0.0 -0.0084363781 0.99996442 4.9384795e-08 0.0 -0.99996442 -0.0084363781 1.1487433e-06 0.0 -1.604208e-07 1.8350002 0.84999985 1.0</transform>
+					<node type="NodeDummy" id="755898514" name="New.082">
+						<transform>1 0 -4.8405724e-14 0.0 2.8421709e-14 1.0000001 9.3132257e-10 0.0 -4.8405724e-14 -9.3132257e-10 1.0000001 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="NodeDummy" id="171073225" name="New.083">
+							<transform>1 0 -4.8405724e-14 0.0 -5.6843419e-14 1.0000002 9.3132257e-10 0.0 -4.7073456e-14 -9.3132257e-10 1.0000002 0.0 -3.5707899e-08 -5.9604645e-07 -4.6566129e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="342022548" immovable="1" name="New.084">
+								<mesh_name>guid://3ed4274e9c4ec2d9e5c4c5beaa521ea08827a628</mesh_name>
+								<surface name="RGBA135135145255_238" intersection="1" material="19ffa8e2ffd36a7bbcb486156339a63025109975"/>
+								<transform>1 -5.6843419e-14 -3.8946624e-13 0.0 5.6843419e-14 1.0000001 9.3132257e-10 0.0 4.0789594e-13 -9.3132257e-10 1.0000001 0.0 -2.7412642e-07 0 -4.6566129e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1738078179" name="New1.023">
+						<transform>1 0 -4.8405724e-14 0.0 2.8421709e-14 1.0000001 9.3132257e-10 0.0 -4.8405724e-14 -9.3132257e-10 1.0000001 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="NodeDummy" id="656604134" name="New.080">
+							<transform>1 0 -4.8405724e-14 0.0 -5.6843419e-14 1.0000002 9.3132257e-10 0.0 -4.7073456e-14 -9.3132257e-10 1.0000002 0.0 -3.5707899e-08 -5.9604645e-07 -4.6566129e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1124688397" immovable="1" name="New.081">
+								<mesh_name>guid://78ad8db528b110454a981c05080f4fb62c8e5367</mesh_name>
+								<surface name="RGBA135135145255_239.011" intersection="1" material="5a95d4e6e18337326a849c89bb897328f451bee9"/>
+								<transform>1 -5.6843419e-14 -3.8946624e-13 0.0 5.6843419e-14 1.0000001 9.3132257e-10 0.0 4.0789594e-13 -9.3132257e-10 1.0000001 0.0 -2.7412642e-07 0 -4.6566129e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1950293000" name="New10.002">
+						<transform>1 1.3113399e-07 -7.5710254e-08 0.0 1.3113387e-07 -0.5 0.86602533 0.0 7.5710233e-08 -0.86602533 -0.5 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="93753287" immovable="1" name="New.070">
+							<mesh_name>guid://54f3e930478731467d8f3d20d8525e5959f3399a</mesh_name>
+							<surface name="RGBA135135145255_239.003" intersection="1" material="227a4f4a1518c7abf61903dda134dee24faa7b3d"/>
+							<transform>1.0000001 1.8474111e-13 -5.6843419e-14 0.0 -2.8421709e-14 1 -2.9802322e-08 0.0 5.6843419e-14 2.9802322e-08 1 0.0 -9.1937181e-08 0 -1.1920929e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="214731386" name="New11">
+						<transform>1 8.7422762e-08 -8.7422706e-08 0.0 8.7422741e-08 -2.8219074e-07 1.0000001 0.0 8.7422706e-08 -1.0000001 -2.8219074e-07 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1743296401" immovable="1" name="New.069">
+							<mesh_name>guid://2c8827ef603baf88dfe64ebff8b4a1a156c63c31</mesh_name>
+							<surface name="RGBA135135145255_239.002" intersection="1" material="811f27cebe19b3c245d3e4d103473e01afc2e731"/>
+							<transform>1 -5.1958438e-14 0 0.0 -2.7822189e-13 1.0000002 9.3132257e-10 0.0 5.6843419e-14 -9.3132257e-10 1.0000002 0.0 -5.2753592e-08 -3.7252903e-09 4.7683716e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="2093706172" name="New12.001">
+						<transform>1 4.371131e-08 -7.5710361e-08 0.0 4.3711438e-08 0.50000012 0.86602545 0.0 7.5710261e-08 -0.86602545 0.50000012 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="621564907" immovable="1" name="New.068">
+							<mesh_name>guid://1d1f19e2fa9dc70689411f5294b06c83814487dc</mesh_name>
+							<surface name="RGBA135135145255_239.001" intersection="1" material="07741792ba35968db6488805843f02756bbf5b65"/>
+							<transform>0.99999994 -1.2789769e-13 -5.6843419e-14 0.0 8.5265128e-14 0.99999994 2.9802322e-08 0.0 0 -2.9802322e-08 0.99999994 0.0 -2.5235192e-07 0 2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="963762254" name="New13.004">
+						<transform>1 1.1712473e-08 -4.3711328e-08 0.0 1.1712359e-08 0.86602527 0.50000012 0.0 4.3711296e-08 -0.50000012 0.86602527 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="587465557" immovable="1" name="New.067">
+							<mesh_name>guid://f91db8b93b6b1132ac402c09b256a3875f87818b</mesh_name>
+							<surface name="RGBA135135145255_239" intersection="1" material="1e13c296d292576895258179ddde6e89b30e2bd9"/>
+							<transform>0.99999994 2.8421709e-14 4.2632564e-14 0.0 -5.6843419e-14 0.99999994 -2.9802322e-08 0.0 1.4210855e-14 2.9802322e-08 0.99999994 0.0 1.0566924e-07 1.1920929e-07 1.1920929e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1883503792" name="New2.010">
+						<transform>1 0 -4.8405724e-14 0.0 2.8421709e-14 1.0000001 9.3132257e-10 0.0 -4.8405724e-14 -9.3132257e-10 1.0000001 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="NodeDummy" id="868280399" name="New.078">
+							<transform>1 0 -4.8405724e-14 0.0 -5.6843419e-14 1.0000002 9.3132257e-10 0.0 -4.7073456e-14 -9.3132257e-10 1.0000002 0.0 -3.5707899e-08 -5.9604645e-07 -4.6566129e-09 1.0</transform>
+							<node type="ObjectMeshStatic" id="1770076514" immovable="1" name="New.079">
+								<mesh_name>guid://61c4b5e4559428cdeff1c8d4eed2c892ba80e96e</mesh_name>
+								<surface name="RGBA135135145255_240" intersection="1" material="05b6702a501f4768e1066d3d4155b399fb2f649d"/>
+								<transform>1 -5.6843419e-14 -3.8946624e-13 0.0 5.6843419e-14 1.0000001 9.3132257e-10 0.0 4.0789594e-13 -9.3132257e-10 1.0000001 0.0 -2.7412642e-07 0 -4.6566129e-09 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="795732313" name="New3.013">
+						<transform>1 1.1712444e-08 4.3711434e-08 0.0 1.1712558e-08 0.86602503 -0.50000018 0.0 -4.3711381e-08 0.50000018 0.86602503 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="967721700" immovable="1" name="New.077">
+							<mesh_name>guid://eaed02930753ced84aeb9663f1f421abddbaa1f5</mesh_name>
+							<surface name="RGBA135135145255_239.010" intersection="1" material="6e2b9eae7fd106304a0a0c31aa95c3378bc55e91"/>
+							<transform>1.0000001 -2.8421709e-14 -1.4210855e-14 0.0 0 1 -2.9802322e-08 0.0 -2.8421709e-14 2.9802322e-08 1 0.0 -1.3410261e-07 -3.5762787e-07 -1.7881393e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="557002995" name="New4.011">
+						<transform>1 4.3711367e-08 7.5710368e-08 0.0 4.3711509e-08 0.49999997 -0.86602533 0.0 -7.5710346e-08 0.86602533 0.49999997 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="423903670" immovable="1" name="New.076">
+							<mesh_name>guid://ee0b0db67fa6b7f0fae6ea2643fe7c98ac5dcad0</mesh_name>
+							<surface name="RGBA135135145255_239.009" intersection="1" material="5108c47248ac1e8a65cbcd65e668a128594dc0c5"/>
+							<transform>1.0000001 -8.5265128e-14 2.8421709e-13 0.0 9.9475983e-14 1.0000002 5.9604645e-08 0.0 -1.1368684e-13 -5.9604645e-08 1.0000002 0.0 -2.5469603e-07 -5.9604645e-08 1.1920929e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="567987613" name="New5.005">
+						<transform>1 8.7422819e-08 8.7422812e-08 0.0 8.7422841e-08 -2.8219074e-07 -1.0000001 0.0 -8.7422791e-08 1.0000001 -2.8219074e-07 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="919401048" immovable="1" name="New.075">
+							<mesh_name>guid://30458bfd8ce19d534e14344d17130c6f2a511fef</mesh_name>
+							<surface name="RGBA135135145255_239.008" intersection="1" material="1eee85766f4e476e11a844d9f69ced81c754df39"/>
+							<transform>1 6.8833828e-14 2.8421709e-14 0.0 -4.5741189e-14 1.0000002 0 0.0 0 0 1.0000002 0.0 -5.5460077e-08 3.7252903e-09 -4.7683716e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1476284887" name="New6.003">
+						<transform>1 1.3113419e-07 7.5710354e-08 0.0 1.311342e-07 -0.50000054 -0.86602521 0.0 -7.5710233e-08 0.86602521 -0.50000054 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="116639050" immovable="1" name="New.074">
+							<mesh_name>guid://03b7e5d8dd43e99e8a54a7c80f2e4573d39dcc82</mesh_name>
+							<surface name="RGBA135135145255_239.007" intersection="1" material="388ec5ba93cced597d10468dc88b259f052d4ded"/>
+							<transform>1 -1.4210855e-14 -2.8421709e-14 0.0 -1.4210855e-14 1 0 0.0 8.5265128e-14 0 1 0.0 2.4928624e-08 1.7881393e-07 -2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="2074440737" name="New7.001">
+						<transform>1 1.6313302e-07 4.3711548e-08 0.0 1.6313314e-07 -0.86602533 -0.5 0.0 -4.3711083e-08 0.5 -0.86602533 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1196687116" immovable="1" name="New.073">
+							<mesh_name>guid://4eed3f774201258bc079104773aaf95ad3a021f9</mesh_name>
+							<surface name="RGBA135135145255_239.006" intersection="1" material="8270a93e5186e38660bce6815336ff1489a3e0e1"/>
+							<transform>1.0000001 1.4210855e-14 -1.4210855e-13 0.0 1.4210855e-14 1 -2.9802322e-08 0.0 -5.6843419e-14 2.9802322e-08 1 0.0 -9.4674107e-08 1.1920929e-07 1.1920929e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="998092539" name="New8">
+						<transform>1 1.748456e-07 4.2632564e-14 0.0 1.7484552e-07 -1.0000001 -1.5087426e-07 0.0 1.0058621e-13 1.5087426e-07 -1.0000001 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1812715550" immovable="1" name="New.072">
+							<mesh_name>guid://691596ca14ffd5b5cddaba3a703583db1a6ae304</mesh_name>
+							<surface name="RGBA135135145255_239.005" intersection="1" material="f3f4940207c5acf2cc2378b520eb82b7c2f3ac15"/>
+							<transform>1 -2.8421709e-14 -1.9140245e-13 0.0 0 1.0000002 0 0.0 1.4899193e-13 0 1.0000002 0.0 -7.2505713e-08 5.9604645e-07 1.8626451e-09 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="202563813" name="New9.001">
+						<transform>1 1.6313311e-07 -4.3711324e-08 0.0 1.6313305e-07 -0.86602545 0.50000006 0.0 4.3711452e-08 -0.50000006 -0.86602545 0.0 -3.5708069e-08 4.7683716e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1432132864" immovable="1" name="New.071">
+							<mesh_name>guid://44ff0b81dd2fd7ebe19338d12039a75a55b41293</mesh_name>
+							<surface name="RGBA135135145255_239.004" intersection="1" material="05982a06dfa19dbe5d2991298d6a16810efa0389"/>
+							<transform>1 1.4210855e-14 -2.2737368e-13 0.0 9.9475983e-14 1 5.9604645e-08 0.0 -7.1054274e-14 -5.9604645e-08 1 0.0 -1.5292531e-07 -1.1920929e-07 5.9604645e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1303440479" name="New12.003">
+					<transform>3.139165e-07 -1.3113413e-07 -1 0.0 -4.3711356e-08 1 -1.3113413e-07 0.0 1 4.3711402e-08 3.1391647e-07 0.0 -3.1778177e-07 3.635 -2.3675001 1.0</transform>
+					<node type="NodeDummy" id="1105186354" name="_23050007">
+						<transform>1 1.4210855e-14 3.7892248e-15 0.0 -2.8421709e-14 1 3.5527137e-15 0.0 -2.4632486e-14 0 1 0.0 -8.7022613e-08 0 1.4210855e-13 1.0</transform>
+						<node type="ObjectMeshStatic" id="1674991593" immovable="1" name="New.066">
+							<mesh_name>guid://c51d2d0c86342cab9d068dfc6794607d265576d6</mesh_name>
+							<surface name="RGBA255204153255" intersection="1" material="96ca0cdaa2f835338acda52d7f7c5652f583ec8d"/>
+							<transform>1 1.4210855e-14 3.7892248e-15 0.0 -2.8421709e-14 1 3.5527137e-15 0.0 -2.4632486e-14 0 1 0.0 -8.702267e-08 -2.3841858e-07 1.1368684e-13 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1259946036" name="New13.005">
+					<transform>3.1391647e-07 -4.3711367e-08 1 0.0 -1.3113413e-07 1 4.3711424e-08 0.0 -1 -1.3113416e-07 3.1391653e-07 0.0 -1.604208e-07 1.835 2.4024999 1.0</transform>
+					<node type="NodeDummy" id="1633676803" name="_23050008">
+						<transform>1 -2.8421709e-14 -1.0357317e-14 0.0 -2.8421709e-14 1 3.5527137e-15 0.0 4.6486103e-14 3.5527137e-15 1 0.0 -2.8150231e-07 2.3841858e-07 -5.6843419e-14 1.0</transform>
+						<node type="ObjectMeshStatic" id="627981190" immovable="1" name="New.064">
+							<mesh_name>guid://45aa829bbcea9e9ddedd606b61b54af0d705403d</mesh_name>
+							<surface name="RGBA153204255255" intersection="1" material="51784f226af1b799ef07fb55ad5d926e13adceb5"/>
+							<transform>1 -2.8421709e-14 -1.0357317e-14 0.0 -2.8421709e-14 1 3.5527137e-15 0.0 4.6486103e-14 3.5527137e-15 1 0.0 -2.8150237e-07 1.1920929e-07 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1591041325" name="New14.003">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.604208e-07 1.8350002 -0.45000011 1.0</transform>
+					<node type="NodeDummy" id="701078696" name="_23050009">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 1.1920929e-07 7.3239903e-09 1.0</transform>
+						<node type="ObjectMeshStatic" id="2088687591" immovable="1" name="New.063">
+							<mesh_name>guid://d96d891ec81784add562638e0cab9ed685408478</mesh_name>
+							<surface name="RGBA204153255255" intersection="1" material="fd224f2690c9854d39f915c9f51eb72a059e5829"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.4210855e-14 1.1920929e-07 7.3239903e-09 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="779416602" name="New1.008">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.4210855e-14 1.1920929e-07 7.3239903e-09 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="137082033" name="New2.041">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.4210855e-14 1.1920929e-07 7.3239903e-09 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="904832604" name="New15.003">
+					<transform>-1.3113416e-07 -4.3711395e-08 -1 0.0 1 -7.1054274e-15 -1.3113419e-07 0.0 -7.1054274e-15 -1 4.3711367e-08 0.0 -3.4051163e-07 3.8949997 -1.8075002 1.0</transform>
+					<node type="NodeDummy" id="1322389003" name="_14x9x1002336078">
+						<transform>1 -1.4275087e-14 0 0.0 -6.4235591e-17 1 0 0.0 2.8421709e-14 -7.1054274e-15 1 0.0 -4.2149736e-08 -5.6843419e-14 -7.1525574e-07 1.0</transform>
+						<node type="ObjectMeshStatic" id="1304759278" immovable="1" name="New.062">
+							<mesh_name>guid://62bc7b45437d9ac63d247d951225d0a7a5357d77</mesh_name>
+							<surface name="RGBA135135145255_243" intersection="1" material="f20efe6a1bc4d2c1261b2a7d6ad642cd6fd6a1dd"/>
+							<transform>1 -1.4275087e-14 0 0.0 -6.4235591e-17 1 0 0.0 2.8421709e-14 -7.1054274e-15 1 0.0 -4.2149622e-08 5.6843419e-14 -2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1550803573" name="New16.002">
+					<transform>-1.3113416e-07 -4.3711395e-08 -1 0.0 1 -7.1054274e-15 -1.3113419e-07 0.0 -7.1054274e-15 -1 4.3711367e-08 0.0 -1.8795896e-07 2.1500001 1.8424999 1.0</transform>
+					<node type="NodeDummy" id="1824428368" name="_16x10x1002336078">
+						<transform>1 -1.4275087e-14 0 0.0 -6.4235591e-17 1 0 0.0 2.8421709e-14 -7.1054274e-15 1 0.0 -2.5311562e-07 -4.2632564e-14 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1624388719" immovable="1" name="New.061">
+							<mesh_name>guid://24d77f8099eca2f00ed96f70f31e56a730c2bc6a</mesh_name>
+							<surface name="RGBA135135145255_244" intersection="1" material="8b7c80eeebfd0c55c4624d71e981e1b0d2b67fd1"/>
+							<transform>1 -1.4275087e-14 0 0.0 -6.4235591e-17 1 0 0.0 2.8421709e-14 -7.1054274e-15 1 0.0 -1.3390621e-07 -7.1054274e-14 -2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="114743042" name="New17.001">
+					<transform>-1.3113416e-07 -4.3711395e-08 -1 0.0 1 -7.1054274e-15 -1.3113419e-07 0.0 -7.1054274e-15 -1 4.3711367e-08 0.0 -1.9233011e-07 2.2 0.0099999039 1.0</transform>
+					<node type="NodeDummy" id="775203449" name="_18x11x802336078">
+						<transform>1 -1.4275087e-14 0 0.0 -6.4235591e-17 1 0 0.0 2.8421709e-14 -7.1054274e-15 1 0.0 -2.6739144e-10 0 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="920179076" immovable="1" name="New.060">
+							<mesh_name>guid://8e18afff7fdb7f6d8f096acfdf1016c3b3bec0c1</mesh_name>
+							<surface name="RGBA135135145255_245" intersection="1" material="e9323ab294f3565f956ed2a5b5ac29c480fc0605"/>
+							<transform>1 -1.4275087e-14 0 0.0 -6.4235591e-17 1 0 0.0 2.8421709e-14 -7.1054274e-15 1 0.0 -2.6739144e-10 1.4210855e-14 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1590701843" name="New18.002">
+					<transform>0.63130337 0.77553582 -3.3899738e-08 0.0 -0.77553582 0.63130337 1.6116232e-08 0.0 3.3899749e-08 1.6116246e-08 1 0.0 -0.91631603 3.8953576 -1.7027151e-07 1.0</transform>
+					<node type="NodeDummy" id="413002070" name="_23050013">
+						<transform>1 -2.9802322e-08 2.8421709e-14 0.0 2.9802322e-08 1 7.1054274e-14 0.0 2.8421709e-14 -2.8421709e-14 1.0000001 0.0 0 2.3841858e-07 2.2737368e-13 1.0</transform>
+						<node type="ObjectMeshStatic" id="819073213" immovable="1" name="New.059">
+							<mesh_name>guid://6686f8b2a5619e685478fa22fa8a9f9030c4a32c</mesh_name>
+							<surface name="RGBA144144144255_246" intersection="1" material="4cc4cfb69e7f859054414e19a1b69dd312f78879"/>
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="205134584" name="New1.018">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="609821175" name="New10.003">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1771902698" name="New11.005">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1835292993" name="New12">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2104517036" name="New13.003">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1809477915" name="New14">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1262121918" name="New15">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="638748677" name="New16.001">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1443813792" name="New17">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1183170687" name="New18.001">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1750291410" name="New19.001">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1804722441" name="New2.036">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1281488596" name="New20.002">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1081406499" name="New3.001">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1930447654" name="New4.001">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1760159821" name="New5.012">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1919118664" name="New6">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1426993159" name="New7.003">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1710828986" name="New8.005">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="695755217" name="New9.006">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 2.3841858e-07 -1.1368684e-13 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1542336764" name="New19.002">
+					<transform>0.70708281 0.70708281 -0.0082354071 0.0 -0.70710671 0.70710665 1.2811284e-08 0.0 0.0058233207 0.0058233035 0.99996614 0.0 -1.8998529 0.98485267 -4.3049226e-08 1.0</transform>
+					<node type="NodeDummy" id="396875819" name="_23050012">
+						<transform>1 0 -9.3132257e-10 0.0 2.9802322e-08 1 -4.6566129e-10 0.0 -4.6566129e-10 -4.6566129e-10 1.0000001 0.0 -1.7881393e-07 -2.3841858e-07 4.6566129e-10 1.0</transform>
+						<node type="ObjectMeshStatic" id="1816727438" immovable="1" name="New.058">
+							<mesh_name>guid://828c5f49960ff64b8a1b8699500d3c63febac49b</mesh_name>
+							<surface name="RGBA144144144255_267" intersection="1" material="aa1a23fa84516ad7af2e93cd983e8eb2e5ff9b2d"/>
+							<transform>1 0 -9.3132257e-10 0.0 2.9802322e-08 1 -4.6566129e-10 0.0 -4.6566129e-10 -4.6566129e-10 1.0000001 0.0 -1.1920929e-07 -4.7683716e-07 2.3283064e-09 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1563775381" name="New2.002">
+					<transform>-1 -1.7484555e-07 -1.5099579e-07 0.0 -1.7484555e-07 1 -8.7422762e-08 0.0 1.5099582e-07 -8.7422762e-08 -1 0.0 -3.177818e-07 3.6350002 -1.1900001 1.0</transform>
+					<node type="NodeDummy" id="775058928" name="_23050003">
+						<transform>1 -7.1054274e-15 -3.3482891e-15 0.0 7.1054274e-15 1 -2.8421709e-14 0.0 -3.3482907e-15 0 1 0.0 4.2632564e-14 -4.7683716e-07 -4.7341246e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="879530127" immovable="1" name="New.164">
+							<mesh_name>guid://a91111341bc78561aed680241e4f983ac963b13e</mesh_name>
+							<surface name="RGBA144144144255_226" intersection="1" material="68e6603eb617c266bf78218165e97ac9a9719be1"/>
+							<transform>1 -7.1054274e-15 -3.3482891e-15 0.0 7.1054274e-15 1 -2.8421709e-14 0.0 -3.3482907e-15 0 1 0.0 4.2632564e-14 0 -4.7341246e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1166165154" name="New20">
+					<transform>4.3711395e-08 -4.3711367e-08 -1 0.0 -1 -8.7422784e-08 -4.3711381e-08 0.0 -8.7422777e-08 1 -4.3711367e-08 0.0 -1.575 0.24999985 -1.0927835e-08 1.0</transform>
+					<node type="NodeDummy" id="1597438873" name="_23050011">
+						<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 -2.8421709e-14 0 1.4901161e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="208252964" immovable="1" name="New.057">
+							<mesh_name>guid://61a1eba301d301a39a345373df256eb77e2ba785</mesh_name>
+							<surface name="RGBA144144144255_268" intersection="1" material="cf2d5b7ef886b5bf4313b7c194b418643c251221"/>
+							<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="763313459" name="New1.022">
+							<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="943874294" name="New2.008">
+							<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="41280477" name="New3.016">
+							<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="365597592" name="New4.016">
+							<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 0 0 0 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2019492375" name="New5.007">
+							<transform>1 2.8369322e-21 2.8421709e-14 0.0 2.8369318e-21 1 -1.6940659e-21 0.0 -2.8421709e-14 -8.4703295e-22 1 0.0 0 0 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1750481034" name="New21">
+					<transform>0.99556118 -0.094116136 4.1139359e-09 0.0 0.094116136 0.99556118 1.9406343e-10 0.0 -4.1139532e-09 1.9400659e-10 1 0.0 -1.6042078e-07 1.835 -0.50125003 1.0</transform>
+					<node type="NodeDummy" id="1758514785" name="_23050010">
+						<transform>0.99999994 1.4901161e-08 0 0.0 -1.4901161e-08 0.99999994 5.6843419e-14 0.0 1.0658141e-14 2.8421709e-14 1 0.0 -2.9802322e-08 4.7683716e-07 9.7086968e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1757221964" immovable="1" name="New.056">
+							<mesh_name>guid://bdef3986bc4a97b6fea2d1f69ba1df5f65627320</mesh_name>
+							<surface name="RGBA216216216255" intersection="1" material="c712da42d22164426cca0df56f92b86ed0270155"/>
+							<transform>0.99999994 1.4901161e-08 -1.4210855e-14 0.0 -1.4901161e-08 0.99999994 2.8421709e-14 0.0 -7.1054274e-15 2.8421709e-14 1 0.0 0 3.5762787e-07 1.5669144e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1602962235" name="New22.001">
+					<transform>1 8.7422798e-08 8.7422769e-08 0.0 8.7422805e-08 -2.8212997e-07 -1 0.0 -8.7422777e-08 1 -2.8212997e-07 0.0 -2.1943117e-07 2.51 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="604888926" name="_10x301558970">
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.8987379e-08 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1750122277" immovable="1" name="New.055">
+							<mesh_name>guid://bc5d7b8d2f55a9e84afc17dd656c34b6da6d8bff</mesh_name>
+							<surface name="RGBA128128128255.022" intersection="1" material="5c3c4446fc6b09e6c4db2a69690888e7f1a6bcc9"/>
+							<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.3819664e-07 2.3841858e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1598973504" name="New1.012">
+							<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.3819664e-07 2.3841858e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1281860767" name="New2.005">
+							<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.3819664e-07 2.3841858e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2094049650" name="New3.021">
+							<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.3819664e-07 2.3841858e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1118632489" name="New4.021">
+							<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.3819664e-07 2.3841858e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2028273012" name="New5.009">
+							<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 7.1054274e-15 -1.3819664e-07 2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1566575171" name="New23.002">
+					<transform>1 8.7422798e-08 8.7422769e-08 0.0 8.7422805e-08 -2.8212997e-07 -1 0.0 -8.7422777e-08 1 -2.8212997e-07 0.0 -3.7679217e-07 4.3099999 -1.1700002 1.0</transform>
+					<node type="NodeDummy" id="1055992518" name="New.053">
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 0 1.9164332e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="856621933" immovable="1" name="New.054">
+						<mesh_name>guid://b52f56285c89806539323418a58ead9aa5ada952</mesh_name>
+						<surface name="RGBA128128128255.021" intersection="1" material="ddfc7d8ab9eb20545974e11d8ee92b187d9bd87d"/>
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 0 1.9164332e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="624201192" name="New1.003">
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 0 1.9164332e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1816959015" name="New2.046">
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 0 1.9164332e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="482424666" name="New3.026">
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 0 1.9164332e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="370581233" name="New4.028">
+						<transform>1 -6.7392703e-25 0 0.0 -6.7392703e-25 1 0 0.0 0 0 1 0.0 0 1.9164332e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1685195676" name="New24.001">
+					<transform>0.49999988 0.86602551 1.2821468e-07 0.0 -5.4709761e-09 1.5120824e-07 -1 0.0 -0.86602551 0.49999988 8.0342147e-08 0.0 -0.58456731 2.1724997 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="1763029579" name="New.052">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -1.1920929e-07 2.319814e-07 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="551936814" immovable="1" name="New.065">
+						<mesh_name>guid://5f0a99876b0a1bc251bf7e5775f8496b60b93889</mesh_name>
+						<surface name="RGBA128128128255.023" intersection="1" material="0a581a5ead5f7665b38c0721556f6d04310f7181"/>
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -1.1920929e-07 2.319814e-07 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="807260341" name="New1.004">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -1.1920929e-07 2.319814e-07 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1892133520" name="New2.044">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -1.1920929e-07 2.319814e-07 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="748158127" name="New3.030">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -1.1920929e-07 2.319814e-07 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1005290050" name="New4.033">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -1.1920929e-07 2.319814e-07 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1438440633" name="New25.002">
+					<transform>-0.50000012 0.86602533 9.1714469e-08 0.0 -2.4766825e-08 9.1603653e-08 -1 0.0 -0.86602533 -0.50000012 -2.4353113e-08 0.0 -0.58456725 1.4974999 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="1695080132" name="New.050">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 1.1920929e-07 -7.83009e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="667442003" immovable="1" name="New.051">
+						<mesh_name>guid://b260df9a596d302b5e017f0a8dd3492a77be6854</mesh_name>
+						<surface name="RGBA128128128255.020" intersection="1" material="8d4baa0eeb7dad25fa9d461192c5936f47082871"/>
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 1.1920929e-07 -7.83009e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="18458774" name="New1.006">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 1.1920929e-07 -7.83009e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="2056144637" name="New2.012">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 1.1920929e-07 -7.83009e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="346446904" name="New3.033">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 1.1920929e-07 -7.83009e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="320336439" name="New4.038">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 1.1920929e-07 -7.83009e-08 2.9802322e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1720134186" name="New26.001">
+					<transform>-1 -8.7422769e-08 -6.3573012e-08 0.0 6.3573054e-08 -3.6955274e-07 -1 0.0 8.7422741e-08 -1 3.6955274e-07 0.0 -1.0141041e-07 1.16 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="1781715841" name="New.048">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394621e-15 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="149034732" immovable="1" name="New.049">
+						<mesh_name>guid://2482d4119089c1cc3dfe356159604b815edfb7a3</mesh_name>
+						<surface name="RGBA128128128255.019" intersection="1" material="54cb2dd2a1e152442ca6ad4549c4c121c3ebc0a5"/>
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394621e-15 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="35136859" name="New1.009">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394621e-15 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="476977918" name="New2.040">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394621e-15 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="798328389" name="New3.036">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394621e-15 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1464025824" name="New4.043">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394621e-15 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2136905919" name="New27.002">
+					<transform>-0.49999997 -0.86602545 8.3131084e-08 0.0 -6.265595e-08 -5.9817069e-08 -1 0.0 0.86602545 -0.49999997 -2.4353113e-08 0.0 0.58456707 1.4974999 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="1337970450" name="New.046">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 0 1.8470303e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1852810057" immovable="1" name="New.047">
+						<mesh_name>guid://d707025c4c4941d2c3803f4c4689c4751fe138a6</mesh_name>
+						<surface name="RGBA128128128255.018" intersection="1" material="b009acd6b4ccfba994e3aab9362694341278f519"/>
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 0 1.8470303e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1162499092" name="New1.010">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 0 1.8470303e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="346632291" name="New2.037">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 0 1.8470303e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1811470950" name="New3.041">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 0 1.8470303e-08 2.9802322e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="856469133" name="New4.044">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 0 1.8470303e-08 2.9802322e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1835335304" name="New28.002">
+					<transform>0.50000006 -0.86602539 4.6630845e-08 0.0 9.2893735e-08 -2.1245228e-10 -1 0.0 0.86602539 0.50000006 8.0342119e-08 0.0 0.58456701 2.1724997 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="1665273927" name="New.044">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 1.1920929e-07 9.0334026e-08 -1.1920929e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="808784122" immovable="1" name="New.045">
+						<mesh_name>guid://5b955dabe0343cdaed5a8f7b95b1fc2e1fa6f7cd</mesh_name>
+						<surface name="RGBA128128128255.017" intersection="1" material="e6070b1a2aa2d518f49b126d829a5fa0aa8859cd"/>
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 1.1920929e-07 9.0334026e-08 -1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="2085514257" name="New1.014">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 1.1920929e-07 9.0334026e-08 -1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1495414332" name="New2.035">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 1.1920929e-07 9.0334026e-08 -1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="816028779" name="New3.008">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 1.1920929e-07 9.0334026e-08 -1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="730040014" name="New4">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 1.1920929e-07 9.0334026e-08 -1.1920929e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="66117589" name="New29.001">
+					<transform>0.49999988 0.86602551 1.2821468e-07 0.0 -5.4709761e-09 1.5120824e-07 -1 0.0 -0.86602551 0.49999988 8.0342147e-08 0.0 -0.58456749 3.9725001 -1.1700002 1.0</transform>
+					<node type="NodeDummy" id="1151741744" name="New.042">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -4.7683716e-07 2.1567666e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="190609615" immovable="1" name="New.043">
+						<mesh_name>guid://a417beee1dc8946b72a7d55e854ff9fd91aa36c8</mesh_name>
+						<surface name="RGBA128128128255.016" intersection="1" material="faf86c9edcf2b0a3063bf861b34508204f4cc2c1"/>
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -4.7683716e-07 2.1567666e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1954189282" name="New1.015">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -4.7683716e-07 2.1567666e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="151932377" name="New2.034">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -4.7683716e-07 2.1567666e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="2136890724" name="New3.011">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -4.7683716e-07 2.1567666e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1815316851" name="New4.003">
+						<transform>0.99999994 -5.6843419e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 -2.8421709e-14 0.99999994 0.0 -4.7683716e-07 2.1567666e-07 -4.7683716e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="806076470" name="New3.037">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.6042078e-07 1.835 1.1899998 1.0</transform>
+					<node type="NodeDummy" id="551762461" name="_23050005">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.4210855e-14 2.3841858e-07 3.712654e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="502625496" immovable="1" name="New.162">
+							<mesh_name>guid://7977acd5de43315a5fd22325dcbbef29cd6f6b87</mesh_name>
+							<surface name="RGBA144144144255_227" intersection="1" material="15c0410673423dbd6489ac2995bed1b17b299e89"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -2.8421709e-14 2.3841858e-07 3.7126426e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2005660247" name="New30">
+					<transform>-0.50000012 0.86602533 9.1714469e-08 0.0 -2.4766825e-08 9.1603653e-08 -1 0.0 -0.86602533 -0.50000012 -2.4353113e-08 0.0 -0.58456743 3.2974997 -1.1700002 1.0</transform>
+					<node type="NodeDummy" id="999812042" name="New.040">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 4.7683716e-07 3.6524852e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1372743841" immovable="1" name="New.041">
+						<mesh_name>guid://7f5009d0905fa58c842795c0613309f0901e333a</mesh_name>
+						<surface name="RGBA128128128255.015" intersection="1" material="fd4c35622d0b1a01d0d1b0956d6ed658154743f5"/>
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 4.7683716e-07 3.6524852e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1904699788" name="New1.016">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 4.7683716e-07 3.6524852e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1124669307" name="New2.032">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 4.7683716e-07 3.6524852e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="239281822" name="New3.003">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 4.7683716e-07 3.6524852e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="2091441509" name="New4.004">
+						<transform>1 0 2.9802322e-08 0.0 0 0.99999994 5.6843419e-14 0.0 -2.9802322e-08 -1.4210855e-14 1 0.0 4.7683716e-07 3.6524852e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2014670720" name="New31.001">
+					<transform>-1 -8.7422769e-08 -6.3573012e-08 0.0 6.3573054e-08 -3.6955274e-07 -1 0.0 8.7422741e-08 -1 3.6955274e-07 0.0 -2.5877137e-07 2.9599998 -1.1700001 1.0</transform>
+					<node type="NodeDummy" id="1131584735" name="New.038">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394593e-15 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="629720242" immovable="1" name="New.039">
+						<mesh_name>guid://fe671c0f0195ea7483676adf3dc41e69970aa951</mesh_name>
+						<surface name="RGBA128128128255.014" intersection="1" material="91ee09668b23ae9545b7cf09236209cc907b3169"/>
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394593e-15 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1478614121" name="New1.020">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394593e-15 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="976878260" name="New2.004">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394593e-15 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1188587139" name="New3.007">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394593e-15 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="286218758" name="New4.005">
+						<transform>1 -1.7763568e-15 0 0.0 1.7763568e-15 1 -8.2718061e-24 0.0 0 -8.2718566e-24 1 0.0 0 2.4394593e-15 -2.3841858e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="44755373" name="New32.002">
+					<transform>-0.49999997 -0.86602545 8.3131084e-08 0.0 -6.265595e-08 -5.9817069e-08 -1 0.0 0.86602545 -0.49999997 -2.4353113e-08 0.0 0.58456689 3.2974997 -1.1700002 1.0</transform>
+					<node type="NodeDummy" id="1243397928" name="New.036">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 -2.3841858e-07 9.9157319e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="519477351" immovable="1" name="New.037">
+						<mesh_name>guid://c664eb82649ab0599f2de8f2f1ec051fb058d27c</mesh_name>
+						<surface name="RGBA128128128255.013" intersection="1" material="e3caccaafc600d963c8e27bd9e3173f97ee21f1d"/>
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 -2.3841858e-07 9.9157319e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1908193946" name="New1.026">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 -2.3841858e-07 9.9157319e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1852295473" name="New2.027">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 -2.3841858e-07 9.9157319e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1470542044" name="New3.017">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 -2.3841858e-07 9.9157319e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1608095371" name="New4.006">
+						<transform>1 -2.8421709e-14 -2.9802322e-08 0.0 -2.8421709e-14 0.99999994 2.8421709e-14 0.0 2.9802322e-08 -4.2632564e-14 1 0.0 -2.3841858e-07 9.9157319e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="653934" name="New33.001">
+					<transform>0.50000006 -0.86602539 4.6630845e-08 0.0 9.2893735e-08 -2.1245228e-10 -1 0.0 0.86602539 0.50000006 8.0342119e-08 0.0 0.58456683 3.9725001 -1.1700002 1.0</transform>
+					<node type="NodeDummy" id="729186037" name="New.034">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 7.1525574e-07 1.5909995e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="234226640" immovable="1" name="New.035">
+						<mesh_name>guid://25e389d9af61535092a465291030c13422eb0bab</mesh_name>
+						<surface name="RGBA128128128255.012" intersection="1" material="5a94a32eb7be8a6d216cceb1b7f146a9831fe111"/>
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 7.1525574e-07 1.5909995e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1455555823" name="New1.025">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 7.1525574e-07 1.5909995e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1838640514" name="New2.026">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 7.1525574e-07 1.5909995e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1416843001" name="New3.023">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 7.1525574e-07 1.5909995e-07 -4.7683716e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="772942852" name="New4.007">
+						<transform>0.99999994 2.8421709e-14 2.9802322e-08 0.0 -2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 -1.4210855e-14 0.99999994 0.0 7.1525574e-07 1.5909995e-07 -4.7683716e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="491308947" name="New34.001">
+					<transform>1 8.7422805e-08 -8.7422784e-08 0.0 8.7422798e-08 -2.8212997e-07 1 0.0 8.7422777e-08 -1 -2.8213e-07 0.0 -3.7679214e-07 4.3099999 1.1699998 1.0</transform>
+					<node type="ObjectMeshStatic" id="906012630" immovable="1" name="New.033">
+						<mesh_name>guid://5959a084bcdc8a6829166b743566ecc2ccb7ad0e</mesh_name>
+						<surface name="RGBA128128128255.011" intersection="1" material="bcc6f0f2b96a5c22e95817e549fdf786c3768b45"/>
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 5.2270707e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="557628733" name="New.165">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 5.2270707e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="450878840" name="New1.030">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 5.2270707e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1824719479" name="New2.025">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 5.2270707e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="854621546" name="New3.028">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 5.2270707e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1677168065" name="New4.008">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 5.2270707e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1247087660" name="New35">
+					<transform>1 8.7422805e-08 -8.7422784e-08 0.0 8.7422798e-08 -2.8212997e-07 1 0.0 8.7422777e-08 -1 -2.8213e-07 0.0 -2.1943116e-07 2.51 1.1699998 1.0</transform>
+					<node type="NodeDummy" id="367401371" name="New.030">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 3.3206561e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="125108798" immovable="1" name="New.031">
+						<mesh_name>guid://4a2af8b36cd5d139bf9e34838439382fb7145115</mesh_name>
+						<surface name="RGBA128128128255.010" intersection="1" material="5218c23a33f3d25e297b210ddf98cff8fb06286d"/>
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 3.3206561e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1951581317" name="New1.031">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 3.3206561e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1340927008" name="New2.023">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 3.3206561e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1084993791" name="New3.032">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 3.3206561e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="915638866" name="New4.009">
+						<transform>1 -3.9617932e-20 -6.7762636e-21 0.0 -3.9617935e-20 1 5.6843419e-14 0.0 -1.3552527e-20 -5.6843419e-14 1 0.0 0 3.3206561e-08 -2.3841858e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1292608905" name="New36.002">
+					<transform>0.50000006 -0.86602539 2.9079473e-08 0.0 1.7183389e-08 4.3498915e-08 1 0.0 -0.86602539 -0.50000006 3.6630709e-08 0.0 0.58456677 3.9725001 1.1699998 1.0</transform>
+					<node type="NodeDummy" id="1952182612" name="New.028">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 -4.7683716e-07 7.7202913e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1484106915" immovable="1" name="New.029">
+						<mesh_name>guid://9682b956b3f0a1a536850dc645ff4e8b8bd26f70</mesh_name>
+						<surface name="RGBA128128128255.009" intersection="1" material="8bc14dbeb7fae976f7ecc901cb4f89f932ee8361"/>
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 -4.7683716e-07 7.7202913e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="2031921574" name="New1.033">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 -4.7683716e-07 7.7202913e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1605481677" name="New2.022">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 -4.7683716e-07 7.7202913e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="243519432" name="New3.042">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 -4.7683716e-07 7.7202913e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1215443079" name="New4.010">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 -4.7683716e-07 7.7202913e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="650130490" name="New37.001">
+					<transform>-0.49999997 -0.86602545 -7.4207946e-09 0.0 -1.3836632e-07 7.1317061e-08 1 0.0 -0.86602545 0.49999997 -1.5548727e-07 0.0 0.58456683 3.2974999 1.1699998 1.0</transform>
+					<node type="NodeDummy" id="1655354961" name="New.026">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 -2.3841858e-07 5.967172e-08 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="296188796" immovable="1" name="New.027">
+						<mesh_name>guid://5ade2f1de53e1939ad61bf6d9569007e10753c0f</mesh_name>
+						<surface name="RGBA128128128255.008" intersection="1" material="b0ac6082b0f3b539ea86e33509060b6463f69695"/>
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 -2.3841858e-07 5.967172e-08 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1816109227" name="New1.034">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 -2.3841858e-07 5.967172e-08 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1180777998" name="New2.020">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 -2.3841858e-07 5.967172e-08 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="494317077" name="New3.024">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 -2.3841858e-07 5.967172e-08 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="81733744" name="New4.012">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 -2.3841858e-07 5.967172e-08 1.1920929e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1490067727" name="New38">
+					<transform>-1 -8.7422755e-08 -2.3841858e-07 0.0 -2.3841856e-07 -1.9470721e-07 1 0.0 -8.7422791e-08 1 1.9470721e-07 0.0 -2.5877139e-07 2.9600003 1.1699998 1.0</transform>
+					<node type="NodeDummy" id="430578466" name="New.024">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 2.1316282e-14 -1.279318e-09 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1999888409" immovable="1" name="New.025">
+						<mesh_name>guid://b5fe3a78020ce2a831b634687ff283efa5c7fa22</mesh_name>
+						<surface name="RGBA128128128255.007" intersection="1" material="613f9e86f400da26887703a979dd27614383b609"/>
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 2.1316282e-14 -1.279318e-09 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1473006244" name="New1.037">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 2.1316282e-14 -1.279318e-09 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1636832691" name="New2.017">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 2.1316282e-14 -1.279318e-09 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="937451382" name="New3.029">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 2.1316282e-14 -1.279318e-09 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1264767069" name="New4.014">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 2.1316282e-14 -1.279318e-09 2.3841858e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1217238552" name="New39">
+					<transform>-0.50000012 0.86602533 -1.6742479e-07 0.0 5.0943491e-08 2.2273777e-07 1 0.0 0.86602533 0.50000012 -1.5548727e-07 0.0 -0.58456749 3.2974999 1.1699998 1.0</transform>
+					<node type="NodeDummy" id="2110071447" name="New.022">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 2.3841858e-07 1.5024904e-07 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="200859402" immovable="1" name="New.023">
+						<mesh_name>guid://78f6579767f712f7bbf15067e45712dbc2923319</mesh_name>
+						<surface name="RGBA128128128255.006" intersection="1" material="9501ebca75a750973fcefe5d8846ef635d9175bd"/>
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 2.3841858e-07 1.5024904e-07 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1223312097" name="New1.039">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 2.3841858e-07 1.5024904e-07 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1324547788" name="New2.015">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 2.3841858e-07 1.5024904e-07 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1916218299" name="New3.018">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 2.3841858e-07 1.5024904e-07 2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1240182238" name="New4.015">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 2.3841858e-07 1.5024904e-07 2.3841858e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1599814565" name="New4.041">
+					<transform>-1 -1.7484555e-07 -1.5099579e-07 0.0 -1.7484555e-07 1 -8.7422762e-08 0.0 1.5099582e-07 -8.7422762e-08 -1 0.0 -1.6042077e-07 1.8349999 -1.1900001 1.0</transform>
+					<node type="NodeDummy" id="1089583296" name="_23050006">
+						<transform>1 -7.1054274e-15 -3.3482891e-15 0.0 7.1054274e-15 1 -2.8421709e-14 0.0 -3.3482907e-15 0 1 0.0 -3.5527137e-14 1.1920929e-07 4.0871441e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1662113055" immovable="1" name="New.160">
+							<mesh_name>guid://17a8bc6a820323c93f0bd7da1a5fd0ce5ba881a4</mesh_name>
+							<surface name="RGBA144144144255_228" intersection="1" material="9292164ace690b28c5980edd32968b7ddb0f863d"/>
+							<transform>1 -7.1054274e-15 -3.3482891e-15 0.0 7.1054274e-15 1 -2.8421709e-14 0.0 -3.3482907e-15 0 1 0.0 -3.5527137e-14 1.1920929e-07 4.0871441e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="793255922" name="New40.001">
+					<transform>0.49999988 0.86602551 -2.0392504e-07 0.0 7.0239373e-08 1.9491964e-07 1 0.0 0.86602551 -0.49999988 3.6630709e-08 0.0 -0.58456755 3.9725001 1.1699997 1.0</transform>
+					<node type="NodeDummy" id="2121596585" name="New.020">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 0 4.8570996e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="609761268" immovable="1" name="New.021">
+						<mesh_name>guid://4673a0a19b00d032f73b35f10e2c8c5bb0a8e0b3</mesh_name>
+						<surface name="RGBA128128128255.005" intersection="1" material="9b5f6c4ed4af1b5875b8e751c4fd1c702165a9b1"/>
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 0 4.8570996e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="839451331" name="New1.042">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 0 4.8570996e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="587778374" name="New2.013">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 0 4.8570996e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="736694253" name="New3.004">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 0 4.8570996e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1640116328" name="New4.017">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 0 4.8570996e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1287444647" name="New41.002">
+					<transform>0.50000006 -0.86602539 2.9079473e-08 0.0 1.7183389e-08 4.3498915e-08 1 0.0 -0.86602539 -0.50000006 3.6630709e-08 0.0 0.58456695 2.1724999 1.17 1.0</transform>
+					<node type="NodeDummy" id="145194458" name="New.018">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 0 6.8053453e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="861877105" immovable="1" name="New.019">
+						<mesh_name>guid://bdd78bac787b7026001fa49c94fe6a727004ae76</mesh_name>
+						<surface name="RGBA128128128255.004" intersection="1" material="a7ad8412ec62aa1c7ceb128539ecf46a728465e5"/>
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 0 6.8053453e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1288476188" name="New1.044">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 0 6.8053453e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1331542731" name="New2.009">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 0 6.8053453e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1517375918" name="New3.012">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 0 6.8053453e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1958309173" name="New4.020">
+						<transform>0.99999994 -2.8421709e-14 -2.9802322e-08 0.0 5.6843419e-14 0.99999994 0 0.0 2.9802322e-08 0 0.99999994 0.0 0 6.8053453e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="898211088" name="New42.001">
+					<transform>-0.49999997 -0.86602545 -7.4207946e-09 0.0 -1.3836632e-07 7.1317061e-08 1 0.0 -0.86602545 0.49999997 -1.5548727e-07 0.0 0.58456701 1.4975002 1.17 1.0</transform>
+					<node type="NodeDummy" id="529550639" name="New.016">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 2.3841858e-07 4.4951776e-10 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1595578562" immovable="1" name="New.017">
+						<mesh_name>guid://ce6cdcbb29c1362d9fb1628b66b363a3d3b4d35d</mesh_name>
+						<surface name="RGBA128128128255.003" intersection="1" material="cc6ed7164cecb8be465c13f977ce1c0dd1e3fe59"/>
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 2.3841858e-07 4.4951776e-10 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="345506105" name="New1.046">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 2.3841858e-07 4.4951776e-10 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1999944004" name="New2.038">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 2.3841858e-07 4.4951776e-10 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1670476755" name="New3.034">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 2.3841858e-07 4.4951776e-10 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="244508438" name="New4.022">
+						<transform>1 0 2.9802322e-08 0.0 2.8421709e-14 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 1 0.0 2.3841858e-07 4.4951776e-10 -2.3841858e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="320697213" name="New43.001">
+					<transform>-1 -8.7422755e-08 -2.3841858e-07 0.0 -2.3841856e-07 -1.9470721e-07 1 0.0 -8.7422791e-08 1 1.9470721e-07 0.0 -1.0141041e-07 1.1600001 1.1699998 1.0</transform>
+					<node type="NodeDummy" id="942055096" name="New.014">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 7.1054274e-15 -5.8494891e-08 0 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="2040156855" immovable="1" name="New.015">
+						<mesh_name>guid://a85fc8becbb695693ee21b2e8f7e9a97ace9bd18</mesh_name>
+						<surface name="RGBA128128128255.002" intersection="1" material="89d7495a94973a74e036bfad66c3c6567361070d"/>
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 7.1054274e-15 -5.8494891e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="2048463018" name="New1.001">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 7.1054274e-15 -5.8494891e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="217221121" name="New2.003">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 7.1054274e-15 -5.8494891e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1326006636" name="New3.031">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 7.1054274e-15 -5.8494891e-08 0 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1401179611" name="New4.013">
+						<transform>1 -6.2133975e-20 -6.7762636e-21 0.0 -6.2133982e-20 1 0 0.0 -6.7762636e-21 0 1 0.0 7.1054274e-15 -5.8494891e-08 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1267673470" name="New44.001">
+					<transform>-0.50000012 0.86602533 -1.6742479e-07 0.0 5.0943491e-08 2.2273777e-07 1 0.0 0.86602533 0.50000012 -1.5548727e-07 0.0 -0.58456731 1.4975002 1.17 1.0</transform>
+					<node type="NodeDummy" id="713704133" name="New.012">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 -2.3841858e-07 5.6888183e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="21747040" immovable="1" name="New.013">
+						<mesh_name>guid://aa682265f3df68e8536a0cb58401fa579cfd1d97</mesh_name>
+						<surface name="RGBA128128128255.001" intersection="1" material="538ffedeff7d7866170e29a17ffe7e73d3725401"/>
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 -2.3841858e-07 5.6888183e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1521289535" name="New1.013">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 -2.3841858e-07 5.6888183e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="806258066" name="New2.019">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 -2.3841858e-07 5.6888183e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="27649993" name="New3.027">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 -2.3841858e-07 5.6888183e-08 -2.3841858e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="248958612" name="New4.023">
+						<transform>1 0 -2.9802322e-08 0.0 0 0.99999994 7.1054274e-15 0.0 2.9802322e-08 -1.4210855e-14 1 0.0 -2.3841858e-07 5.6888183e-08 -2.3841858e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1075472611" name="New45.001">
+					<transform>0.49999988 0.86602551 -2.0392504e-07 0.0 7.0239373e-08 1.9491964e-07 1 0.0 0.86602551 -0.49999988 3.6630709e-08 0.0 -0.58456737 2.1724999 1.17 1.0</transform>
+					<node type="NodeDummy" id="1102821606" name="New.010">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 1.1920929e-07 1.2449209e-07 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1830353677" immovable="1" name="New.011">
+						<mesh_name>guid://5eb28820e02c978a958eb010b6642161f2d29e0a</mesh_name>
+						<surface name="RGBA128128128255" intersection="1" material="b1bb5ba28a11ccaecd51a5d54b6ffc67a11cf935"/>
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 1.1920929e-07 1.2449209e-07 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1056956680" name="New1.047">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 1.1920929e-07 1.2449209e-07 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1558089927" name="New2.007">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 1.1920929e-07 1.2449209e-07 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1155176314" name="New3.022">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 1.1920929e-07 1.2449209e-07 1.1920929e-07 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="516767889" name="New4.024">
+						<transform>0.99999994 0 2.9802322e-08 0.0 0 0.99999994 1.4210855e-14 0.0 -2.9802322e-08 0 0.99999994 0.0 1.1920929e-07 1.2449209e-07 1.1920929e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1656619196" name="New46.002">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0.82048792 2.345 -0.8300001 1.0</transform>
+					<node type="NodeDummy" id="112977131" name="_12x701558970.001">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 5.9604645e-08 0 -2.0011498e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1277310286" immovable="1" name="New.009">
+							<mesh_name>guid://44246c1fb355bdd9e8f14eefc3f04fbeeb12f5e1</mesh_name>
+							<surface name="RGBA128128128255_394.001" intersection="1" material="e13903a66abe40d1dd00c849780fbcd210284aa9"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.1920929e-07 0 -2.0011555e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1879489621" name="New1.045">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.1920929e-07 0 -2.0011555e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1925552" name="New2.011">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.1920929e-07 0 -2.0011555e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2097744207" name="New3.020">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.1920929e-07 0 -2.0011555e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="407955042" name="New4.025">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.1920929e-07 0 -2.0011555e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="870822489" name="New5.010">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.1920929e-07 0 -2.0011555e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="452163556" name="New47.002">
+					<transform>-1 -1.5099579e-07 9.2827306e-15 0.0 1.5099579e-07 -1 8.7422762e-08 0.0 -1.7967979e-14 8.7422762e-08 1 0.0 -0.82048833 2.345 -0.8300001 1.0</transform>
+					<node type="NodeDummy" id="1372905971" name="_12x701558970">
+						<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -7.7673008e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1191198390" immovable="1" name="New.008">
+							<mesh_name>guid://8515f252e75e1982257cebc2b03a0a1dbd5615cc</mesh_name>
+							<surface name="RGBA128128128255_400.001" intersection="1" material="1729daea09922895979f64fdc23e7352e791dc5d"/>
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -1.3727765e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="271885981" name="New1.043">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -1.3727765e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1322448728" name="New2.014">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -1.3727765e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1934267095" name="New3.014">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -1.3727765e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="616108618" name="New4.026">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -1.3727765e-07 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="542661921" name="New5.013">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 5.9604645e-08 2.3841858e-07 -1.3727765e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="775934988" name="New48">
+					<transform>1 1.7484555e-07 -2.52019e-14 0.0 1.7484555e-07 -1 1.5099579e-07 0.0 1.6420284e-14 -1.5099579e-07 -1 0.0 0.82048798 2.3449998 0.82999992 1.0</transform>
+					<node type="NodeDummy" id="961904635" name="New.006">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 5.9604645e-08 -4.7683716e-07 -9.5655139e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="910652702" immovable="1" name="New.007">
+						<mesh_name>guid://573c3869516258e4a133c7b932757196476956bb</mesh_name>
+						<surface name="RGBA128128128255_400" intersection="1" material="cbb4056e6c8792f538698ff17a5a7beee0418251"/>
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 5.9604645e-08 -4.7683716e-07 -9.5655139e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1722276325" name="New1.041">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 5.9604645e-08 -4.7683716e-07 -9.5655139e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="455295488" name="New2.016">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 5.9604645e-08 -4.7683716e-07 -9.5655139e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="461720927" name="New3.006">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 5.9604645e-08 -4.7683716e-07 -9.5655139e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1297005362" name="New4.027">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 5.9604645e-08 -4.7683716e-07 -9.5655139e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1340498153" name="New49.002">
+					<transform>-1 -1.7484555e-07 1.5099582e-07 0.0 -1.7484555e-07 1 -8.7422734e-08 0.0 -1.5099579e-07 -8.7422791e-08 -1 0.0 -0.82048827 2.3449998 0.82999992 1.0</transform>
+					<node type="NodeDummy" id="209696052" name="New.004">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 5.9604645e-08 0 -3.6855454e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1932648195" immovable="1" name="New.005">
+						<mesh_name>guid://284363d4848acee52e168ac45dc8680a4d99dcde</mesh_name>
+						<surface name="RGBA128128128255_394" intersection="1" material="b006e732348bfa1edcc79d2504d9944327fd5085"/>
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 5.9604645e-08 0 -3.6855454e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1008564358" name="New1.038">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 5.9604645e-08 0 -3.6855454e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1292465709" name="New2.018">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 5.9604645e-08 0 -3.6855454e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1969545640" name="New3.002">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 5.9604645e-08 0 -3.6855454e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1843353831" name="New4.029">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 5.9604645e-08 0 -3.6855454e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2093056282" name="New5.014">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -3.177818e-07 3.6350002 1.1899998 1.0</transform>
+					<node type="NodeDummy" id="1195171249" name="_23050004">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.4210855e-14 0 -3.2021831e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1092860764" immovable="1" name="New.158">
+							<mesh_name>guid://344929c36bb5eacb842a3993757695e00ced9ea5</mesh_name>
+							<surface name="RGBA144144144255_229" intersection="1" material="74883e924ae12f5bfece7305bc15d9721a484665"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 1.4210855e-14 0 -3.2021831e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="333586187" name="New50.002">
+					<transform>0.63130337 0.77553582 -3.3899738e-08 0.0 -0.77553582 0.63130337 1.6116232e-08 0.0 3.3899749e-08 1.6116246e-08 1 0.0 -0.77359289 4.149889 0.28749979 1.0</transform>
+					<node type="NodeDummy" id="1599858926" name="_6x161558970.001">
+						<transform>1 -2.9802322e-08 2.8421709e-14 0.0 2.9802322e-08 1 7.1054274e-14 0.0 2.8421709e-14 -2.8421709e-14 1.0000001 0.0 0 -7.1525574e-07 -1.0855615e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1915132789" immovable="1" name="New.003">
+							<mesh_name>guid://4bf28d26aaf0e609a67a9d9667a34a490fd2bfc0</mesh_name>
+							<surface name="RGBA128128128255_416" intersection="1" material="339f2436235efbd9d70220991c24dfa51c9d9af9"/>
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 -2.3841858e-07 -1.0855615e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="415397456" name="New1.036">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 -2.3841858e-07 -1.0855615e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="121820527" name="New2.021">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 -2.3841858e-07 -1.0855615e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="330630146" name="New3.015">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 -2.3841858e-07 -1.0855615e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1080750969" name="New4.030">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 -2.3841858e-07 -1.0855615e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1706067588" name="New5.011">
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999994 -1.4210855e-14 0.0 0 -4.2632564e-14 0.99999994 0.0 4.7683716e-07 -2.3841858e-07 -1.0855615e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1591894035" name="New51">
+					<transform>0.63130319 0.77553588 -3.3899795e-08 0.0 0.77553588 -0.63130319 1.3487946e-07 0.0 8.3202877e-08 -1.1144039e-07 -1 0.0 -0.77359295 4.1498895 -0.28750017 1.0</transform>
+					<node type="NodeDummy" id="571500118" name="_6x161558970">
+						<transform>1 -2.9802322e-08 2.8421709e-14 0.0 2.9802322e-08 1 0 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 0 7.1525574e-07 1.5184014e-09 1.0</transform>
+						<node type="ObjectMeshStatic" id="2121296317" immovable="1" name="New.002">
+							<mesh_name>guid://4f70a6adf4156b6c142e2afd89a2c590bc49301f</mesh_name>
+							<surface name="RGBA128128128255_422.001" intersection="1" material="bccaa07a49257d5f6f35ee4ddd275be99380f5ad"/>
+							<transform>1 -2.9802322e-08 4.2632564e-14 0.0 2.9802322e-08 1 1.4210855e-14 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 -7.1525574e-07 7.1525574e-07 -5.8086471e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1169858552" name="New1.032">
+							<transform>1 -2.9802322e-08 4.2632564e-14 0.0 2.9802322e-08 1 1.4210855e-14 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 -7.1525574e-07 7.1525574e-07 -5.8086471e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1105060599" name="New2.024">
+							<transform>1 -2.9802322e-08 4.2632564e-14 0.0 2.9802322e-08 1 1.4210855e-14 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 -7.1525574e-07 7.1525574e-07 -5.8086471e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="658564074" name="New3.010">
+							<transform>1 -2.9802322e-08 4.2632564e-14 0.0 2.9802322e-08 1 1.4210855e-14 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 -7.1525574e-07 7.1525574e-07 -5.8086471e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1466155585" name="New4.031">
+							<transform>1 -2.9802322e-08 4.2632564e-14 0.0 2.9802322e-08 1 1.4210855e-14 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 -7.1525574e-07 7.1525574e-07 -5.8086471e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1681831596" name="New5.001">
+							<transform>1 -2.9802322e-08 4.2632564e-14 0.0 2.9802322e-08 1 1.4210855e-14 0.0 1.4210855e-14 -1.4210855e-14 0.99999994 0.0 -7.1525574e-07 7.1525574e-07 -5.8086471e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="657637915" name="New52.002">
+					<transform>-0.63130432 -0.77553523 3.389971e-08 0.0 0.77553523 -0.63130432 7.1306559e-08 0.0 -3.3899731e-08 7.1306573e-08 1 0.0 -1.1365927 3.7039564 0.28749982 1.0</transform>
+					<node type="NodeDummy" id="1744605374" name="New">
+						<transform>1 0 0 0.0 0 1 0 0.0 0 -1.4210855e-14 1.0000001 0.0 0 2.3841858e-07 5.6370482e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1216086277" immovable="1" name="New.001">
+						<mesh_name>guid://8c1992c8e7a1d5f02f95a8b8d21b5747a859bef2</mesh_name>
+						<surface name="RGBA128128128255_422" intersection="1" material="f86c7ffeecb87add66881a41f0abddb5414034a1"/>
+						<transform>1 0 0 0.0 0 1 0 0.0 0 -1.4210855e-14 1.0000001 0.0 0 2.3841858e-07 5.6370482e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1822424736" name="New1.028">
+						<transform>1 0 0 0.0 0 1 0 0.0 0 -1.4210855e-14 1.0000001 0.0 0 2.3841858e-07 5.6370482e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1570939263" name="New2.028">
+						<transform>1 0 0 0.0 0 1 0 0.0 0 -1.4210855e-14 1.0000001 0.0 0 2.3841858e-07 5.6370482e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="259047634" name="New3.025">
+						<transform>1 0 0 0.0 0 1 0 0.0 0 -1.4210855e-14 1.0000001 0.0 0 2.3841858e-07 5.6370482e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1182689801" name="New4.034">
+						<transform>1 0 0 0.0 0 1 0 0.0 0 -1.4210855e-14 1.0000001 0.0 0 2.3841858e-07 5.6370482e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="167439316" name="New53.001">
+					<transform>-0.63130373 -0.77553564 -6.1424487e-08 0.0 -0.77553564 0.63130373 -1.884091e-07 0.0 1.848955e-07 -7.1306516e-08 -1 0.0 -1.1365929 3.7039564 -0.28750014 1.0</transform>
+					<node type="NodeDummy" id="1071080739" name="New.161">
+						<transform>1 -2.9802322e-07 -2.8421709e-14 0.0 2.9802322e-07 1 -5.6843419e-14 0.0 2.8421709e-14 7.1054274e-14 1 0.0 2.3841858e-07 4.7683716e-07 1.0427357e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="756418598" immovable="1" name="New.163">
+						<mesh_name>guid://668179a72405ac07161f867734e0fbe630b411a9</mesh_name>
+						<surface name="RGBA128128128255_416.001" intersection="1" material="334bfb0264f6bcfacb67a3b5e89b3929bf40d715"/>
+						<transform>1 -2.9802322e-07 -2.8421709e-14 0.0 2.9802322e-07 1 -5.6843419e-14 0.0 2.8421709e-14 7.1054274e-14 1 0.0 2.3841858e-07 4.7683716e-07 1.0427357e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="427983181" name="New1.019">
+						<transform>1 -2.9802322e-07 -2.8421709e-14 0.0 2.9802322e-07 1 -5.6843419e-14 0.0 2.8421709e-14 7.1054274e-14 1 0.0 2.3841858e-07 4.7683716e-07 1.0427357e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="672739912" name="New2.033">
+						<transform>1 -2.9802322e-07 -2.8421709e-14 0.0 2.9802322e-07 1 -5.6843419e-14 0.0 2.8421709e-14 7.1054274e-14 1 0.0 2.3841858e-07 4.7683716e-07 1.0427357e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="952578311" name="New3.005">
+						<transform>1 -2.9802322e-07 -2.8421709e-14 0.0 2.9802322e-07 1 -5.6843419e-14 0.0 2.8421709e-14 7.1054274e-14 1 0.0 2.3841858e-07 4.7683716e-07 1.0427357e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1170487994" name="New4.035">
+						<transform>1 -2.9802322e-07 -2.8421709e-14 0.0 2.9802322e-07 1 -5.6843419e-14 0.0 2.8421709e-14 7.1054274e-14 1 0.0 2.3841858e-07 4.7683716e-07 1.0427357e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="854985425" name="New54.001">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.8650001 1.9449998 -0.84000015 1.0</transform>
+					<node type="NodeDummy" id="1772471804" name="_10640270.001">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 1.1920929e-07 7.185065e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="2086168875" immovable="1" name="New.159">
+							<mesh_name>guid://15ea2d3a4b60331a99b6c4aadca66c5a2e1e2ef4</mesh_name>
+							<surface name="RGBA128128128255_438.001" intersection="1" material="de759eceec285deaa0e4dfd127166a29f0a06231"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 1.3145529e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="201747598" name="New55.001">
+					<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 -1.8650001 1.9699998 -0.84000015 1.0</transform>
+					<node type="NodeDummy" id="31525525" name="_10x251558970.001">
+						<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 1.1920929e-07 1.8182112e-07 1.0</transform>
+						<node type="ObjectMeshStatic" id="127982320" immovable="1" name="New.157">
+							<mesh_name>guid://970a713143c22d3288c33a81d697e9df30808dc3</mesh_name>
+							<surface name="RGBA128128128255_439.001" intersection="1" material="99949996502806a656735c792b476bdd546586d9"/>
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 6.2611832e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="407220623" name="New1.011">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 6.2611832e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="330232226" name="New2.039">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 6.2611832e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="157926553" name="New3.044">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 6.2611832e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="236184868" name="New4.036">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 6.2611832e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1094839859" name="New5.002">
+							<transform>1 0 -3.2198128e-15 0.0 0 1 0 0.0 -3.2198128e-15 0 1 0.0 0 0 6.2611832e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="346775030" name="New56.002">
+					<transform>-1 -1.5099579e-07 9.2827306e-15 0.0 1.5099579e-07 -1 8.7422762e-08 0.0 -1.7967979e-14 8.7422762e-08 1 0.0 1.865 1.97 -0.84000009 1.0</transform>
+					<node type="NodeDummy" id="1033419997" name="_10x251558970">
+						<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 0 8.4084547e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="705009816" immovable="1" name="New.156">
+							<mesh_name>guid://34d3c8fc9e59484f1fe9bdeccc16827dc37cd846</mesh_name>
+							<surface name="RGBA128128128255_445.001" intersection="1" material="f29693dadf71b521f4a6702d9d38f627f6bcb78d"/>
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 2.4479903e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="6046487" name="New1.007">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 2.4479903e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="286819722" name="New2.043">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 2.4479903e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="1784461153" name="New3.043">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 2.4479903e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="2091772236" name="New4.037">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 2.4479903e-08 1.0</transform>
+						</node>
+						<node type="NodeDummy" id="614732859" name="New5">
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 2.4479903e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1922464862" name="New57.001">
+					<transform>-1 -1.5099579e-07 9.2827306e-15 0.0 1.5099579e-07 -1 8.7422762e-08 0.0 -1.7967979e-14 8.7422762e-08 1 0.0 1.865 1.9450001 -0.84000009 1.0</transform>
+					<node type="NodeDummy" id="684636197" name="_10640270">
+						<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 0 9.1137792e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="669649728" immovable="1" name="New.155">
+							<mesh_name>guid://2311ffcbd1cb281c1c02d99b2ae59fdb06c7d2ed</mesh_name>
+							<surface name="RGBA128128128255_451.001" intersection="1" material="927f515ecf312d050522c22111d3465d722cac81"/>
+							<transform>1 0 1.0830428e-14 0.0 0 1 0 0.0 3.7250019e-15 0 1 0.0 0 1.1920929e-07 3.1533148e-08 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="487392671" name="New58">
+					<transform>1 1.7484555e-07 -2.52019e-14 0.0 1.7484555e-07 -1 1.5099579e-07 0.0 1.6420284e-14 -1.5099579e-07 -1 0.0 -1.8650002 1.97 0.83999991 1.0</transform>
+					<node type="NodeDummy" id="1927059058" name="New.146">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 0 5.7158843e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="649462569" immovable="1" name="New.147">
+						<mesh_name>guid://f912a68e657b6a69349e34fe779e11d0cbc41768</mesh_name>
+						<surface name="RGBA128128128255_445" intersection="1" material="9e6477ee64159bec82aec8710770913d4f437ad1"/>
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 0 5.7158843e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="133198452" name="New1.005">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 0 5.7158843e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="512949059" name="New2.045">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 0 5.7158843e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1670211526" name="New3.040">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 0 5.7158843e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1145838701" name="New4.039">
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 0 5.7158843e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1313133288" name="New59">
+					<transform>1 1.7484555e-07 -2.52019e-14 0.0 1.7484555e-07 -1 1.5099579e-07 0.0 1.6420284e-14 -1.5099579e-07 -1 0.0 -1.8650002 1.9449999 0.83999991 1.0</transform>
+					<node type="ObjectMeshStatic" id="983439655" immovable="1" name="New.145">
+						<mesh_name>guid://f356dbf5d022478818f53a459c15e2f3ffdf93a7</mesh_name>
+						<surface name="RGBA128128128255_451" intersection="1" material="c28fe1b22d21bac4a0083da55378d4bbfa8c7105"/>
+						<transform>1 0 4.8960029e-15 0.0 7.1054274e-15 1 -1.4210855e-14 0.0 -2.2094278e-15 -1.4210855e-14 1 0.0 0 -1.1920929e-07 5.169494e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="692765786" name="New6.007">
+					<transform>-9.1179245e-08 -2.9702136e-08 1 0.0 0.54296899 0.83975285 7.4449986e-08 0.0 -0.83975285 0.54296899 -6.0440684e-08 0.0 -3.1778177e-07 3.6349998 -1.0600001 1.0</transform>
+					<node type="NodeDummy" id="1279313905" name="_1150x701875279">
+						<transform>0.99999988 2.8421709e-14 1.4210855e-14 0.0 2.8421709e-14 0.99999988 0 0.0 4.2632564e-14 0 0.99999988 0.0 -2.0780021e-08 4.7683716e-07 0 1.0</transform>
+						<node type="NodeDummy" id="1911300252" name="New.152">
+							<transform>0.99999988 -5.6843419e-14 -2.8421709e-14 0.0 0 0.99999988 2.9802322e-08 0.0 2.8421709e-14 -2.9802322e-08 0.99999988 0.0 -1.3998954e-07 2.3841858e-07 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="1235665739" name="New.153">
+								<transform>1.0000001 0 1.4210855e-14 0.0 2.8421709e-14 0.99999988 5.9604645e-08 0.0 -2.8421709e-14 -5.9604645e-08 0.99999988 0.0 -2.078059e-08 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="2114568238" immovable="1" name="New.154">
+									<mesh_name>guid://6893fa70e8d54fc49663be6054ebf815baecfcda</mesh_name>
+									<surface name="RGBA135135145255" intersection="1" material="233936222ff289d2d1ffa655d11878dde2a279b5"/>
+									<transform>0.99999982 0 1.4210855e-14 0.0 0 0.99999994 2.9802322e-08 0.0 1.4210855e-14 -2.9802322e-08 0.99999994 0.0 2.1763788e-07 7.1525574e-07 3.5762787e-07 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1241385397" name="New1">
+							<transform>0.99999988 -5.6843419e-14 -2.8421709e-14 0.0 0 0.99999988 2.9802322e-08 0.0 2.8421709e-14 -2.9802322e-08 0.99999988 0.0 -1.3998954e-07 2.3841858e-07 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="685805456" name="New.150">
+								<transform>1.0000001 0 1.4210855e-14 0.0 2.8421709e-14 0.99999988 5.9604645e-08 0.0 -2.8421709e-14 -5.9604645e-08 0.99999988 0.0 -2.078059e-08 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="1310301615" immovable="1" name="New.151">
+									<mesh_name>guid://3041a02f9a254838c5d816ffba998310d880a671</mesh_name>
+									<surface name="RGBA135135145255_230" intersection="1" material="0debe626460df23e0d64b0c93634ae65894d7329"/>
+									<transform>0.99999982 0 1.4210855e-14 0.0 0 0.99999994 2.9802322e-08 0.0 1.4210855e-14 -2.9802322e-08 0.99999994 0.0 2.1763788e-07 7.1525574e-07 3.5762787e-07 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1319546690" name="New2">
+							<transform>0.99999988 -5.6843419e-14 -2.8421709e-14 0.0 0 0.99999988 2.9802322e-08 0.0 2.8421709e-14 -2.9802322e-08 0.99999988 0.0 -1.3998954e-07 2.3841858e-07 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="1110189497" name="New.148">
+								<transform>1.0000001 0 1.4210855e-14 0.0 2.8421709e-14 0.99999988 5.9604645e-08 0.0 -2.8421709e-14 -5.9604645e-08 0.99999988 0.0 -2.078059e-08 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="1590006724" immovable="1" name="New.149">
+									<mesh_name>guid://08370d22f81c3c0430c302923f83f333be516d1c</mesh_name>
+									<surface name="RGBA135135145255_231" intersection="1" material="c680456ae6dc07d8397db57dfa7b25c083132cdd"/>
+									<transform>0.99999982 0 1.4210855e-14 0.0 0 0.99999994 2.9802322e-08 0.0 1.4210855e-14 -2.9802322e-08 0.99999994 0.0 2.1763788e-07 7.1525574e-07 3.5762787e-07 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="863734867" name="_1150x701875279.001">
+							<transform>0.99999988 -5.6843419e-14 -2.8421709e-14 0.0 0 0.99999988 2.9802322e-08 0.0 2.8421709e-14 -2.9802322e-08 0.99999988 0.0 -1.3998954e-07 2.3841858e-07 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="1203316118" name="_1150x701875279.002">
+								<transform>1.0000001 0 1.4210855e-14 0.0 2.8421709e-14 0.99999988 5.9604645e-08 0.0 -2.8421709e-14 -5.9604645e-08 0.99999988 0.0 -2.078059e-08 0 0 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1366663165" name="New60">
+					<transform>-1 -1.7484555e-07 1.5099582e-07 0.0 -1.7484555e-07 1 -8.7422734e-08 0.0 -1.5099579e-07 -8.7422791e-08 -1 0.0 1.8649999 1.9450002 0.83999997 1.0</transform>
+					<node type="ObjectMeshStatic" id="1557913912" immovable="1" name="New.137">
+						<mesh_name>guid://1eef6af9e20fe27d7562ae49957edf32ffc6a5cb</mesh_name>
+						<surface name="RGBA128128128255_438" intersection="1" material="b6fd4142e5d9c0ea683538f58c413fef9a832c55"/>
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 0 4.4487393e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="231584567" name="New61.002">
+					<transform>-1 -1.7484555e-07 1.5099582e-07 0.0 -1.7484555e-07 1 -8.7422734e-08 0.0 -1.5099579e-07 -8.7422791e-08 -1 0.0 1.8649999 1.9700003 0.83999997 1.0</transform>
+					<node type="NodeDummy" id="1705506602" name="New.085">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 -1.1920929e-07 5.1540582e-08 1.0</transform>
+					</node>
+					<node type="ObjectMeshStatic" id="1972059265" immovable="1" name="New.120">
+						<mesh_name>guid://aab35b241cd3949b5c7bde14bb02f496906740ae</mesh_name>
+						<surface name="RGBA128128128255_439" intersection="1" material="152fb0f687928adcedc4f259562b4395aa304cb9"/>
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 -1.1920929e-07 5.1540582e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="389377004" name="New1.040">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 -1.1920929e-07 5.1540582e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="1026651739" name="New2.001">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 -1.1920929e-07 5.1540582e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="469579774" name="New3.038">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 -1.1920929e-07 5.1540582e-08 1.0</transform>
+					</node>
+					<node type="NodeDummy" id="73924421" name="New4.042">
+						<transform>1 -7.1054274e-15 -1.0453745e-14 0.0 0 1 0 0.0 -1.0453745e-14 0 1 0.0 -1.1920929e-07 -1.1920929e-07 5.1540582e-08 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1395222496" name="New7.005">
+					<transform>-1.0425073e-07 -1.0678065e-07 -1 0.0 0.69248956 0.72142786 -1.4922705e-07 0.0 0.72142786 -0.69248956 -1.2649366e-09 0.0 -1.6042077e-07 1.8349999 1.0599998 1.0</transform>
+					<node type="NodeDummy" id="432830911" name="_1160x851875279.002">
+						<transform>1 1.4210855e-14 1.4210855e-14 0.0 0 0.99999988 -1.1920929e-07 0.0 -1.4210855e-14 1.1920929e-07 0.99999988 0.0 5.3496478e-09 1.1920929e-07 -1.1920929e-07 1.0</transform>
+						<node type="NodeDummy" id="1744452626" name="New.142">
+							<transform>1 -1.4210855e-14 2.8421709e-14 0.0 2.8421709e-14 1 -1.1920929e-07 0.0 -2.8421709e-14 1.1920929e-07 1 0.0 1.2455888e-07 0 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="366292041" name="New.143">
+								<transform>1 -1.4210855e-14 1.4210855e-14 0.0 2.8421709e-14 0.99999988 -8.9406967e-08 0.0 -1.4210855e-14 8.9406967e-08 0.99999988 0.0 2.4376811e-07 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="453527828" immovable="1" name="New.144">
+									<mesh_name>guid://ddfd7ed3dd9f2538af1962a3fc00c35106709035</mesh_name>
+									<surface name="RGBA135135145255_232" intersection="1" material="48c726b6b6dd519e8dfaa919bfd72c2d022e6379"/>
+									<transform>0.99999982 0 2.8421709e-14 0.0 0 0.99999994 -1.1920929e-07 0.0 -8.5265128e-14 1.1920929e-07 0.99999994 0.0 1.2455877e-07 -1.1920929e-07 -2.3841858e-07 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="200057187" name="New1.002">
+							<transform>1 -1.4210855e-14 2.8421709e-14 0.0 2.8421709e-14 1 -1.1920929e-07 0.0 -2.8421709e-14 1.1920929e-07 1 0.0 1.2455888e-07 0 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="1651218278" name="New.140">
+								<transform>1 -1.4210855e-14 1.4210855e-14 0.0 2.8421709e-14 0.99999988 -8.9406967e-08 0.0 -1.4210855e-14 8.9406967e-08 0.99999988 0.0 2.4376811e-07 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="1663977357" immovable="1" name="New.141">
+									<mesh_name>guid://23abb4f6e6a07c6e33b08166d1aa79c77ec86410</mesh_name>
+									<surface name="RGBA135135145255_233" intersection="1" material="70202afac55aa770374adecd9f045d7c436fe62d"/>
+									<transform>0.99999982 0 2.8421709e-14 0.0 0 0.99999994 -1.1920929e-07 0.0 -8.5265128e-14 1.1920929e-07 0.99999994 0.0 1.2455877e-07 -1.1920929e-07 -2.3841858e-07 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="856671112" name="New2.042">
+							<transform>1 -1.4210855e-14 2.8421709e-14 0.0 2.8421709e-14 1 -1.1920929e-07 0.0 -2.8421709e-14 1.1920929e-07 1 0.0 1.2455888e-07 0 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="879497543" name="New.138">
+								<transform>1 -1.4210855e-14 1.4210855e-14 0.0 2.8421709e-14 0.99999988 -8.9406967e-08 0.0 -1.4210855e-14 8.9406967e-08 0.99999988 0.0 2.4376811e-07 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="616373754" immovable="1" name="New.139">
+									<mesh_name>guid://35fde23dd652891bc68a5a8d1a2702744a0a682f</mesh_name>
+									<surface name="RGBA135135145255_234" intersection="1" material="78c6127ea8d420a16045f2c1fb3af23c8b51cd21"/>
+									<transform>0.99999982 0 2.8421709e-14 0.0 0 0.99999994 -1.1920929e-07 0.0 -8.5265128e-14 1.1920929e-07 0.99999994 0.0 1.2455877e-07 -1.1920929e-07 -2.3841858e-07 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1634014481" name="_1160x851875279.001">
+							<transform>1 -1.4210855e-14 2.8421709e-14 0.0 2.8421709e-14 1 -1.1920929e-07 0.0 -2.8421709e-14 1.1920929e-07 1 0.0 1.2455888e-07 0 -1.1920929e-07 1.0</transform>
+							<node type="NodeDummy" id="60738364" name="_1160x851875279">
+								<transform>1 -1.4210855e-14 1.4210855e-14 0.0 2.8421709e-14 0.99999988 -8.9406967e-08 0.0 -1.4210855e-14 8.9406967e-08 0.99999988 0.0 2.4376811e-07 0 0 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="156577131" name="New8.006">
+					<transform>3.139165e-07 4.3711424e-08 -1 0.0 -1.0728439e-07 -1 -4.3711452e-08 0.0 -1 1.0728441e-07 -3.139165e-07 0.0 -3.1778177e-07 3.635 -0.94000024 1.0</transform>
+					<node type="NodeDummy" id="357426126" name="_76102736587">
+						<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099008e-08 0 1.1368684e-13 1.0</transform>
+						<node type="NodeDummy" id="423991509" name="New.134">
+							<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="NodeDummy" id="749311024" name="New.135">
+								<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="180787663" immovable="1" name="New.136">
+									<mesh_name>guid://10b65f18033ec8b631c5910897fa2998510ff7c2</mesh_name>
+									<surface name="RGBA135135145255_235.001" intersection="1" material="c5675b46b6ca285fb5124569fd200eb9b19557c9"/>
+									<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 0 0 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1862548706" name="New1.017">
+							<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="NodeDummy" id="33167065" name="New.132">
+								<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="913150564" immovable="1" name="New.133">
+									<mesh_name>guid://83bcffb7f97b6944d99b2087c3d88b62e8e7d439</mesh_name>
+									<surface name="RGBA135135145255_236.019" intersection="1" material="fa87448a84505801dd7aec1d29ab18e1f96fe37d"/>
+									<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 0 0 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1947679347" name="New10">
+							<transform>1 6.04077e-08 -8.3144002e-08 0.0 6.0407672e-08 0.30901656 0.95105642 0.0 8.3143959e-08 -0.95105642 0.30901656 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="404864310" immovable="1" name="New.122">
+								<mesh_name>guid://2f62320a355b1e800bff457adec781db28547044</mesh_name>
+								<surface name="RGBA135135145255_236.011" intersection="1" material="c7df9a2ebf4f4128e07049b1531f514a6d4bdc11"/>
+								<transform>1.0000002 4.9737992e-14 -2.8421709e-14 0.0 -4.2632564e-14 1.0000002 2.9802322e-08 0.0 0 -2.9802322e-08 1.0000002 0.0 -2.8668524e-08 0 1.1920929e-06 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1640960797" name="New11.001">
+							<transform>1 1.6696276e-08 -5.1385861e-08 0.0 1.6696276e-08 0.80901682 0.58778554 0.0 5.1385868e-08 -0.58778554 0.80901682 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="325417432" immovable="1" name="New.121">
+								<mesh_name>guid://5ec045c126429c791a4f4311a8f67e4de417bed3</mesh_name>
+								<surface name="RGBA135135145255_236.010" intersection="1" material="81f797f2af68596dc65882e5806e69957d55f645"/>
+								<transform>1.0000001 0 0 0.0 -8.5265128e-14 1 2.9802322e-08 0.0 0 -2.9802322e-08 1 0.0 -1.0819656e-07 2.3841858e-07 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="221918039" name="New2.029">
+							<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="NodeDummy" id="475478218" name="New.130">
+								<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="2033668513" immovable="1" name="New.131">
+									<mesh_name>guid://fe80ba4cb2edc521e7238b3c467a0440ea46b616</mesh_name>
+									<surface name="RGBA135135145255_237.001" intersection="1" material="8585210ef009fac2e4e5411139931f475c04a371"/>
+									<transform>1 -2.8421709e-14 -1.9010448e-14 0.0 -2.8421709e-14 1 1.4210855e-14 0.0 9.4112611e-15 0 1 0.0 1.2099235e-08 0 0 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1736261260" name="New3.009">
+							<transform>1 1.6696248e-08 5.1385818e-08 0.0 1.6696333e-08 0.80901676 -0.58778554 0.0 -5.1385783e-08 0.58778554 0.80901676 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="6482043" immovable="1" name="New.129">
+								<mesh_name>guid://14a5c6dbebea8c048eaff4abd131875116b8f67d</mesh_name>
+								<surface name="RGBA135135145255_236.018" intersection="1" material="d63254d28f9ac0921e1398456e457294a143aba5"/>
+								<transform>1 0 -4.2632564e-14 0.0 -8.5265128e-14 1.0000004 2.9802322e-08 0.0 -1.4210855e-14 -2.9802322e-08 1.0000004 0.0 -1.6780086e-07 2.3841858e-07 2.3841858e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1578681246" name="New4.032">
+							<transform>1 6.04077e-08 8.3143973e-08 0.0 6.0407672e-08 0.30901656 -0.95105642 0.0 -8.3143959e-08 0.95105642 0.30901656 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="2081412709" immovable="1" name="New.128">
+								<mesh_name>guid://823d585e60ec01b997a922ce702f6a59283e45b8</mesh_name>
+								<surface name="RGBA135135145255_236.017" intersection="1" material="344d83d6c8e42d6487c885b93a993461e44f5019"/>
+								<transform>1 -3.5527137e-14 0 0.0 2.1316282e-14 1.0000002 5.9604645e-08 0.0 -2.8421709e-14 -5.9604645e-08 1.0000002 0.0 -3.8629651e-07 2.3841858e-07 -2.3841858e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1216746624" name="New5.004">
+							<transform>1 1.1443794e-07 8.3143973e-08 0.0 1.1443792e-07 -0.30901715 -0.95105642 0.0 -8.3143988e-08 0.95105642 -0.30901715 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="1474887135" immovable="1" name="New.127">
+								<mesh_name>guid://f24cd985805ef157a1bcabd5e8bff52de657cdb7</mesh_name>
+								<surface name="RGBA135135145255_236.016" intersection="1" material="aa06921ad9fa1cfcb7badd6d0dc3295fb4f024cd"/>
+								<transform>1.0000001 -5.6843419e-14 0 0.0 8.5265128e-14 0.99999988 2.9802322e-08 0.0 -2.8421709e-14 -2.9802322e-08 0.99999988 0.0 -1.0585927e-07 -2.3841858e-07 -1.4305115e-06 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1395765682" name="New6.001">
+							<transform>1 1.5814928e-07 5.1385804e-08 0.0 1.5814926e-07 -0.80901694 -0.58778507 0.0 -5.1385769e-08 0.58778507 -0.80901694 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="488891753" immovable="1" name="New.126">
+								<mesh_name>guid://3dc960c0504e9605c53bc0b0b279c0b701ba4faa</mesh_name>
+								<surface name="RGBA135135145255_236.015" intersection="1" material="a5c2a39eca74d190a7c9b361cb4f43947948fdc1"/>
+								<transform>1 -2.8421709e-14 1.4210855e-14 0.0 4.2632564e-14 1.0000001 0 0.0 -2.8421709e-14 0 1.0000001 0.0 -2.0514568e-07 -2.3841858e-07 2.3841858e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1810526132" name="New7.002">
+							<transform>1 1.7484552e-07 -1.0421585e-14 0.0 1.7484555e-07 -1 -1.509958e-07 0.0 -1.4968997e-14 1.5099579e-07 -1 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="141318019" immovable="1" name="New.125">
+								<mesh_name>guid://adefb83fa8640e700a8cc30f770434c0563cbb01</mesh_name>
+								<surface name="RGBA135135145255_236.014" intersection="1" material="f7201c6237ea3d5df9705b95f9ee6cc6e3caeef5"/>
+								<transform>1 0 1.7053951e-14 0.0 0 1 2.8421709e-14 0.0 -1.1367765e-14 0 1 0.0 -2.7417968e-08 0 1.1368684e-13 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1620612870" name="New8.001">
+							<transform>1 1.5814925e-07 -5.1385832e-08 0.0 1.5814931e-07 -0.80901694 0.58778512 0.0 5.1385811e-08 -0.58778512 -0.80901694 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="804324013" immovable="1" name="New.124">
+								<mesh_name>guid://a2a53bf2b13d89f5679d2d622cad21c3131fd86c</mesh_name>
+								<surface name="RGBA135135145255_236.013" intersection="1" material="0b3aa066d83e0a56837a6a09e83cfaed91694c69"/>
+								<transform>1.0000001 2.8421709e-14 -2.8421709e-14 0.0 0 0.99999994 -2.9802322e-08 0.0 4.2632564e-14 2.9802322e-08 0.99999994 0.0 -1.4554121e-07 0 2.3841858e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1973552168" name="New9.007">
+							<transform>1 1.1443794e-07 -8.3143959e-08 0.0 1.144379e-07 -0.30901715 0.95105642 0.0 8.3143988e-08 -0.95105642 -0.30901715 0.0 1.2099235e-08 -4.7683716e-07 5.6843419e-14 1.0</transform>
+							<node type="ObjectMeshStatic" id="725162343" immovable="1" name="New.123">
+								<mesh_name>guid://a99621898b97154d430a18d9374880de07d3f8db</mesh_name>
+								<surface name="RGBA135135145255_236.012" intersection="1" material="8c2f13aa62c4c57a3df7b2bd474e5d89240daa1d"/>
+								<transform>0.99999982 4.9737992e-14 -1.1368684e-13 0.0 -1.3500312e-13 1.0000004 2.9802322e-08 0.0 1.4210855e-13 -2.9802322e-08 1.0000004 0.0 -4.0388318e-07 -4.7683716e-07 -7.1525574e-07 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="696469402" name="New9">
+					<transform>-1.7004474e-07 -8.8164427e-08 1 0.0 0.081489772 0.99667418 1.0172809e-07 0.0 -0.99667418 0.081489772 -1.622947e-07 0.0 -3.1778177e-07 3.635 0.93999988 1.0</transform>
+					<node type="NodeDummy" id="615182897" name="New.117">
+						<transform>1 2.8421709e-14 7.1054274e-15 0.0 2.8421709e-14 1 1.4901161e-08 0.0 -1.0658141e-14 -1.4901161e-08 1 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="NodeDummy" id="1550173660" name="New.118">
+							<transform>1 -5.6843419e-14 -1.4210855e-14 0.0 2.8421709e-14 1 1.4901161e-08 0.0 1.4210855e-14 -1.4901161e-08 1 0.0 -1.1408088e-07 0 0 1.0</transform>
+							<node type="ObjectMeshStatic" id="1290512267" immovable="1" name="New.119">
+								<mesh_name>guid://a4ce86749e149c38722b65649f65e09264bcd87e</mesh_name>
+								<surface name="RGBA135135145255_235" intersection="1" material="07d1c93a41306689245e6c0d9d3ecef7e325736d"/>
+								<transform>1 0 -1.0658141e-14 0.0 2.8421709e-14 1 1.4901161e-08 0.0 1.4210855e-14 -1.4901161e-08 1 0.0 -1.7368552e-07 0 2.9802322e-08 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1706743662" name="New1.024">
+						<transform>1 2.8421709e-14 7.1054274e-15 0.0 2.8421709e-14 1 1.4901161e-08 0.0 -1.0658141e-14 -1.4901161e-08 1 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="NodeDummy" id="1652537333" name="New.115">
+							<transform>1 -5.6843419e-14 -1.4210855e-14 0.0 2.8421709e-14 1 1.4901161e-08 0.0 1.4210855e-14 -1.4901161e-08 1 0.0 -1.1408088e-07 0 0 1.0</transform>
+							<node type="ObjectMeshStatic" id="388229328" immovable="1" name="New.116">
+								<mesh_name>guid://4388f7e3b36073b015ecafb3103279b9bc9625c5</mesh_name>
+								<surface name="RGBA135135145255_236.009" intersection="1" material="777d04beb91ea7f1b6960401cfc9eb17e47a3e61"/>
+								<transform>1 0 -1.0658141e-14 0.0 2.8421709e-14 1 1.4901161e-08 0.0 1.4210855e-14 -1.4901161e-08 1 0.0 -1.7368552e-07 0 2.9802322e-08 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1951704559" name="New10.007">
+						<transform>1 6.0407672e-08 -8.3143966e-08 0.0 6.0407658e-08 0.30901656 0.95105642 0.0 8.3143931e-08 -0.95105642 0.30901656 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="321886850" immovable="1" name="New.105">
+							<mesh_name>guid://a45b30c65438384a7493b936ff2d8a1253585c60</mesh_name>
+							<surface name="RGBA135135145255_236.001" intersection="1" material="02a242a20ccdb38f0e9750d5adfcb7c9122fa435"/>
+							<transform>1.0000001 -1.4210855e-14 0 0.0 0 1 2.9802322e-08 0.0 0 -2.9802322e-08 1 0.0 -1.5827675e-07 -1.1920929e-07 -2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1142659065" name="New11.007">
+						<transform>1 1.6696276e-08 -5.1385818e-08 0.0 1.6696276e-08 0.809017 0.58778518 0.0 5.1385797e-08 -0.58778518 0.809017 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="129229060" immovable="1" name="New.104">
+							<mesh_name>guid://92aee1cdd07503e743df4e1dff3b6e83b219e43f</mesh_name>
+							<surface name="RGBA135135145255_236" intersection="1" material="22089aa6a2d60f1fc81a6349af7958da215565a9"/>
+							<transform>1 -8.5265128e-14 2.8421709e-14 0.0 5.6843419e-14 1 5.9604645e-08 0.0 4.2632564e-14 -5.9604645e-08 1 0.0 5.0396011e-08 0 -1.1920929e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1167915155" name="New2.031">
+						<transform>1 2.8421709e-14 7.1054274e-15 0.0 2.8421709e-14 1 1.4901161e-08 0.0 -1.0658141e-14 -1.4901161e-08 1 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="NodeDummy" id="382543062" name="New.113">
+							<transform>1 -5.6843419e-14 -1.4210855e-14 0.0 2.8421709e-14 1 1.4901161e-08 0.0 1.4210855e-14 -1.4901161e-08 1 0.0 -1.1408088e-07 0 0 1.0</transform>
+							<node type="ObjectMeshStatic" id="980227645" immovable="1" name="New.114">
+								<mesh_name>guid://c0499f682bb9327fca7aed582aadccb3e2d7a492</mesh_name>
+								<surface name="RGBA135135145255_237" intersection="1" material="0029c782b9dd3b0635190e35615e1f111f61c195"/>
+								<transform>1 0 -1.0658141e-14 0.0 2.8421709e-14 1 1.4901161e-08 0.0 1.4210855e-14 -1.4901161e-08 1 0.0 -1.7368552e-07 0 2.9802322e-08 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1456104056" name="New3.035">
+						<transform>1 1.6696276e-08 5.1385872e-08 0.0 1.6696305e-08 0.80901688 -0.58778554 0.0 -5.1385825e-08 0.58778554 0.80901688 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1705624439" immovable="1" name="New.112">
+							<mesh_name>guid://cef9e9c76a8cf8e6f1f51e971dd9a7ccbf367ac9</mesh_name>
+							<surface name="RGBA135135145255_236.008" intersection="1" material="026db586a1d0ac8124851ea9a9fd7d666a315109"/>
+							<transform>0.99999994 0 -2.8421709e-14 0.0 0 0.99999988 -2.9802322e-08 0.0 0 2.9802322e-08 0.99999988 0.0 2.1234314e-08 0 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="546196074" name="New4.018">
+						<transform>1 6.0407672e-08 8.3144002e-08 0.0 6.0407757e-08 0.30901653 -0.95105636 0.0 -8.3143959e-08 0.95105636 0.30901653 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1504245441" immovable="1" name="New.111">
+							<mesh_name>guid://bb8dcada8ea98bd879225a4a14c78976a4c04594</mesh_name>
+							<surface name="RGBA135135145255_236.007" intersection="1" material="6cffb2ca44e98465ab5c095d62f233cbccd480bd"/>
+							<transform>1 -4.2632564e-14 -2.8421709e-14 0.0 2.8421709e-14 0.99999988 4.4703484e-08 0.0 2.8421709e-14 -4.4703484e-08 0.99999988 0.0 3.6781762e-07 -1.1920929e-07 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="892166444" name="New5.006">
+						<transform>1 1.1443788e-07 8.3144016e-08 0.0 1.1443793e-07 -0.30901712 -0.95105648 0.0 -8.3143959e-08 0.95105648 -0.30901712 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="29387419" immovable="1" name="New.110">
+							<mesh_name>guid://d24e1e51eeb7e6180fd84fa13d4547b5015f73e3</mesh_name>
+							<surface name="RGBA135135145255_236.006" intersection="1" material="6d7be34e25d1c53c9237e2519783d2a2fd8124b1"/>
+							<transform>1 -4.2632564e-14 -2.8421709e-14 0.0 2.8421709e-14 1 0 0.0 0 0 1 0.0 2.6554096e-07 0 4.7683716e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1724981054" name="New6.004">
+						<transform>1 1.5814928e-07 5.1385811e-08 0.0 1.5814925e-07 -0.809017 -0.58778512 0.0 -5.1385783e-08 0.58778512 -0.809017 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="1418608005" immovable="1" name="New.109">
+							<mesh_name>guid://34a35f9c33b8cd0661520c8c6aa2bec5a79f47e6</mesh_name>
+							<surface name="RGBA135135145255_236.005" intersection="1" material="ac67ab12b59ef9a52a3efd85bde4c88361ab50e5"/>
+							<transform>0.99999994 -8.5265128e-14 1.4210855e-14 0.0 5.6843419e-14 1 0 0.0 -4.2632564e-14 0 1 0.0 1.1647342e-07 2.3841858e-07 1.1920929e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="908595488" name="New7.004">
+						<transform>1 1.7484552e-07 4.0856207e-14 0.0 1.7484552e-07 -1 -1.5646219e-07 0.0 1.0658141e-14 1.5646219e-07 -1 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="527077887" immovable="1" name="New.108">
+							<mesh_name>guid://a48931eb96b8f46f3a59b3bbdda93b983ba13e0d</mesh_name>
+							<surface name="RGBA135135145255_236.004" intersection="1" material="f875ae167508c04eedd7eef9198fc303a7395959"/>
+							<transform>1 -2.8421709e-14 -7.1054274e-15 0.0 0 0.99999994 0 0.0 1.0658141e-14 0 0.99999994 0.0 -7.6677566e-08 0 -2.9802322e-08 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="216725330" name="New8.007">
+						<transform>1 1.5814925e-07 -5.1385797e-08 0.0 1.5814925e-07 -0.80901694 0.58778518 0.0 5.1385797e-08 -0.58778518 -0.80901694 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="703213193" immovable="1" name="New.107">
+							<mesh_name>guid://d92cde2ec77fe5a3c50fe49efeac7699919d4808</mesh_name>
+							<surface name="RGBA135135145255_236.003" intersection="1" material="8509d05a7c94ebadef9d8aadd655d0da49f7d20d"/>
+							<transform>1 -1.4210855e-14 1.4210855e-14 0.0 1.4210855e-14 1 0 0.0 0 0 1 0.0 -3.3178935e-08 -7.1525574e-07 -2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="926869076" name="New9.002">
+						<transform>1 1.1443788e-07 -8.3143966e-08 0.0 1.1443787e-07 -0.30901712 0.95105636 0.0 8.3143959e-08 -0.95105636 -0.30901712 0.0 -2.3329017e-07 0 2.9802322e-08 1.0</transform>
+						<node type="ObjectMeshStatic" id="412753315" immovable="1" name="New.106">
+							<mesh_name>guid://75931b1582dd2f0e5f496165f278c13254e6cbc7</mesh_name>
+							<surface name="RGBA135135145255_236.002" intersection="1" material="1ffd35de4ae8fa1c6b92e4a14a6008e6994d8f01"/>
+							<transform>0.99999982 -4.2632564e-14 0 0.0 3.5527137e-14 1 0 0.0 0 0 1 0.0 -8.1738904e-08 5.9604645e-08 2.3841858e-07 1.0</transform>
+						</node>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+</nodes>

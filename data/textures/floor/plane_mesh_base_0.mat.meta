@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>38c858cefe2f1867b21f75ac61574ac2bbaf567e</guid>
+	<type>material</type>
+	<hash>95ab7011</hash>
+	<runtimes>
+		<runtime id="38c858cefe2f1867b21f75ac61574ac2bbaf567e" name="plane_mesh_base_0" link="0" type="5"/>
+	</runtimes>
+</asset>

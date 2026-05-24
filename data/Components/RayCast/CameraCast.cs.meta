@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>195b1f226876f4b4b5496b3ac0d1e66fb4c7f0f0</guid>
+	<type>component</type>
+	<hash>6347ca25</hash>
+	<runtimes>
+		<runtime id="195b1f226876f4b4b5496b3ac0d1e66fb4c7f0f0" name="CameraCast.cs" link="0"/>
+	</runtimes>
+</asset>

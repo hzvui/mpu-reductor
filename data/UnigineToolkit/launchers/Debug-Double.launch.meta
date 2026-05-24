@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>17bd90e50916333868423a2716b2ed81f4cab191</guid>
+	<type>launch_settings</type>
+	<hash>c93b0ed7</hash>
+	<runtimes>
+		<runtime id="17bd90e50916333868423a2716b2ed81f4cab191" name="Debug-Double.launch" link="0"/>
+	</runtimes>
+</asset>

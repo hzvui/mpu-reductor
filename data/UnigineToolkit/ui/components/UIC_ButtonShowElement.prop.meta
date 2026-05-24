@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>60fe7851f71cfd9f09f4581e53b5d0e22dffd365</guid>
+	<type>property</type>
+	<hash>dc258947</hash>
+	<runtimes>
+		<runtime id="60fe7851f71cfd9f09f4581e53b5d0e22dffd365" name="UIC_ButtonShowElement" link="0" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>57c96f0d4f716196f6ffe6b4ad186adf7d87bd03</guid>
+	<type>fbx</type>
+	<hash>9d56d67</hash>
+	<runtimes>
+		<runtime id="57c96f0d4f716196f6ffe6b4ad186adf7d87bd03" name="ПгЂмв.fbx" link="0"/>
+		<runtime id="fed5219d4c6b3d6421cbe3ca266a030d30c108e8" name="ПгЂмв.node" link="1" type="3">
+			<parameters>
+				<parameter type="string" name="id">3ab394ce</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="9ad1c9d1dfb6ae3faaec4ce8f7f1854b7e70d727" name="cube.001.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">5b6e6c57</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="e0201e17e0a1babcc40bb20c30ec1c1ca0b26a5a" name="Цилиндр.002.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">5b6e6c57</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="6bc5c96bc5f86175a35d345afe29338ddea835f1" name="Цилиндр.004.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">5b6e6c57</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="1c245b214d888c0c075f061ea4f81333d500b69c" name="Цилиндр.005.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">5b6e6c57</parameter>
+			</parameters>
+		</runtime>
+	</runtimes>
+	<parameters>
+		<parameter type="float" name="angular_deflection">0.699999988</parameter>
+		<parameter type="bool" name="asset_name_as_prefix">0</parameter>
+		<parameter type="string" name="base_material_mode">unique_material_graph</parameter>
+		<parameter type="float" name="bound_size">10000</parameter>
+		<parameter type="bool" name="create_transform_bones_for_joints">0</parameter>
+		<parameter type="float" name="fps">30</parameter>
+		<parameter type="string" name="front_axis">default</parameter>
+		<parameter type="bool" name="import_animations">1</parameter>
+		<parameter type="bool" name="import_bones_without_skin">1</parameter>
+		<parameter type="bool" name="import_cameras">1</parameter>
+		<parameter type="bool" name="import_lights">1</parameter>
+		<parameter type="bool" name="import_materials">1</parameter>
+		<parameter type="string" name="import_materials_mode">take_by_name_or_create</parameter>
+		<parameter type="bool" name="import_meshes">1</parameter>
+		<parameter type="bool" name="import_morph_targets">0</parameter>
+		<parameter type="bool" name="import_tangent_space">0</parameter>
+		<parameter type="bool" name="import_textures">1</parameter>
+		<parameter type="bool" name="invert_gchannel_for_normal_maps">0</parameter>
+		<parameter type="bool" name="joints_reorientation">0</parameter>
+		<parameter type="string" name="lightmaps">{&quot;guid://9ad1c9d1dfb6ae3faaec4ce8f7f1854b7e70d727&quot;:{&quot;Материал&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://e0201e17e0a1babcc40bb20c30ec1c1ca0b26a5a&quot;:{&quot;Материал.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://6bc5c96bc5f86175a35d345afe29338ddea835f1&quot;:{&quot;Материал.002&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3},&quot;Материал.003&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://1c245b214d888c0c075f061ea4f81333d500b69c&quot;:{&quot;Материал.002&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3},&quot;Материал.003&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}}}</parameter>
+		<parameter type="float" name="linear_deflection">0.200000003</parameter>
+		<parameter type="string" name="lods">_lod_0,-1e+09,3,0,0,100,0,0,60;_lod_1,3,9,0,0,60,0,1,60;_lod_2,9,1e+09,0,0,30,0,1,60</parameter>
+		<parameter type="string" name="lods_mode">off</parameter>
+		<parameter type="string" name="material_guids">Материал,2df0ba0b122a16c4f59a8d90c4aac9a2292f16be,Материал.001,b8f0c5f7874a918e6eaea36c7f074ed80748e0ba,Материал.002,26a00a23273b453b435cfe880f5b79f60c1823f6,Материал.003,2b14528f2834fe1c6af6dae453abf665d2e77c72</parameter>
+		<parameter type="bool" name="merge_similar_materials">0</parameter>
+		<parameter type="bool" name="merge_static_meshes">0</parameter>
+		<parameter type="bool" name="merge_surfaces_by_materials">0</parameter>
+		<parameter type="float" name="morph_targets_normals_angle">180</parameter>
+		<parameter type="string" name="morph_targets_normals_mode">import</parameter>
+		<parameter type="bool" name="need_repivot">0</parameter>
+		<parameter type="bool" name="need_split">0</parameter>
+		<parameter type="bool" name="need_triagulate">1</parameter>
+		<parameter type="int" name="num_lods">3</parameter>
+		<parameter type="string" name="prefix_materials"/>
+		<parameter type="string" name="resolution">256</parameter>
+		<parameter type="float" name="scale">1</parameter>
+		<parameter type="bool" name="skip_empty_nodes">0</parameter>
+		<parameter type="int" name="smooth_animation_size">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_0">1</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_1">1</parameter>
+		<parameter type="string" name="up_axis">default</parameter>
+		<parameter type="bool" name="use_instances">1</parameter>
+		<parameter type="int" name="uv_ch">1</parameter>
+		<parameter type="string" name="uv_unwrap_version">xatlas_v1</parameter>
+		<parameter type="bool" name="vertex_cache">1</parameter>
+		<parameter type="string" name="workflow">metalness</parameter>
+	</parameters>
+</asset>

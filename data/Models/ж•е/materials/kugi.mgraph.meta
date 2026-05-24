@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9ae5a11ac01692cf747f8fbb1ca474cd5e44db4d</guid>
+	<type>material_graph</type>
+	<hash>1ffe346c</hash>
+	<runtimes>
+		<runtime id="9ae5a11ac01692cf747f8fbb1ca474cd5e44db4d" name="kugi.mgraph" link="0"/>
+		<runtime id="71180fdc679d6bb1c56a9d651f53a3f1256c9b07" name="kugi" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>40509d0aae089cb90d883c6b7737ca34fa474d7d</guid>
+	<type>material_graph</type>
+	<hash>3372813e</hash>
+	<runtimes>
+		<runtime id="40509d0aae089cb90d883c6b7737ca34fa474d7d" name="visor.mgraph" link="0"/>
+		<runtime id="f6c88d4c2e1e15c01152b995ce60ffa34e933cb7" name="visor" link="1" type="5"/>
+	</runtimes>
+</asset>

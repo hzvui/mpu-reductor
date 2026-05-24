@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e22317129badce9ca1a67efcfb440470f780fc74</guid>
+	<type>component</type>
+	<hash>a7b3c9ec</hash>
+	<runtimes>
+		<runtime id="e22317129badce9ca1a67efcfb440470f780fc74" name="GetterModels.cs" link="0"/>
+		<runtime id="8167cee0eeb23bffc9cf833a5891f78064051072" name="GetterModels.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

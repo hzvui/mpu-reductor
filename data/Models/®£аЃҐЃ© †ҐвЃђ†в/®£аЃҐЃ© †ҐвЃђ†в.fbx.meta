@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>6ad7923360666b3ecc303c3b35fd7b12e1525778</guid>
+	<type>fbx</type>
+	<hash>a8e702e9</hash>
+	<runtimes>
+		<runtime id="6ad7923360666b3ecc303c3b35fd7b12e1525778" name="®£аЃҐЃ© †ҐвЃђ†в.fbx" link="0"/>
+		<runtime id="3f5a2c3e9e1dc44a3a5f46d67923b3167862c347" name="®£аЃҐЃ© †ҐвЃђ†в.node" link="1" type="3">
+			<parameters>
+				<parameter type="string" name="id">e8f160cd</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="40d91eedf661ab76fe4a1235504ab55dc53027fa" name="object_6.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="be4e07a0fd7913e06fda83f856f5d0aa57389711" name="object_7.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="77a0bbe74cd142e61107406f38149d17f728653c" name="object_8.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="033fedd2e1de19bcad5321ead7161f4bc4adff6b" name="object_9.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="e2098d7169ea145e03d98539b0947bc27e7c8dce" name="object_10.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="03e83b5425d56c8f4f056d2c47d918b922603ad5" name="object_11.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="2720860b8ab17d93548ca313ebbd98fe118fce30" name="object_0.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="2715a0a6278aa8a14305863e5abd086e8f938bcf" name="object_1.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="070edc35480b01185985207d2ce5128cf7d886e2" name="object_2.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="c3ad4248efac388d7b1b81a044d8568f443dd8d9" name="object_3.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="32abaa6f5a0efb6844a5e7f7e55dba8a852a6c64" name="object_4.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="ad67d8ba014da5932fbc87d235ce93f97c8a4c73" name="object_5.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">40f20e0f</parameter>
+			</parameters>
+		</runtime>
+	</runtimes>
+	<parameters>
+		<parameter type="float" name="angular_deflection">0.699999988</parameter>
+		<parameter type="bool" name="asset_name_as_prefix">0</parameter>
+		<parameter type="string" name="base_material_mode">unique_material_graph</parameter>
+		<parameter type="float" name="bound_size">10000</parameter>
+		<parameter type="bool" name="create_transform_bones_for_joints">0</parameter>
+		<parameter type="float" name="fps">30</parameter>
+		<parameter type="string" name="front_axis">default</parameter>
+		<parameter type="bool" name="import_animations">1</parameter>
+		<parameter type="bool" name="import_bones_without_skin">1</parameter>
+		<parameter type="bool" name="import_cameras">1</parameter>
+		<parameter type="bool" name="import_lights">1</parameter>
+		<parameter type="bool" name="import_materials">1</parameter>
+		<parameter type="string" name="import_materials_mode">take_by_name_or_create</parameter>
+		<parameter type="bool" name="import_meshes">1</parameter>
+		<parameter type="bool" name="import_morph_targets">0</parameter>
+		<parameter type="bool" name="import_tangent_space">0</parameter>
+		<parameter type="bool" name="import_textures">1</parameter>
+		<parameter type="bool" name="invert_gchannel_for_normal_maps">0</parameter>
+		<parameter type="bool" name="joints_reorientation">0</parameter>
+		<parameter type="string" name="lightmaps">{&quot;guid://2720860b8ab17d93548ca313ebbd98fe118fce30&quot;:{&quot;plastic&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://2715a0a6278aa8a14305863e5abd086e8f938bcf&quot;:{&quot;shine&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://e2098d7169ea145e03d98539b0947bc27e7c8dce&quot;:{&quot;dark_red&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://03e83b5425d56c8f4f056d2c47d918b922603ad5&quot;:{&quot;dark_green&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://070edc35480b01185985207d2ce5128cf7d886e2&quot;:{&quot;material_0&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://c3ad4248efac388d7b1b81a044d8568f443dd8d9&quot;:{&quot;red_plastic&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://32abaa6f5a0efb6844a5e7f7e55dba8a852a6c64&quot;:{&quot;material&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://ad67d8ba014da5932fbc87d235ce93f97c8a4c73&quot;:{&quot;black.001&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://40d91eedf661ab76fe4a1235504ab55dc53027fa&quot;:{&quot;blue&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://be4e07a0fd7913e06fda83f856f5d0aa57389711&quot;:{&quot;yellow&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://77a0bbe74cd142e61107406f38149d17f728653c&quot;:{&quot;green&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://033fedd2e1de19bcad5321ead7161f4bc4adff6b&quot;:{&quot;grey&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}}}</parameter>
+		<parameter type="float" name="linear_deflection">0.200000003</parameter>
+		<parameter type="string" name="lods">_lod_0,-1e+09,3,0,0,100,0,0,60;_lod_1,3,9,0,0,60,0,1,60;_lod_2,9,1e+09,0,0,30,0,1,60</parameter>
+		<parameter type="string" name="lods_mode">off</parameter>
+		<parameter type="string" name="material_guids">black.001,7b5789f87d56223b1765a3507172048e6c406e49,blue,b8a92da4e2c43c08fa4395cd8b5aaee94a9ee8af,dark_green,e2a394657a56af6508c14eade314d4200e808ad2,dark_red,17bebbd9ae6bfcf8b184c8a129da5ae476655056,green,fcfdbd8150cee072db5687494dfd29f280b49f1e,grey,eee46d8d4c50745d983154d5a764c3db70d58b1a,material,b4de49dcbc7f74e96c3be2b498dce9500fc381fd,material_0,7ba528b4a8e8787ff6684e8c08be28adb317abb5,plastic,8af22331af5880be4be792f96d41c7971e2b168e,red_plastic,e45cdb8e7bf692ce16152cbf88aa529f8acf7f71,shine,322475580e4f1a192eaac2b01840ea978dd04529,yellow,24afffb570709ac1f60833fdd146669c85d13062</parameter>
+		<parameter type="bool" name="merge_similar_materials">0</parameter>
+		<parameter type="bool" name="merge_static_meshes">0</parameter>
+		<parameter type="bool" name="merge_surfaces_by_materials">0</parameter>
+		<parameter type="float" name="morph_targets_normals_angle">180</parameter>
+		<parameter type="string" name="morph_targets_normals_mode">import</parameter>
+		<parameter type="bool" name="need_repivot">0</parameter>
+		<parameter type="bool" name="need_split">0</parameter>
+		<parameter type="bool" name="need_triagulate">1</parameter>
+		<parameter type="int" name="num_lods">3</parameter>
+		<parameter type="string" name="prefix_materials"/>
+		<parameter type="string" name="resolution">256</parameter>
+		<parameter type="float" name="scale">1</parameter>
+		<parameter type="bool" name="skip_empty_nodes">0</parameter>
+		<parameter type="int" name="smooth_animation_size">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_0">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_1">0</parameter>
+		<parameter type="string" name="up_axis">default</parameter>
+		<parameter type="bool" name="use_instances">1</parameter>
+		<parameter type="int" name="uv_ch">1</parameter>
+		<parameter type="string" name="uv_unwrap_version">xatlas_v1</parameter>
+		<parameter type="bool" name="vertex_cache">1</parameter>
+		<parameter type="string" name="workflow">metalness</parameter>
+	</parameters>
+</asset>

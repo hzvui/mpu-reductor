@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>98d9c752b1689da1edde04a623cf3a4895ebcfbb</guid>
+	<type>file</type>
+	<hash>afecbcb8</hash>
+	<runtimes>
+		<runtime id="98d9c752b1689da1edde04a623cf3a4895ebcfbb" name="step_success_notification.png" link="0"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>a5f5a08b0a7a2ec5df740e4c4bc94b730237dd61</guid>
+	<type>material_graph</type>
+	<hash>9d5416d9</hash>
+	<runtimes>
+		<runtime id="a5f5a08b0a7a2ec5df740e4c4bc94b730237dd61" name="rgba135135145255_240.001.mgraph" link="0"/>
+		<runtime id="500a8e32a490acc71f2f0825ab266ad2852bbb85" name="rgba135135145255_240.001" link="1" type="5"/>
+	</runtimes>
+</asset>

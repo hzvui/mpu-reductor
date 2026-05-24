@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>e9f5bc4db45fc7f5bc42e0a5cea6830c5712f066</guid>
+	<type>material_graph</type>
+	<hash>e3af32a8</hash>
+	<runtimes>
+		<runtime id="e9f5bc4db45fc7f5bc42e0a5cea6830c5712f066" name="spacer.mgraph" link="0"/>
+		<runtime id="927f515ecf312d050522c22111d3465d722cac81" name="spacer" link="1" type="5"/>
+	</runtimes>
+</asset>

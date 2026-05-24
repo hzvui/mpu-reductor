@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c3bf508208cb8f056f1346434d492325beffba15</guid>
+	<type>material_graph</type>
+	<hash>3258b7e8</hash>
+	<runtimes>
+		<runtime id="c3bf508208cb8f056f1346434d492325beffba15" name="tank.mgraph" link="0"/>
+		<runtime id="1dd9fd846caffdb0262da72dac7994a4dc998d0f" name="tank" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>49154ff289f0fe5f3f0faf97869858a4fabca90f</guid>
+	<type>component</type>
+	<hash>d62c2f8a</hash>
+	<runtimes>
+		<runtime id="49154ff289f0fe5f3f0faf97869858a4fabca90f" name="DescriptionDetail.cs" link="0"/>
+		<runtime id="093064c0e9e540ce92b5b71d31e816e697bf7615" name="DescriptionDetail.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

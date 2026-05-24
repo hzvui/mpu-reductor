@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>20359f5808e3fdd386c1d3111bcddaac56d35e13</guid>
+	<type>file</type>
+	<hash>3da8c30b</hash>
+	<runtimes>
+		<runtime id="20359f5808e3fdd386c1d3111bcddaac56d35e13" name="default.config" link="0"/>
+	</runtimes>
+</asset>

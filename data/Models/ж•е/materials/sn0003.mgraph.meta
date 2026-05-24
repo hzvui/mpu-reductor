@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>73a6f6d2f82251ceb347a0d38f0f7c4e8344d925</guid>
+	<type>material_graph</type>
+	<hash>1e763ce3</hash>
+	<runtimes>
+		<runtime id="73a6f6d2f82251ceb347a0d38f0f7c4e8344d925" name="sn0003.mgraph" link="0"/>
+		<runtime id="f9c46c548e19cde3c177643de5e9bb0380e4ce9f" name="sn0003" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,260 @@
+05:42:28 Third-Party Notices: https://developer.unigine.com/docs/2.20/third_party
+05:42:28 
+05:42:28 
+05:42:28 ---- Configs ----
+05:42:28 Loading boot config "C:/Users/user/Desktop/diplom_vr/data/configs/default.boot"...
+05:42:28 Loading user config "C:/Users/user/Desktop/diplom_vr/data/configs/default.user"...
+05:42:28 Using config file "configs/default.config"
+05:42:28 Using boot config file "configs/default.boot"
+05:42:28 Using user config file "configs/default.user"
+05:42:28 Using controls config file "configs/default.controls"
+05:42:28 
+05:42:28 ---- Engine ----
+05:42:28 Version: 2.20.0.0 Debug Float ver-2.20-b7b1652 Aug  7 2025
+05:42:28 Binary: Windows x86_64 Debug WinSDK(10.0.10011.16384) Compiler(Clang 18.1.6)
+05:42:28 Features: Direct3D12.0 Vulkan OpenAL VR OpenVR OpenXR Varjo FloatCoords HalfTexCoords Debug
+05:42:28 
+05:42:28 ---- OS ----
+05:42:28 Windows 10 (build 19045)
+05:42:28 
+05:42:28 ---- CPU ----
+05:42:28 Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.90GHz
+05:42:28 Extensions:  MMX SSE SSE2 SSE3 SSSE3 SSE41 SSE42 AVX AVX2 HTT
+05:42:28 Frequency: 2893MHz
+05:42:28 Cores: 10 Threads : 20
+05:42:28 RAM: 31.9GB
+05:42:28 
+05:42:28 ---- GPU ----
+05:42:28 GPU 0 Active : Null Memory:    0MB Type:Other       Vendor:Unknown  CommonHeaps:false Priority: 0 LUID:0000000000000000 DeviceID:00000000 Driver:Null
+05:42:28 GAPI: NULL
+05:42:28 
+05:42:28 
+05:42:28 ---- Application ----
+05:42:28 
+05:42:28 ---- System Proxy ----
+05:42:28 SystemProxy initialization (Time: 0.0ms, Memory: 96B)
+05:42:28 
+05:42:28 ---- VR ----
+05:42:28 VR initialization (Time: 0.0ms, Memory: 800B)
+05:42:28 
+05:42:28 
+05:42:28 ---- Render ----
+05:42:28 NULL
+05:42:28 DLSS is not implemented, DLSS is currently available only for DX12
+05:42:28 FSR is not implemented, FSR is currently available only for DX12
+05:42:28 Render initialization (Time: 1.6ms, Memory: 23.5MB)
+05:42:28 
+05:42:28 
+05:42:28 ---- VR Subsystems ----
+05:42:28 VR Subsystems initialization (Time: 0.1ms, Memory: 15.7KB)
+05:42:28 
+05:42:28 
+05:42:28 ---- Filesystem begin ----
+05:42:28 App path:  C:/Users/user/Desktop/diplom_vr/bin/
+05:42:28 Data path: C:/Users/user/Desktop/diplom_vr/data/
+05:42:28 Save path: C:/Users/user/Desktop/diplom_vr/bin/
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/Oculus_Launcher.launch" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/OpenVR_Launcher.launch" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/Utils.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "Components/UI/VRMenuSample.ui" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/VRPlayer.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/gloves/gloves.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/gloves/glove_left.mesh" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/gloves/glove_right.mesh" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/layers/vr_layer.node" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/openxr_glove_left_model_slim.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/openxr_glove_right_model_slim.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/render_settings/template_virtual_reality.render" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/shaders/vr_controller.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/vr_sample.world" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseControllerInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseGeneralInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseInteractable.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseInteraction.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseUI.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/BasestationController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/HandController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/HeadController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/VRInteractionManager.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/CrouchMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/PCTurnMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/PCWalkMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/TeleportationMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/TurnMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/VRHandTrackingTeleportMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/VRMovementManager.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/WalkMovement.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRAttachToHand.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRAttachToHead.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRObjectHandle.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRObjectSwitch.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/ui/VRMenuSample.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/InputSystem.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/blinn1.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/blinn2.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/blinn3.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/glove.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/lambert2.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/lambert3.mgraph" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/openxr_glove_left_model_slim_images/file3.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/textures/vr_glove_color_red.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/ray_alb.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/vive_basestation_mat.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/vive_pad_mat.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/shaders/screen_space/filter_selection.frag" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/pc/PCHandController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/pc/PCHeadController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRBasestationController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRHandController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRHandTracking.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRHeadController.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRKinematicMovableObject.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRLaserPointer.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRNodeSwitchEnableByGrab.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRNodeSwitchEnableByKey.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRPhysicMovableObject.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRSelectionTest.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRTransformMovableObject.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRHandMenuInteraction.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRHandShapeInteraction.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRHandTrackingMenuInteraction.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRPCHeadMenuInteraction.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/pc/PCGeneralInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/pc/PCInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRControllerInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRGeneralInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRHandTrackingInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRInput.cs" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/common/Materials/menu_ray.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/OculusTouchForQuestAndRiftS_Left.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/OculusTouchForQuestAndRiftS_Right.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/oculus_touch_left.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/oculus_touch_right.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/Materials/oculus_quest.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/Materials/oculus_touch_mat.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_quest_alb.tga" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_quest_sh.tga" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_touch_a.png" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_touch_alb.png" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_touch_sh.png" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/fbxes/teleport_point.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/Materials/teleport_allowed_ray.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/Materials/teleport_forbidden_ray.mat" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/fbxes/vive_basestation.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/fbxes/vive_pad.fbx" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_basestation_alb.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_basestation_e.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_basestation_sh.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_pad_a.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_pad_alb.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_pad_e.jpg" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/button/button.node" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/laser/laser_hit.node" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/laser/laser_pointer.node" file, because of GUID collision
+05:42:28 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/material_ball/material_ball_rotatable.node" file, because of GUID collision
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "5ac19926effede4dae77eb48da4c96077cc85bba" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "522d9ecf183d7de242c863d938957b64b7f40f73" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "81a84a0419dc4d93e6e275d6b2c8333d15f8db78" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "2797f12e56bc86b5e95ae89004c622afcf677042" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e8f5f0938d21bcd64948ce3d1b42ba786ad63b77" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "50bb500d1dc15affa1416ce60432c3e0bf88f8d3" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e0e7edffdbdc07256740b0826de6cf38c38707f0" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "bcdfed95cfcf3b84a1d7fdf371e23d3e213658ed" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e5134408ef76ce33506b33bc09fec6b6a28df184" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e4185d49fbde9561fc7a5d84d4ab3ae92ecea6a2" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "77e1838bd37333403ad0dd4c79babbb74a5d0861" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e1291368ee685fa7452758da1a1f527117e8291c" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "81a84a0419dc4d93e6e275d6b2c8333d15f8db78" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "5ac19926effede4dae77eb48da4c96077cc85bba" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "522d9ecf183d7de242c863d938957b64b7f40f73" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e8f5f0938d21bcd64948ce3d1b42ba786ad63b77" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "e8f5f0938d21bcd64948ce3d1b42ba786ad63b77" asset guid
+05:42:28 ERROR:	FileSystemAssets::load_runtime(): unknown "2797f12e56bc86b5e95ae89004c622afcf677042" asset guid
+05:42:28 
+05:42:28 Runtimes loaded: 1363 (Time: 119.6ms, Memory: 2.3MB)
+05:42:28 Filesystem initialization (Time: 226.9ms, Memory: 8.7MB)
+05:42:28 ---- Filesystem end ----
+05:42:28 
+05:42:28 
+05:42:28 ---- Sound ----
+05:42:28 Sound: null
+05:42:28 Sound initialization (Time: 0.0ms, Memory: 576B)
+05:42:28 
+05:42:28 ---- Physics ----
+05:42:28 
+05:42:28 ---- PathFind ----
+05:42:28 
+05:42:28 Loading controls "C:/Users/user/Desktop/diplom_vr/data/configs/default.controls"...
+05:42:28 Loading config "C:/Users/user/Desktop/diplom_vr/data/configs/default.config"...
+05:42:28 
+05:42:28 ---- Materials begin----
+05:42:28 
+05:42:28 ---- Properties begin ----
+05:42:28 
+05:42:28 ---- MeshManager begin ----
+05:42:28 Properties loaded: 106/106 (Time: 30.6ms, Memory: 2.1MB)
+05:42:28 ---- Properties end ----
+05:42:28 
+05:42:28 Initialization meshes (Time: 93.1ms, Memory: 3.0MB)
+05:42:28 Total resources: 859
+05:42:28 ---- MeshManager end ----
+05:42:28 
+05:42:29 ERROR:	Material::loadUlon(): bad base material
+05:42:29 ERROR:	Material::load(): can't load "vr_template/shaders/screen_space/vr_post_filter_selection.basemat" file
+05:42:29 ERROR:	Material::loadUlon(): bad base material
+05:42:29 ERROR:	Material::load(): can't load "vr_template copy/shaders/screen_space/vr_post_filter_selection.basemat" file
+05:42:30 Base materials loaded: 573/575
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 ERROR:	Material::loadXml(): bad material xml
+05:42:30 Materials loaded: 124/152
+05:42:30 Load Materials (Time: 1.5s, Memory: 17.2MB)
+05:42:30 Preload materials loaded: 1645 (Time: 345.2ms, Memory: 6.5MB)
+05:42:30 Shaders compiled: 4 (Time: 52.3ms, Memory: 0B)
+05:42:30 Total materials loaded: 2342 (Time: 1.9s, Memory: 23.7MB)
+05:42:30 ---- Materials end ----
+05:42:30 
+05:42:30 
+05:42:30 ---- Animations ----
+05:42:30 Total objects: 0
+05:42:30 Total tracks: 0
+05:42:30 Total playbacks: 0
+05:42:30 Load Animations (Time: 2.2ms, Memory: 0B)
+05:42:30 
+05:42:30 Engine initialization (Time: 2.4s, Memory: 225.4MB)
+05:42:30 
+05:42:30 
+05:42:30 ---- Plugins ----
+05:42:30 Plugins path: "C:/Users/user/Desktop/diplom_vr/bin/plugins"
+05:42:30 Plugins initialization (Time: 0.1ms, Memory: 0B)
+05:42:30 
+05:42:30 ComponentSystem::saveProperties(): property file ".runtimes/dc/dcc2d3b567be47b9b6a169e6c60f0022f9d229fe.prop" has been modified
+05:42:31 Fast shutdown 510.7ms

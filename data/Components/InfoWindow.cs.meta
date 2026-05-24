@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>246d01e8b5ca8c753caed225aa33d112e572f6f5</guid>
+	<type>component</type>
+	<hash>36df3291</hash>
+	<runtimes>
+		<runtime id="246d01e8b5ca8c753caed225aa33d112e572f6f5" name="InfoWindow.cs" link="0"/>
+		<runtime id="ff417f460334bb8669f9667b3cb46a062f054e8b" name="InfoWindow.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

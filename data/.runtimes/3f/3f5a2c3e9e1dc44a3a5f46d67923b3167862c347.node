@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="194086721" name="®£аЃҐЃ© †ҐвЃђ†в">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="NodeDummy" id="68138924" name="Sketchfab_model">
+			<transform>100 1.7484557e-05 1.3200474e-12 0.0 1.7484557e-05 -100.00002 -1.5099583e-05 0.0 -1.3200474e-12 1.5099583e-05 -100.00002 0.0 2.2894634e-15 -2.6188406e-08 -0.59912091 1.0</transform>
+			<node type="NodeDummy" id="607506203" name="root">
+				<transform>1 -5.8804956e-21 0 0.0 -1.421086e-14 1 0 0.0 3.3881318e-21 0 1 0.0 0 0 0 1.0</transform>
+				<node type="NodeDummy" id="1028798910" name="GLTF_SceneRootNode">
+					<transform>1 8.7422805e-08 8.7422791e-08 0.0 8.7422798e-08 -2.8213003e-07 -1.0000002 0.0 -8.7422791e-08 1.0000002 -2.8213003e-07 0.0 0 0 0 1.0</transform>
+					<node type="NodeDummy" id="1076598277" name="Cube_0">
+						<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 -8.742278e-10 0.0099999998 -4.3711385e-10 1.0</transform>
+						<node type="ObjectMeshStatic" id="48795552" immovable="1" name="Object_10">
+							<mesh_name>guid://40d91eedf661ab76fe4a1235504ab55dc53027fa</mesh_name>
+							<surface name="blue" intersection="1" material="b8a92da4e2c43c08fa4395cd8b5aaee94a9ee8af"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="303562367" immovable="1" name="Object_11">
+							<mesh_name>guid://be4e07a0fd7913e06fda83f856f5d0aa57389711</mesh_name>
+							<surface name="yellow" intersection="1" material="24afffb570709ac1f60833fdd146669c85d13062"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="292846034" immovable="1" name="Object_12">
+							<mesh_name>guid://77a0bbe74cd142e61107406f38149d17f728653c</mesh_name>
+							<surface name="green" intersection="1" material="fcfdbd8150cee072db5687494dfd29f280b49f1e"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="1835323145" immovable="1" name="Object_13">
+							<mesh_name>guid://033fedd2e1de19bcad5321ead7161f4bc4adff6b</mesh_name>
+							<surface name="grey" intersection="1" material="eee46d8d4c50745d983154d5a764c3db70d58b1a"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="753667284" immovable="1" name="Object_14">
+							<mesh_name>guid://e2098d7169ea145e03d98539b0947bc27e7c8dce</mesh_name>
+							<surface name="dark_red" intersection="1" material="17bebbd9ae6bfcf8b184c8a129da5ae476655056"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="1379668515" immovable="1" name="Object_15">
+							<mesh_name>guid://03e83b5425d56c8f4f056d2c47d918b922603ad5</mesh_name>
+							<surface name="dark_green" intersection="1" material="e2a394657a56af6508c14eade314d4200e808ad2"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="505467174" immovable="1" name="Object_4">
+							<mesh_name>guid://2720860b8ab17d93548ca313ebbd98fe118fce30</mesh_name>
+							<surface name="plastic" intersection="1" material="8af22331af5880be4be792f96d41c7971e2b168e"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="1143256653" immovable="1" name="Object_5">
+							<mesh_name>guid://2715a0a6278aa8a14305863e5abd086e8f938bcf</mesh_name>
+							<surface name="shine" intersection="1" material="322475580e4f1a192eaac2b01840ea978dd04529"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="544465736" immovable="1" name="Object_6">
+							<mesh_name>guid://070edc35480b01185985207d2ce5128cf7d886e2</mesh_name>
+							<surface name="material_0" intersection="1" material="7ba528b4a8e8787ff6684e8c08be28adb317abb5"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="1088957959" immovable="1" name="Object_7">
+							<mesh_name>guid://c3ad4248efac388d7b1b81a044d8568f443dd8d9</mesh_name>
+							<surface name="red_plastic" intersection="1" material="e45cdb8e7bf692ce16152cbf88aa529f8acf7f71"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="155128762" immovable="1" name="Object_8">
+							<mesh_name>guid://32abaa6f5a0efb6844a5e7f7e55dba8a852a6c64</mesh_name>
+							<surface name="material" intersection="1" material="b4de49dcbc7f74e96c3be2b498dce9500fc381fd"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+						<node type="ObjectMeshStatic" id="1135153105" immovable="1" name="Object_9">
+							<mesh_name>guid://ad67d8ba014da5932fbc87d235ce93f97c8a4c73</mesh_name>
+							<surface name="black.001" intersection="1" material="7b5789f87d56223b1765a3507172048e6c406e49"/>
+							<transform>1 0 3.2840564e-15 0.0 0 1 0 0.0 3.284056e-15 -3.5527137e-15 1 0.0 2.7755576e-17 0 -4.1633363e-17 1.0</transform>
+						</node>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+</nodes>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>3c2a992e4431c54597f706dfc4fffc7233be3a91</guid>
+	<type>material_graph</type>
+	<hash>c5df3efa</hash>
+	<runtimes>
+		<runtime id="3c2a992e4431c54597f706dfc4fffc7233be3a91" name="steel.mgraph" link="0"/>
+		<runtime id="7baf5e10db2b0de379c56129d661be31a3a8eeeb" name="steel" link="1" type="5"/>
+	</runtimes>
+</asset>

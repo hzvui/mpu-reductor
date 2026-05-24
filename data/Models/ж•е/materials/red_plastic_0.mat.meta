@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>9ecaa8b307c9f5defedbace3bccdaba4fbc6be34</guid>
+	<type>material</type>
+	<hash>19a159c9</hash>
+	<runtimes>
+		<runtime id="9ecaa8b307c9f5defedbace3bccdaba4fbc6be34" name="red_plastic_0" link="0" type="5"/>
+	</runtimes>
+</asset>

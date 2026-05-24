@@ -1,0 +1,424 @@
+05:42:50 Third-Party Notices: https://developer.unigine.com/docs/2.20/third_party
+05:42:50 
+05:42:50 
+05:42:50 ---- Configs ----
+05:42:50 Loading boot config "C:/Users/user/Desktop/diplom_vr/data/configs/default.boot"...
+05:42:50 Loading user config "C:/Users/user/Desktop/diplom_vr/data/configs/default.user"...
+05:42:50 Using config file "configs/default.config"
+05:42:50 Using boot config file "configs/default.boot"
+05:42:50 Using user config file "configs/default.user"
+05:42:50 Using controls config file "configs/default.controls"
+05:42:50 Loading "dxgi.dll"...
+05:42:51 
+05:42:51 ---- Engine ----
+05:42:51 Version: 2.20.0.0 Debug Float ver-2.20-b7b1652 Aug  7 2025
+05:42:51 Binary: Windows x86_64 Debug WinSDK(10.0.10011.16384) Compiler(Clang 18.1.6)
+05:42:51 Features: Direct3D12.0 Vulkan OpenAL VR OpenVR OpenXR Varjo FloatCoords HalfTexCoords Debug
+05:42:51 
+05:42:51 ---- OS ----
+05:42:51 Windows 10 (build 19045)
+05:42:51 
+05:42:51 ---- CPU ----
+05:42:51 Intel(R) Xeon(R) CPU E5-2666 v3 @ 2.90GHz
+05:42:51 Extensions:  MMX SSE SSE2 SSE3 SSSE3 SSE41 SSE42 AVX AVX2 HTT
+05:42:51 Frequency: 2893MHz
+05:42:51 Cores: 10 Threads : 20
+05:42:51 RAM: 31.9GB
+05:42:51 
+05:42:51 ---- GPU ----
+05:42:51 GPU 0 Active : NVIDIA GeForce RTX 3090       Memory:24325MB Type:Discrete    Vendor:NVidia   CommonHeaps:true Priority:32 LUID:00000000000c5101 DeviceID:00002204 Driver:591.74
+05:42:51 GPU 1        : NVIDIA GeForce RTX 3090       Memory:24325MB Type:Discrete    Vendor:NVidia   CommonHeaps:true Priority:30 LUID:000000000088e89e DeviceID:0088e89e Driver:Unknown
+05:42:51 GPU 2        : Microsoft Basic Render Driver Memory:16336MB Type:Other       Vendor:Unknown  CommonHeaps:true Priority:31 LUID:0000000000010ff4 DeviceID:00010ff4 Driver:Unknown
+05:42:51 GAPI: Direct3D 12.0
+05:42:51 
+05:42:51 
+05:42:51 ---- Application ----
+05:42:51 
+05:42:51 ---- System Proxy ----
+05:42:51 SystemProxy initialization (Time: 19.3ms, Memory: 3.9KB)
+05:42:51 
+05:42:51 ---- VR ----
+05:42:51 VR initialization (Time: 0.0ms, Memory: 800B)
+05:42:51 
+05:42:51 
+05:42:51 ---- Render ----
+05:42:52 Renderer API: Direct3D 12.0
+05:42:52 Maximum texture size: 16384
+05:42:52 Maximum texture units: 16
+05:42:52 DLSS is not supported
+05:42:52 sl.interposer.dll is not found. Copy libraries from Streamline SDK.
+05:42:52 FSR is supported
+05:42:52 FSR Version: 3.1.3
+05:42:52 FSR Max Contexts: 8
+05:42:52 Render initialization (Time: 302.2ms, Memory: 32.1MB)
+05:42:52 
+05:42:52 
+05:42:52 ---- VR Subsystems ----
+05:42:52 VR Subsystems initialization (Time: 0.1ms, Memory: 15.7KB)
+05:42:52 
+05:42:52 
+05:42:52 ---- Filesystem begin ----
+05:42:52 App path:  C:/Users/user/Desktop/diplom_vr/bin/
+05:42:52 Data path: C:/Users/user/Desktop/diplom_vr/data/
+05:42:52 Save path: C:/Users/user/Desktop/diplom_vr/bin/
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/Oculus_Launcher.launch" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/OpenVR_Launcher.launch" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/Utils.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "Components/UI/VRMenuSample.ui" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/VRPlayer.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/gloves/gloves.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/gloves/glove_left.mesh" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/gloves/glove_right.mesh" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/layers/vr_layer.node" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/openxr_glove_left_model_slim.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/openxr_glove_right_model_slim.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/render_settings/template_virtual_reality.render" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/shaders/vr_controller.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/vr_sample.world" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseControllerInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseGeneralInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseInteractable.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseInteraction.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/base/VRBaseUI.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/BasestationController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/HandController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/HeadController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/VRInteractionManager.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/CrouchMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/PCTurnMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/PCWalkMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/TeleportationMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/TurnMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/VRHandTrackingTeleportMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/VRMovementManager.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/movements/WalkMovement.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRAttachToHand.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRAttachToHead.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRObjectHandle.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/transformations/VRObjectSwitch.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/ui/VRMenuSample.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/InputSystem.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/blinn1.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/blinn2.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/blinn3.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/glove.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/lambert2.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/materials/lambert3.mgraph" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/openxr_glove_left_model_slim_images/file3.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/openxr_gloves/textures/vr_glove_color_red.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/ray_alb.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/vive_basestation_mat.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/vive_pad_mat.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/shaders/screen_space/filter_selection.frag" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/pc/PCHandController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/pc/PCHeadController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRBasestationController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRHandController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRHandTracking.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/controllers/vr/VRHeadController.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRKinematicMovableObject.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRLaserPointer.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRNodeSwitchEnableByGrab.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRNodeSwitchEnableByKey.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRPhysicMovableObject.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRSelectionTest.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactable/VRTransformMovableObject.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRHandMenuInteraction.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRHandShapeInteraction.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRHandTrackingMenuInteraction.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/interactions/interactions/VRPCHeadMenuInteraction.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/pc/PCGeneralInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/pc/PCInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRControllerInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRGeneralInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRHandTrackingInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/components/vr_input/vr/VRInput.cs" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/common/Materials/menu_ray.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/OculusTouchForQuestAndRiftS_Left.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/OculusTouchForQuestAndRiftS_Right.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/oculus_touch_left.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/fbxes/oculus_touch_right.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/Materials/oculus_quest.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/Materials/oculus_touch_mat.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_quest_alb.tga" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_quest_sh.tga" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_touch_a.png" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_touch_alb.png" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/oculus/textures/oculus_touch_sh.png" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/fbxes/teleport_point.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/Materials/teleport_allowed_ray.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/teleport/Materials/teleport_forbidden_ray.mat" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/fbxes/vive_basestation.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/fbxes/vive_pad.fbx" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_basestation_alb.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_basestation_e.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_basestation_sh.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_pad_a.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_pad_alb.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/props/vive/textures/vive_pad_e.jpg" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/button/button.node" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/laser/laser_hit.node" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/laser/laser_pointer.node" file, because of GUID collision
+05:42:52 WARNING:	FileSystemCore::mount_file(): can't mount "vr_template copy/vr_sample/props/material_ball/material_ball_rotatable.node" file, because of GUID collision
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "5ac19926effede4dae77eb48da4c96077cc85bba" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "522d9ecf183d7de242c863d938957b64b7f40f73" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "81a84a0419dc4d93e6e275d6b2c8333d15f8db78" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "2797f12e56bc86b5e95ae89004c622afcf677042" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e8f5f0938d21bcd64948ce3d1b42ba786ad63b77" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "50bb500d1dc15affa1416ce60432c3e0bf88f8d3" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e0e7edffdbdc07256740b0826de6cf38c38707f0" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "bcdfed95cfcf3b84a1d7fdf371e23d3e213658ed" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e5134408ef76ce33506b33bc09fec6b6a28df184" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e4185d49fbde9561fc7a5d84d4ab3ae92ecea6a2" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "77e1838bd37333403ad0dd4c79babbb74a5d0861" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e1291368ee685fa7452758da1a1f527117e8291c" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "81a84a0419dc4d93e6e275d6b2c8333d15f8db78" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "5ac19926effede4dae77eb48da4c96077cc85bba" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "522d9ecf183d7de242c863d938957b64b7f40f73" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e8f5f0938d21bcd64948ce3d1b42ba786ad63b77" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "e8f5f0938d21bcd64948ce3d1b42ba786ad63b77" asset guid
+05:42:52 ERROR:	FileSystemAssets::load_runtime(): unknown "2797f12e56bc86b5e95ae89004c622afcf677042" asset guid
+05:42:52 
+05:42:52 Runtimes loaded: 1363 (Time: 134.0ms, Memory: 2.3MB)
+05:42:52 Filesystem initialization (Time: 351.9ms, Memory: 9.4MB)
+05:42:52 ---- Filesystem end ----
+05:42:52 
+05:42:52 
+05:42:52 ---- Sound ----
+05:42:52 Loading "openal32.dll"...
+05:42:52 Renderer: OpenAL Soft on Удаленное аудио
+05:42:52 OpenAL vendor: OpenAL Community
+05:42:52 OpenAL renderer: OpenAL Soft
+05:42:52 OpenAL version: 1.1 ALSOFT 1.22.2
+05:42:52 Found AL_EXT_LINEAR_DISTANCE
+05:42:52 Found AL_EXT_OFFSET
+05:42:52 Found ALC_EXT_EFX
+05:42:52 Found ALC_SOFT_HRTF
+05:42:52 Found EFX Filter
+05:42:52 Found EFX Reverb
+05:42:52 Found EAX Reverb
+05:42:52 Found QUAD16 format
+05:42:52 Found 51CHN16 format
+05:42:52 Found 61CHN16 format
+05:42:52 Found 71CHN16 format
+05:42:52 Device enumeration supported
+05:42:52 Maximum sources: 256
+05:42:52 Maximum effect slots: 16
+05:42:52 Maximum auxiliary sends: 2
+05:42:52 Output sampling frequency: 44100hz
+05:42:52 HRTF not enabled!
+05:42:52 
+05:42:52 Sound: openal
+05:42:52 Sound initialization (Time: 50.0ms, Memory: 4.6KB)
+05:42:52 
+05:42:52 ---- Physics ----
+05:42:52 
+05:42:52 ---- PathFind ----
+05:42:52 
+05:42:52 Loading controls "C:/Users/user/Desktop/diplom_vr/data/configs/default.controls"...
+05:42:52 Loading config "C:/Users/user/Desktop/diplom_vr/data/configs/default.config"...
+05:42:52 
+05:42:52 ---- Materials begin----
+05:42:52 
+05:42:52 ---- Properties begin ----
+05:42:52 
+05:42:52 ---- MeshManager begin ----
+05:42:52 Properties loaded: 106/106 (Time: 46.3ms, Memory: 2.3MB)
+05:42:52 ---- Properties end ----
+05:42:52 
+05:42:52 Initialization meshes (Time: 110.7ms, Memory: 3.1MB)
+05:42:52 Total resources: 859
+05:42:52 ---- MeshManager end ----
+05:42:52 
+05:42:53 ERROR:	Material::loadUlon(): bad base material
+05:42:53 ERROR:	Material::load(): can't load "vr_template/shaders/screen_space/vr_post_filter_selection.basemat" file
+05:42:53 ERROR:	Material::loadUlon(): bad base material
+05:42:53 ERROR:	Material::load(): can't load "vr_template copy/shaders/screen_space/vr_post_filter_selection.basemat" file
+05:42:54 Base materials loaded: 573/575
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 ERROR:	Material::loadXml(): bad material xml
+05:42:54 Materials loaded: 124/152
+05:42:54 Load Materials (Time: 1.8s, Memory: 17.2MB)
+05:42:54 Preload materials loaded: 1645 (Time: 382.0ms, Memory: 6.5MB)
+05:42:56 Shaders compiled: 4760 (Time: 1.6s, Memory: 44.3MB)
+05:42:56 Total materials loaded: 2342 (Time: 3.8s, Memory: 68.0MB)
+05:42:56 ---- Materials end ----
+05:42:56 
+05:42:56 
+05:42:56 ---- Animations ----
+05:42:56 Total objects: 0
+05:42:56 Total tracks: 0
+05:42:56 Total playbacks: 0
+05:42:56 Load Animations (Time: 2.1ms, Memory: 0B)
+05:42:56 
+05:42:56 Engine initialization (Time: 5.7s, Memory: 278.8MB)
+05:42:56 
+05:42:56 
+05:42:56 ---- Plugins ----
+05:42:56 Plugins path: "C:/Users/user/Desktop/diplom_vr/bin/plugins"
+05:42:56 Plugins initialization (Time: 0.1ms, Memory: 192B)
+05:42:56 
+05:42:56 ---- Interpreter ----
+05:42:56 Version: 2.90
+05:42:56 
+05:42:56 Unigine~# world_load "diplom_vr"
+05:42:56 Script loading "core/unigine.usc" 6ms
+05:42:56 ERROR:	Mesh::load(): unknown format of "guid://1732efbc50e1e9bfcf03563dfc381a37569a3681" file
+05:42:56 ERROR:	MeshSkinned::load(): can't load "guid://1732efbc50e1e9bfcf03563dfc381a37569a3681" file
+05:42:56 ERROR:	MeshAnimation::load(): unknown format of "guid://5046ed08e5e98e45a8b5f15b3ebcb25566941dec" file
+05:42:56 ERROR:	Mesh::load(): unknown format of "guid://998b1e1616068436352f5a31c1df73a96e81d2da" file
+05:42:56 ERROR:	MeshSkinned::load(): can't load "guid://998b1e1616068436352f5a31c1df73a96e81d2da" file
+05:42:56 ERROR:	MeshAnimation::load(): unknown format of "guid://d8fdb2ec6abeb3720396b52d0335bc092a538471" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://b726c027c51c73a5ad55e6de2e0fe55b61843334" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://543f405577ce3809cd3da12aae8412f0dca04503" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://663576af8a6c5be7b2a0cf465e94923224b7f95c" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e3a2abb1097362bdd4e903407cd778a8095ca686" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://a758b5791daa43d17f3cd1e8038428807280d6ee" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://8d4287177912db93ef736e94742560245fdab175" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://9eb15d53ef62d7ce4180b15a33d04a4191ab9450" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://44645c21540991b6cf3015e6253774117b0d5b6f" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://449674bd3752a75431f51a1cae4623e7bc61d202" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d9bd043b5062fb1fb7c4c988947bf2c849456979" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://3aae4e4bd54ea84680ba1272609881ed38a23fa8" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://7b9d5559d71894cb9689797e639e0cd4f9711ee7" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://bf2d5e75d26c14c6d833b0f45f747204fe0c8f1a" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://0b4ab0338e0226fdca5626e0bbc897491da093b1" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e139db8fcd897d8128317e6c0da1b591e392cc2d" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://903db29ddc2d91557c892f12fc9373fdc11d450b" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e9b97c05e635b5a24d1a304444a6306c238771ea" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://18c80b9fa5023d0a0f54ebbc5661c6cbe8a73fbd" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://91216637f2572a37fd118caef91b9fa0e9cc8484" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e326aebf1c73128c4a23bf16edea0c3c59da74ac" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://7b4a0a2d25b53d267f0ff9e288ad17ea3bcf681b" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://c2b78c09d3010bf5a6a8a6388e2b1d521414febe" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://4c1a8927ef85aced6d6095e42e9185477f8d9705" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://0971f66351bf571be9cefe2a0ebe6ddae0489ca0" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://27530cb14ebf0328f549edb65d9a34cfda26a77f" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://7deca04151bd7194a4f07d9070ce8bb7f7d31456" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://ceb3355b9aa9ec4087e07542117aff45e9c77df8" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://0b71e3e9fd30760e4657074e9d53c892e4f928f7" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://b18d95e5cd1fdbc7ddfec1fa94693eb689824613" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://ca87c143144e0b2ebc71c9301b2be5bc218cf841" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://2541944ddd55e6540351936c5be8cf2812890ed2" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e2bd074b47031f473951c5d815a953803bce6009" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e2a570476b250fc41be7067ec326dedce10e69d4" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://aa922f752e7949714e8276ca61cc5da5be08cb23" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://98d698d167fdca35d3bdebe07385b0b53a3c3626" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://312e1faf66f4b55148950d0c770558bf78c6d74d" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d30fc06b2b4d33dce315ec12fd85b10d9ed59048" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e439aeefbca13d3756b28686964f3063bcde5e9c" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d983a8dd7480783d786ed2520d837a0faaa7e94b" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://def327b9d854bc5068f2db28bfd8afc2963cae2e" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://5318e75750d8070dd38743d4ddbbf7260d681fb5" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://80d8f679d3693379a3e8691e82877a1e7bcbf707" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://29dddd954e729df2a03de394795d3d5ee9e648ba" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://666b8d0991b9bfd0ff8a9eee0d5b0d6883aa8917" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://97aae6994003bd5b24bcee880f9a5538dbf25a8e" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://ae43de57013702b483a3544e977721be53fee324" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://1164ef7ba2f08e6bcef776e28da3e0bfdd517698" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://c39d17bf06f745d9f0b6e25cedb7cd5e0b4a92dd" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://8759956106c9751dc5e64e300031fcfd40150bf6" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://3b52f653821f4b19980d5f80b43d94f0f844c0d1" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e9a1cacf1dc846da8f7f02e6a3b3243d112903fc" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://5b560d054b6991f78145bf9a5f4e2c823d64d433" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://ebbf1f6db8c9d59c4566a20c80f5c976bd6be472" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://f5d1f96b75e6ba8adf081a789ed43ec22710f929" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e7ed4f63934e55ec7c3de9d05f0642fc8a30ed61" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://28ae95f1c15c4bfc9b3ea48047ce0c8b4c1a95c6" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://90222e9505fce3483e059c6a6eb95bb85b076143" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://38cdb06739b86f104753761e2078d2d05092f074" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://3dd4948380e37229f8c953cae562912092b1a940" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://5c1aef37669ab7260be4f134b23194a9cfb02095" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://7592b3733400541c13d2defa4de3282b23e8f8f0" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://0f98c1419487e7a7ff261986967c85b231e3378f" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://5ac177dd9096cdd843f5c0bcda4fce2eba12bfa2" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d1a3ae5b8fd2a1844581362897b1f796de8f3a99" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://2b0925bd58c8b898caefd8b280637fa4d6b68f2b" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://1385f3cfb41c30b98bbf6bacc7a3807e51cb726d" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://3993c28bd857e0ae356215b26c168552a00030e8" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://7b02a7992b0ebc1fe2caa8be7cce77df3695df27" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://fd536cb568fe8acee010e6349066371f83c3d25a" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://28d7cc73ea3ed173e3586820b5da67327dfa7df1" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d0238325b6ce986c1583cae493b5dedd41f6138a" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://5b57cadf29bd8e860f1f9ab645dd3e2aedf8a74c" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://61a4054d12527f95db45cb82dfb79ff3bb23ba3b" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://2d4bc529230c990871aeaad876ff3ca42935ea5e" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://2994b9477e51060671658084a492083eb2bb4e25" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://4fee79d11e8f8e269fb19956c35d124300240b9f" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://ab3899931f927263672f5c9af5520d678007ad90" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://374d3661ea39afdd2b196d269d309955bf0a23af" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://f7238afdc185b9ba7069375cc1aca2d376417d42" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://74e8e87b7bf374260bdb72c84ea0d963911c9bb9" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://1953e677f090aebfe3446bee08f8a45335ff91c4" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://557f9425abbfc39081bf0d3ad3f395d20aa17253" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://784e9a81e5bf172f7edbeed04978c7e54449d396" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://1e99b3df5dbf341d54f3a8fc255a93d1c82275fd" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://f1bd399b05f5fcb77d72c882d38911baa6e6bf38" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://41b74629851dbb92e075868e36abe53c52cef937" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://32769a4551dd81dc724a358456ff74633e9c852a" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://34d36d837c4b6bd5f2f1da70c13e0331c88a7281" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://0a7876ff55da2c1ac524c656e08b34a6c3af29ec" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d551106dc6eb56e38807ed22c4caf9880f141c5b" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://4417ba8df346706e950280ac7a09daf75d808a12" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://ec3a0e495182b1f7993e7f786cd32876c8a3a5fe" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://91e268b9cb2bdf4b6498385effb57ba42ad6d747" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e64254ab185362e95b868f525d369e01c74a2188" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://acc957ef7b5ca5368ed89a4c95015f1844689d8d" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://1df2a311e67ca0c2f7132d20ffe42f7781dfc566" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://04ffc2a3e7fa040992c1f96abcd06e8fac9005e0" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://a0edf6f1ab0064fd66ca94f62dc013dbf4f67fbf" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://b9787967cd2f558d472f3b24e6a19321d6af9545" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://5ac97b8bc63932b425303f180a29cea3aebb2249" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://492780870b16aca70d0335be364e197e04b9c714" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://88373db54887f0344eaf120a02e76412f0240763" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://08f978d9cdab1d4d948697c84d7644554147d1ce" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://e0d60bd5be080326cdd4b8d41df37569090d2bfa" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://d204ae1da11ad21e3a777dfceea8e62edb560ae2" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://a994b29b29fc16bf277b7f689636949db8358cd9" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://33d97e976c94bbb1835cd38efaeeea01ae769064" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://65522b45aadf49997c52aada2c794e146fc02073" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://3e85230fad9274cb5aa35a26d888b4cf1180093c" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://8449bb812aad65ee597210c6e6de6194448a1fcf" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://a0ab0fb366caf664e47e2a3a3363044f962fb230" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://8fc46f77b43908a6108266743ad534b6a7caaed5" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://30e1329326637d07cbdf40c054aad3673d09cb11" file
+05:42:56 ERROR:	Mesh::info(): unknown format of "guid://aff53bfdf601d24ddcee1bf2b22036c50a79536b" file
+05:42:56 World loading "diplom_vr.world" (Time: 101.3ms, Memory: 6.5MB)
+05:42:56 ERROR:	VRPhysicMovableObject error: can't cast to object. Check "New56.002"
+05:42:57 [DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265[DEBUG] Adjusting target Z: 0,07093265 + 0 = 0,07093265Unigine.Wrapper+NativeNullReferenceException: Unigine's object has been destroyed but you are trying to access it. Use IsValidPtr() method to check it. 
+05:43:15 ERROR:	   at Unigine.Wrapper.ExceptionNullPointer() in D:\BA\work\fb3821776bc41fe5\source\csharp\library\UnigineCommon.cs:line 57 
+05:43:15 ERROR:	   at Unigine.Gui.Gui_removeChild(HandleRef self, HandleRef widget) 
+05:43:15 ERROR:	   at Unigine.Gui.RemoveChild(Widget widget) in D:\BA\work\fb3821776bc41fe5\source\csharp\library\UnigineWrapper.cs:line 42199 
+05:43:15 ERROR:	   at WorldSwitcherOverlay.Shutdown() in C:\Users\user\Desktop\diplom_vr\data\Components\UI\WorldSwitcherOverlay.cs:line 241 
+05:43:15 ERROR:	   at Unigine.ComponentSystem.InvokeMethodsShutdown(ComponentOrderedClassMethods ordered_methods) in D:\BA\work\fb3821776bc41fe5\source\csharp\library\ComponentSystemInvoker.cs:line 304
+05:43:15 Close "openal32.dll"
+05:43:15 Fast shutdown 522.7ms

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>8161d918b0ee6f74b4d575a66f44cd9e0c06c101</guid>
+	<type>launch_settings</type>
+	<hash>e5efc605</hash>
+	<runtimes>
+		<runtime id="8161d918b0ee6f74b4d575a66f44cd9e0c06c101" name="Default_1.launch" link="0"/>
+	</runtimes>
+</asset>

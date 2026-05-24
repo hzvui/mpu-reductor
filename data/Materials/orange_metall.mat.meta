@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>746854baaaa22b4d3bd750570e521c6e8aa1be46</guid>
+	<type>material</type>
+	<hash>294650f9</hash>
+	<runtimes>
+		<runtime id="746854baaaa22b4d3bd750570e521c6e8aa1be46" name="orange_metall" link="0" type="5"/>
+	</runtimes>
+	<parameters>
+		<parameter type="bool" name="unchanged">1</parameter>
+	</parameters>
+</asset>

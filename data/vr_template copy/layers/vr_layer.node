@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="PlayerDummy" id="1985405294" name="vr_player">
+		<znear>0.00999999978</znear>
+		<oblique_frustum_plane>0 0 -1 0</oblique_frustum_plane>
+		<is_oblique_frustum>0</is_oblique_frustum>
+		<is_main>1</is_main>
+		<is_listener>1</is_listener>
+		<controlled>1</controlled>
+		<properties>
+			<property parent="2fecb15d4c34031821a6ab971c02d40a7e09b3e1" guid="0b8aca9d75b493444421c767c3de4cb80fd04d83">
+				<parameter name="playerHeight">1.70000005</parameter>
+				<parameter name="postMaterial">08a76858c76409d4d980482cb0df78fc0acc827a</parameter>
+			</property>
+		</properties>
+		<transform>1.0000001 -1.4901152e-08 -1.3322678e-15 0.0 -1.3322676e-15 5.9604645e-08 -0.99999994 0.0 1.4901151e-08 0.99999994 5.9604645e-08 0.0 3.0994415e-06 5.4836273e-06 1.700007 1.0</transform>
+		<node type="NodeDummy" id="1617443317" name="pc">
+			<transform>-1.000001 -1.8199282e-06 -8.7422798e-08 0.0 -8.7424439e-08 9.5367534e-07 1.0000011 0.0 -1.8199274e-06 1.0000012 -8.9407075e-07 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="1371439824" name="head">
+				<properties>
+					<property parent="9de1ce4f5ed0e762e1cdbf595dd020e4235f76f3" guid="5636a76ad13749a662b209e8a60aad969ab01506">
+						<parameter name="device">12</parameter>
+					</property>
+					<property parent="028848a0c1ea637f30619ad2b3957c090752d5d4" guid="47a55f1728fd241d24c284f12f65cfa64d5668ad">
+						<parameter name="sphereMaterial">bf7f143e9201ae855d0ace20653c2aff8c85bc52</parameter>
+						<parameter name="excludeNodes">
+							<value index="0">294287343</value>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1 0 3.0314049e-14 0.0 -7.1054274e-15 1 -2.153943e-28 0.0 -7.8161917e-14 0 1 0.0 0 0 0 1.0</transform>
+			</node>
+			<node type="ObjectDummy" id="294287343" name="hand">
+				<body type="BodyDummy" id="1706145084" frozen="0">
+					<shape type="ShapeSphere" id="506963275">
+						<radius>0.125</radius>
+						<collision_mask>0x7</collision_mask>
+					</shape>
+				</body>
+				<properties>
+					<property parent="a72a20f4ba87d7c3e7579a46f42faced84e62968" guid="d9d16eacdeb39efbc608a95ac6ba2995d06c3228">
+						<parameter name="device">13</parameter>
+						<parameter name="handPositionOffset">0 0 0</parameter>
+						<parameter name="handRotationOffset">0 0 0</parameter>
+						<parameter name="showHandTransform">0</parameter>
+					</property>
+					<property parent="31ab77a3c2b9f8a68128b7cdf7c0f6c8cd172b87" guid="5c52f4219cc0da14a13b498bae6fb6cfd3d16f67">
+						<parameter name="showInteractTrigger">0</parameter>
+						<parameter name="useThisNodeAsObject">1</parameter>
+					</property>
+				</properties>
+				<transform>1 -1.639519e-09 1.6657395e-08 0.0 2.9447436e-08 0.99999964 2.9802436e-08 0.0 3.4239974e-08 -5.9604758e-08 0.99999964 0.0 5.3998633e-08 -1.6153069e-07 4.7683716e-07 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="43467906" name="vr">
+			<transform>0.99999988 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000002 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="1411070457" name="hmd_controller">
+				<properties>
+					<property parent="c8055e32bb1ea7e959a550347cdcbe0315a4cb86" guid="c69d5c3b5cfeebcef4084bb547a0fe5d0023b831">
+						<parameter name="device">2</parameter>
+					</property>
+				</properties>
+				<transform>1.0000005 1.1368684e-13 7.1038011e-15 0.0 -1.1368684e-13 1 -5.6843419e-14 0.0 1.893017e-15 -1.1368684e-13 1.0000001 0.0 0 0 0 1.0</transform>
+			</node>
+			<node type="ObjectDummy" id="70982404" trigger_interaction_enabled="1" name="left_controller">
+				<body type="BodyDummy" id="1736904555" frozen="0">
+					<shape type="ShapeSphere" id="359741998">
+						<radius>0.0700000003</radius>
+						<collision_mask>0x3</collision_mask>
+					</shape>
+				</body>
+				<properties>
+					<property parent="5f66e994e52dc7e3a2918be62506b20d2bfc2c08" guid="c6c49b2074872031242904aee05da697766bd3dc">
+						<parameter name="handPositionOffset">0.0700000003 -0.0179999992 0.0179999992</parameter>
+						<parameter name="handRotationOffset">0 0 0</parameter>
+						<parameter name="showHandTransform">0</parameter>
+						<parameter name="openXrDefaultControllerAdditionalTranslation">0 0 0.100000001</parameter>
+						<parameter name="openXrDefaultControllerAdditionalRotation">70 180 0</parameter>
+						<parameter name="defaultControllerObject">553163931</parameter>
+					</property>
+					<property parent="31ab77a3c2b9f8a68128b7cdf7c0f6c8cd172b87" guid="0d35ade58b8f02ba3a8ba5ef8643a8f6e6ce5d8b"/>
+					<property parent="4431a30d66306908f88578c7d4c45f7a9b5c6891" guid="11603d52bcc0d5601d64b590985c17c050c2156e">
+						<parameter name="nodesToSwitch">
+							<value index="0">1144502451</value>
+						</parameter>
+					</property>
+					<property parent="99fe91cbb9463cae8e2b5c35bc8cc010a5ab142f" guid="84fde39f7fda828dcc77f6b9012744a2c291ddf5">
+						<parameter name="rayMaterial">bf7f143e9201ae855d0ace20653c2aff8c85bc52</parameter>
+						<parameter name="excludeNodes">
+							<value index="0">1144502451</value>
+						</parameter>
+					</property>
+				</properties>
+				<transform>0.99999928 1.9424988e-08 -3.8038706e-08 0.0 4.1613937e-08 0.99999875 5.9604645e-08 0.0 -1.0129312e-07 1.1920929e-07 0.99999917 0.0 -0.20000005 -2.3841858e-07 0.29999891 1.0</transform>
+			</node>
+			<node type="ObjectDummy" id="597093011" name="right_controller">
+				<body type="BodyDummy" id="1340235214" frozen="0">
+					<shape type="ShapeSphere" id="517684149">
+						<radius>0.0700000003</radius>
+						<collision_mask>0x3</collision_mask>
+					</shape>
+				</body>
+				<properties>
+					<property parent="5f66e994e52dc7e3a2918be62506b20d2bfc2c08" guid="f190a6d4fb35a122fb7f6d42fcf05984e933d6d0">
+						<parameter name="device">1</parameter>
+						<parameter name="handPositionOffset">-0.0700000003 -0.0179999992 0.0179999992</parameter>
+						<parameter name="handRotationOffset">0 0 0</parameter>
+						<parameter name="openXrDefaultControllerAdditionalTranslation">0 0 0.100000001</parameter>
+						<parameter name="openXrDefaultControllerAdditionalRotation">70 180 0</parameter>
+						<parameter name="defaultControllerObject">1117235518</parameter>
+					</property>
+					<property parent="31ab77a3c2b9f8a68128b7cdf7c0f6c8cd172b87" guid="936b7be94529e2b739fc0093fef41276b5f7bbef"/>
+					<property parent="4431a30d66306908f88578c7d4c45f7a9b5c6891" guid="268b8826ea7726ba7e61e8441f305a13893bb882">
+						<parameter name="nodesToSwitch">
+							<value index="0">1884661366</value>
+						</parameter>
+					</property>
+					<property parent="99fe91cbb9463cae8e2b5c35bc8cc010a5ab142f" guid="206b1943272da0637c9749fd1d48a5a604ad1df9">
+						<parameter name="rayMaterial">bf7f143e9201ae855d0ace20653c2aff8c85bc52</parameter>
+					</property>
+				</properties>
+				<transform>0.99999976 1.6637387e-08 -2.4328974e-09 0.0 7.1489467e-08 1.1920928e-07 -0.99999905 0.0 2.6711858e-08 0.99999887 1.1920929e-07 0.0 0.19999993 0 0.29999921 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="350908118" name="basestation_0">
+				<properties>
+					<property parent="d95d757dfc32b8b84a93a4b7ef6e3aaa0b01aa01" guid="17f505c89505c51063c237162c08307d607baf04">
+						<parameter name="device">3</parameter>
+					</property>
+				</properties>
+				<transform>1.0000011 2.2737368e-13 7.1046684e-15 0.0 -3.7890698e-15 5.9604872e-08 -1.0000008 0.0 0 1.0000011 5.9604531e-08 0.0 -0.4000003 1.1126673e-08 0.39999998 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="124115005" name="basestation_1">
+				<properties>
+					<property parent="d95d757dfc32b8b84a93a4b7ef6e3aaa0b01aa01" guid="71ad222df5b7f52978bfbd77f0236eb181d66e93">
+						<parameter name="device">4</parameter>
+					</property>
+				</properties>
+				<transform>1.0000011 5.6843419e-13 2.1315306e-14 0.0 3.3165744e-15 5.9604872e-08 -1.0000007 0.0 -3.4106051e-13 1.000001 5.9604247e-08 0.0 0.4000003 3.6557367e-08 0.40000015 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="1320696952" name="left_hand">
+				<properties>
+					<property parent="6f8269d69082c65f6c4a6723abb9166306be5a9f" guid="ea5cd83ad03ee95b16fbde38cd18f8e010bc22d6">
+						<parameter name="handPositionOffset">0.0399999991 0 0</parameter>
+						<parameter name="handRotationOffset">0 0 0</parameter>
+						<parameter name="hand">
+							<parameter name="ObjectMesh">194631031</parameter>
+							<parameter name="UseOpenXrNames">1</parameter>
+						</parameter>
+					</property>
+					<property parent="49a664b94fecc499f48636cac52333b1d98447f9" guid="eb8361278dec5c924ac049810baf5c5872c3fc3d">
+						<parameter name="maxDistance">5</parameter>
+					</property>
+					<property parent="4431a30d66306908f88578c7d4c45f7a9b5c6891" guid="93c06bfc19e9fb83aa64f62a89f55832c8d81078">
+						<parameter name="nodesToSwitch">
+							<value index="0">1884661366</value>
+						</parameter>
+					</property>
+					<property parent="31ab77a3c2b9f8a68128b7cdf7c0f6c8cd172b87" guid="bfb7a4b1eaa3f2080f78809b53da424621af9977">
+						<parameter name="showInteractTrigger">0</parameter>
+						<parameter name="useThisNodeAsObject">0</parameter>
+						<parameter name="contactObject">194631031</parameter>
+					</property>
+				</properties>
+				<transform>-1.0000005 -1.8199285e-06 -1.3579868e-06 0.0 -1.3579903e-06 1.8795284e-06 1.0000002 0.0 -1.8199263e-06 1.0000005 -1.8795314e-06 0.0 -12.663941 -0.075728774 0.0096758809 1.0</transform>
+				<node type="ObjectMeshSkinned" id="194631031" name="vr_glove_left_slim">
+					<mesh_name>guid://1732efbc50e1e9bfcf03563dfc381a37569a3681</mesh_name>
+					<fps_visible_camera>-1</fps_visible_camera>
+					<fps_visible_shadow>30</fps_visible_shadow>
+					<fps_invisible>0</fps_invisible>
+					<anim_name>guid://5046ed08e5e98e45a8b5f15b3ebcb25566941dec</anim_name>
+					<speed>30</speed>
+					<body type="BodyDummy" id="627821269" frozen="0" immovable="1">
+						<shape type="ShapeSphere" id="2080905616" name="ShapeSphere" transform="1 7.70371978e-34 1.35525272e-20 0 8.47032947e-22 0.99999994 0 0 0 0 0.99999994 0 0 -0.08770933 -1.1920929e-07 1">
+							<radius>0.0700000003</radius>
+							<collision_mask>0x3</collision_mask>
+						</shape>
+					</body>
+					<transform>0.99999928 -3.1689044e-07 1.6146714e-08 0.0 3.1689069e-07 0.99999988 2.1060021e-07 0.0 -1.6146146e-08 -2.7020519e-07 0.99999988 0.0 0 -3.0126591e-07 0 1.0</transform>
+				</node>
+			</node>
+			<node type="NodeDummy" id="1995125866" name="right_hand">
+				<properties>
+					<property parent="6f8269d69082c65f6c4a6723abb9166306be5a9f" guid="559a018e0370020c2c684b6cce2d7fe9e61e286a">
+						<parameter name="device">1</parameter>
+						<parameter name="handPositionOffset">-0.0399999991 0 0</parameter>
+						<parameter name="handRotationOffset">0 0 0</parameter>
+						<parameter name="hand">
+							<parameter name="ObjectMesh">463263937</parameter>
+							<parameter name="UseOpenXrNames">1</parameter>
+						</parameter>
+					</property>
+					<property parent="49a664b94fecc499f48636cac52333b1d98447f9" guid="79035f4bc1c4057779e539453dcd1f30e26b3cc1">
+						<parameter name="maxDistance">5</parameter>
+						<parameter name="excludeNodes"/>
+					</property>
+					<property parent="31ab77a3c2b9f8a68128b7cdf7c0f6c8cd172b87" guid="ed44cd70fda9d808a3ec7e7e71cdc1d764eeef2c">
+						<parameter name="showInteractTrigger">0</parameter>
+						<parameter name="useThisNodeAsObject">0</parameter>
+						<parameter name="contactObject">463263937</parameter>
+					</property>
+				</properties>
+				<transform>-1.0000005 -1.8199285e-06 -1.3579868e-06 0.0 -1.3579903e-06 1.8795284e-06 1.0000002 0.0 -1.8199263e-06 1.0000005 -1.8795314e-06 0.0 -12.639529 -0.075597763 0.006084702 1.0</transform>
+				<node type="ObjectMeshSkinned" id="463263937" name="vr_glove_right_slim">
+					<mesh_name>guid://998b1e1616068436352f5a31c1df73a96e81d2da</mesh_name>
+					<fps_visible_camera>-1</fps_visible_camera>
+					<fps_visible_shadow>30</fps_visible_shadow>
+					<fps_invisible>0</fps_invisible>
+					<anim_name>guid://d8fdb2ec6abeb3720396b52d0335bc092a538471</anim_name>
+					<speed>30</speed>
+					<body type="BodyDummy" id="1686511152" frozen="0" immovable="1">
+						<shape type="ShapeSphere" id="1108844463" name="ShapeSphere" transform="1 0 1.35525272e-20 0 -4.23516474e-22 1 0 0 -1.35525272e-20 0 1 0 4.65661287e-10 -0.117659733 -1.1920929e-07 1">
+							<radius>0.0700000003</radius>
+							<collision_mask>0x3</collision_mask>
+						</shape>
+					</body>
+					<transform>1.0000002 -3.1689078e-07 1.2564669e-09 0.0 3.1689069e-07 0.99999988 2.1060021e-07 0.0 -1.2558985e-09 -2.7020519e-07 1.0000002 0.0 0 4.7000867e-08 3.5762787e-07 1.0</transform>
+				</node>
+			</node>
+			<node type="NodeDummy" id="1285282604" name="default controller">
+				<transform>-1.0000011 -1.8199281e-06 -8.7422777e-08 0.0 -8.7424446e-08 9.5367523e-07 1.0000008 0.0 -1.8199278e-06 1.0000011 -8.9407058e-07 0.0 0 0 0 1.0</transform>
+				<node type="ObjectMeshSkinned" id="553163931" enabled="0" name="vr_glove_left_slim">
+					<mesh_name>guid://1732efbc50e1e9bfcf03563dfc381a37569a3681</mesh_name>
+					<fps_visible_camera>-1</fps_visible_camera>
+					<fps_visible_shadow>30</fps_visible_shadow>
+					<fps_invisible>0</fps_invisible>
+					<anim_name>guid://5046ed08e5e98e45a8b5f15b3ebcb25566941dec</anim_name>
+					<speed>30</speed>
+					<body type="BodyDummy" id="972397519" frozen="0"/>
+					<transform>0.9999994 -1.885083e-09 1.6146714e-08 0.0 -5.3520761e-08 1 5.9604815e-08 0.0 2.977572e-09 -8.9406853e-08 0.99999988 0.0 0.016935017 0.0096758753 -0.075729012 1.0</transform>
+				</node>
+				<node type="ObjectMeshSkinned" id="1117235518" enabled="0" name="vr_glove_right_slim">
+					<mesh_name>guid://998b1e1616068436352f5a31c1df73a96e81d2da</mesh_name>
+					<fps_visible_camera>-1</fps_visible_camera>
+					<fps_visible_shadow>30</fps_visible_shadow>
+					<fps_invisible>0</fps_invisible>
+					<anim_name>guid://d8fdb2ec6abeb3720396b52d0335bc092a538471</anim_name>
+					<speed>30</speed>
+					<body type="BodyDummy" id="1093883618" frozen="0"/>
+					<transform>1.0000004 2.7922848e-08 1.2566943e-09 0.0 -5.3520761e-08 1 5.9604815e-08 0.0 2.979732e-09 -5.9604645e-08 1.0000004 0.0 -0.0074768243 0.0060848128 -0.075597644 1.0</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+	<node type="NodeDummy" id="312426373" name="vr_input">
+		<properties>
+			<property parent="53961ef6516a89dd485b019853889817c136d68a" guid="221047758c87daf2a09a2dff1a06457eeb28a09b">
+				<parameter name="inputs">
+					<value index="0">28be1822329ae5a55ad023e0d18d33160c9fdd3e</value>
+					<value index="1">ad0b5e242ddc83b76a82e412ecb08b9507eb7f20</value>
+				</parameter>
+			</property>
+		</properties>
+		<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		<node type="NodeDummy" id="1439771424" name="pc_input">
+			<properties>
+				<property parent="bb02aec7dea41d7acf6d0e91a4ef76bc9e42e2eb" guid="28be1822329ae5a55ad023e0d18d33160c9fdd3e">
+					<parameter name="inputName">pc_input</parameter>
+					<parameter name="generalPresets">
+						<value index="0">9129f7af05d0618592949d492d9294852dc1e385</value>
+					</parameter>
+				</property>
+			</properties>
+			<transform>1.0000001 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000001 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="626844671" name="general_perset_0">
+				<properties>
+					<property parent="142610410330acaca780401b1a1ff6be64ec2f05" guid="9129f7af05d0618592949d492d9294852dc1e385">
+						<parameter name="horizontalAxis">
+							<parameter name="axis">1</parameter>
+						</parameter>
+						<parameter name="upButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">32</parameter>
+						</parameter>
+						<parameter name="rightButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">47</parameter>
+						</parameter>
+						<parameter name="downButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">46</parameter>
+						</parameter>
+						<parameter name="leftButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">45</parameter>
+						</parameter>
+						<parameter name="fire1Button">
+							<parameter name="bindType">2</parameter>
+						</parameter>
+						<parameter name="fire2Button">
+							<parameter name="bindType">2</parameter>
+							<parameter name="button">2</parameter>
+						</parameter>
+						<parameter name="fire3Button">
+							<parameter name="bindType">2</parameter>
+							<parameter name="button">3</parameter>
+						</parameter>
+						<parameter name="fire4Button">
+							<parameter name="bindType">2</parameter>
+							<parameter name="button">1</parameter>
+						</parameter>
+						<parameter name="jumpButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">73</parameter>
+						</parameter>
+						<parameter name="crouchButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">70</parameter>
+						</parameter>
+						<parameter name="submitButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">43</parameter>
+						</parameter>
+						<parameter name="cancelButton">
+							<parameter name="bindType">1</parameter>
+						</parameter>
+						<parameter name="additionalHorizontalAxis">
+							<parameter name="axis">1</parameter>
+						</parameter>
+						<parameter name="additionalUpButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">84</parameter>
+						</parameter>
+						<parameter name="additionalRightButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">87</parameter>
+						</parameter>
+						<parameter name="additionalDownButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">86</parameter>
+						</parameter>
+						<parameter name="additionalLeftButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="key">85</parameter>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1759846738" name="vr_input">
+			<properties>
+				<property parent="21eef5e42ece47f3d44e6cb6e180fc9dbff75558" guid="ad0b5e242ddc83b76a82e412ecb08b9507eb7f20">
+					<parameter name="inputName">vr_input</parameter>
+					<parameter name="leftControllerPresets">
+						<value index="0">b6088e79aff89d87810ee9a32485b585e22b27ff</value>
+					</parameter>
+					<parameter name="rightControllerPresets">
+						<value index="0">6ccd6ff6f87997ae0e039b94247cbc14d2769552</value>
+					</parameter>
+					<parameter name="generalPresets">
+						<value index="0">b55c4e53c9d58126343d398d1020242fc0f53489</value>
+					</parameter>
+					<parameter name="enableHandTracking">1</parameter>
+					<parameter name="leftHandTrackingControllerPresets">
+						<value index="0">e0c8921825d55936ddcb7ae64d2299b6dd323454</value>
+					</parameter>
+					<parameter name="rightHandTrackingControllerPresets">
+						<value index="0">b6023dbd6d51eae4231b1787f18d51fc950913a3</value>
+					</parameter>
+					<parameter name="openXrVelocityDefaultRotation">90 0 0</parameter>
+				</property>
+			</properties>
+			<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="475680905" name="left_preset_0">
+				<properties>
+					<property parent="966f78f019b7b78faadd3fa247d7ba990fad6324" guid="b6088e79aff89d87810ee9a32485b585e22b27ff">
+						<parameter name="grabButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">15</parameter>
+						</parameter>
+						<parameter name="useButton">
+							<parameter name="bindType">3</parameter>
+							<parameter name="clickableAxis">9</parameter>
+						</parameter>
+						<parameter name="teleportationButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">36</parameter>
+						</parameter>
+						<parameter name="actionButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">13</parameter>
+						</parameter>
+						<parameter name="additionalActionButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">40</parameter>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="108830804" name="right_preset_0">
+				<properties>
+					<property parent="966f78f019b7b78faadd3fa247d7ba990fad6324" guid="6ccd6ff6f87997ae0e039b94247cbc14d2769552">
+						<parameter name="side">1</parameter>
+						<parameter name="grabButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">15</parameter>
+						</parameter>
+						<parameter name="useButton">
+							<parameter name="bindType">3</parameter>
+							<parameter name="clickableAxis">9</parameter>
+						</parameter>
+						<parameter name="teleportationButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">36</parameter>
+						</parameter>
+						<parameter name="actionButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">13</parameter>
+						</parameter>
+						<parameter name="additionalActionButton">
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">40</parameter>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="1624805283" name="general_preset_0">
+				<properties>
+					<property parent="ebec5202624de979123b04841e1ec6135ec59456" guid="b55c4e53c9d58126343d398d1020242fc0f53489">
+						<parameter name="horizontalAxis">
+							<parameter name="axis">1</parameter>
+						</parameter>
+						<parameter name="verticalAxis">
+							<parameter name="axis">2</parameter>
+						</parameter>
+						<parameter name="rightButton">
+							<parameter name="side">1</parameter>
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">35</parameter>
+						</parameter>
+						<parameter name="leftButton">
+							<parameter name="side">1</parameter>
+							<parameter name="bindType">1</parameter>
+							<parameter name="button">34</parameter>
+						</parameter>
+						<parameter name="additionalHorizontalAxis">
+							<parameter name="axis">4</parameter>
+						</parameter>
+						<parameter name="additionalVerticalAxis">
+							<parameter name="axis">5</parameter>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="2006200486" name="left_hand_preset">
+				<properties>
+					<property parent="2e68005a926ea66677b5ca857b4ead6e17b6b113" guid="e0c8921825d55936ddcb7ae64d2299b6dd323454">
+						<parameter name="side">0</parameter>
+						<parameter name="useBind">
+							<parameter name="bindType">0</parameter>
+							<parameter name="AxisGesture">1</parameter>
+							<parameter name="axisIntervalMin">0.899999976</parameter>
+							<parameter name="axisIntervalMax">1</parameter>
+						</parameter>
+						<parameter name="grabBind">
+							<parameter name="axisIntervalMin">0.899999976</parameter>
+							<parameter name="axisIntervalMax">1</parameter>
+						</parameter>
+						<parameter name="teleportationBind">
+							<parameter name="axisIntervalMax">0.180000007</parameter>
+						</parameter>
+						<parameter name="actionBind">
+							<parameter name="bindType">1</parameter>
+							<parameter name="buttonHandRadius">0.0799999982</parameter>
+							<parameter name="axisIntervalMax">0</parameter>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1.0000001 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000001 0.0 0 0 0 1.0</transform>
+			</node>
+			<node type="NodeDummy" id="445485005" name="right_hand_preset">
+				<properties>
+					<property parent="2e68005a926ea66677b5ca857b4ead6e17b6b113" guid="b6023dbd6d51eae4231b1787f18d51fc950913a3">
+						<parameter name="side">1</parameter>
+						<parameter name="useBind">
+							<parameter name="bindType">0</parameter>
+							<parameter name="AxisGesture">1</parameter>
+							<parameter name="axisIntervalMin">0.899999976</parameter>
+							<parameter name="axisIntervalMax">1</parameter>
+						</parameter>
+						<parameter name="grabBind">
+							<parameter name="axisIntervalMin">0.899999976</parameter>
+							<parameter name="axisIntervalMax">1</parameter>
+						</parameter>
+						<parameter name="teleportationBind">
+							<parameter name="axisIntervalMax">0.180000007</parameter>
+						</parameter>
+						<parameter name="actionBind">
+							<parameter name="bindType">1</parameter>
+							<parameter name="buttonHandRadius">0.0799999982</parameter>
+						</parameter>
+					</property>
+				</properties>
+				<transform>1.0000001 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000001 0.0 0 0 0 1.0</transform>
+			</node>
+		</node>
+	</node>
+	<node type="NodeDummy" id="133164744" name="vr_movement_manager">
+		<properties>
+			<property parent="b7b50bc8d9da3c8729d0d03ae4aaa251afae777c" guid="59699d0a0f9c42b71d6e26882c2433b956a2e4a6">
+				<parameter name="player">0b8aca9d75b493444421c767c3de4cb80fd04d83</parameter>
+				<parameter name="movements">
+					<value index="0">9609c737f3a502f772b212111c40b2eede04b3cd</value>
+					<value index="1">07901d4c84e53a4e77f6d6fa9f24dfd3f154c2c8</value>
+					<value index="2">d9f35941b4a1487d67815bab573436e648e08787</value>
+					<value index="3">7425735ef07b2de83f4a78bc39b3c62da2049f3a</value>
+					<value index="4">1ed0065b1bb67ef503ee6ad51d82768cdac62551</value>
+					<value index="5">b82a25058ecaf971b8e69a0f1d76a58b5a3fe7ab</value>
+				</parameter>
+			</property>
+		</properties>
+		<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		<node type="NodeDummy" id="239715207" name="turn_movement">
+			<properties>
+				<property parent="aaeb341eb8128ce5bbe05900db49785f6666ea32" guid="9609c737f3a502f772b212111c40b2eede04b3cd">
+					<parameter name="turnMode">1</parameter>
+				</property>
+			</properties>
+			<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="1917102906" name="walk_movement">
+			<properties>
+				<property parent="4e91baa083d12d7fb795dcd2d588d609808a67d4" guid="07901d4c84e53a4e77f6d6fa9f24dfd3f154c2c8"/>
+			</properties>
+			<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="516866385" name="teleportation_movement">
+			<properties>
+				<property parent="7d978265b6f1d0803c4989df0fe0cdb2b3305169" guid="d9f35941b4a1487d67815bab573436e648e08787">
+					<parameter name="rayIntersectionMask">0x3</parameter>
+					<parameter name="teleportationMask">0x4</parameter>
+					<parameter name="allowedPoint">249432700</parameter>
+					<parameter name="forbiddenPoint">2080301995</parameter>
+					<parameter name="allowedMaterial">3105dcdd9a8231cf0db5af084675244dd66a3a3b</parameter>
+					<parameter name="forbiddenMaterial">109731041b080893a59cf4d617daa63dccbab278</parameter>
+				</property>
+			</properties>
+			<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			<node type="ObjectMeshStatic" id="249432700" name="teleport_allowed_point">
+				<mesh_name>guid://e4c4b7ea318d86414075aaac0f35261be7f3a4be</mesh_name>
+				<surface name="vive_teleport_white_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<surface name="vive_teleport_black_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<transform>0.99999988 -2.8421709e-14 0 0.0 2.8421709e-14 0.99999988 0 0.0 0 0 1 0.0 -0.5 0 0.050000001 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="2080301995" name="teleport_forbidden_point">
+				<mesh_name>guid://e4c4b7ea318d86414075aaac0f35261be7f3a4be</mesh_name>
+				<surface name="vive_teleport_white_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<surface name="vive_teleport_black_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<transform>0.99999982 -2.8421709e-14 0 0.0 2.8421709e-14 0.99999982 0 0.0 0 0 1 0.0 0.5 0 0.050000001 1.0</transform>
+			</node>
+		</node>
+		<node type="NodeDummy" id="1388946702" name="pc_turn_movement">
+			<properties>
+				<property parent="a601f44b4d313d2ebfcd62b572de14908ff75eaf" guid="7425735ef07b2de83f4a78bc39b3c62da2049f3a"/>
+			</properties>
+			<transform>1.0000001 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000001 0.0 0 0 0 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="1724770581" name="pc_walk_movement">
+			<properties>
+				<property parent="ce41cfa5359f3cc05679891f714443f2d29ad2a9" guid="1ed0065b1bb67ef503ee6ad51d82768cdac62551"/>
+			</properties>
+			<transform>1.0000001 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000001 0.0 0 0 0 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="1120872304" name="crouch_movement">
+			<properties>
+				<property parent="c9afda98e44d9d171836178a510921613fab4b4c" guid="5948f3c0818da4fb4c16cc4e1f5151b4f0461e7c"/>
+			</properties>
+			<transform>1.0000001 0 0 0.0 0 1.0000001 0 0.0 0 0 1.0000001 0.0 0 0 0 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="77239311" name="hand_tracking_teleport_movement">
+			<properties>
+				<property parent="80b27f08041d334cda7055997f00f74ee74f2a02" guid="b82a25058ecaf971b8e69a0f1d76a58b5a3fe7ab">
+					<parameter name="rayIntersectionMask">0x6</parameter>
+					<parameter name="teleportationMask">0x4</parameter>
+					<parameter name="allowedPoint">79524386</parameter>
+					<parameter name="forbiddenPoint">450448153</parameter>
+					<parameter name="allowedMaterial">3105dcdd9a8231cf0db5af084675244dd66a3a3b</parameter>
+					<parameter name="forbiddenMaterial">109731041b080893a59cf4d617daa63dccbab278</parameter>
+					<parameter name="side">2</parameter>
+				</property>
+			</properties>
+			<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+			<node type="ObjectMeshStatic" id="79524386" name="teleport_allowed_point">
+				<mesh_name>guid://e4c4b7ea318d86414075aaac0f35261be7f3a4be</mesh_name>
+				<surface name="vive_teleport_white_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<surface name="vive_teleport_black_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<transform>0.99999988 -2.8421709e-14 0 0.0 2.8421709e-14 0.99999988 0 0.0 0 0 1 0.0 -0.5 0 0.050000001 1.0</transform>
+			</node>
+			<node type="ObjectMeshStatic" id="450448153" name="teleport_forbidden_point">
+				<mesh_name>guid://e4c4b7ea318d86414075aaac0f35261be7f3a4be</mesh_name>
+				<surface name="vive_teleport_white_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<surface name="vive_teleport_black_mat" intersection="1" physics_friction="1" physics_restitution="1"/>
+				<transform>0.99999982 -2.8421709e-14 0 0.0 2.8421709e-14 0.99999982 0 0.0 0 0 1 0.0 0.5 0 0.050000001 1.0</transform>
+			</node>
+		</node>
+	</node>
+	<node type="NodeDummy" id="47495588" name="vr_interaction_manager">
+		<properties>
+			<property parent="ecebe2be654f2b05201520a078215b7f8ffc32d2" guid="fd1906f225565a5f47168630c896181fe7aed90e">
+				<parameter name="grabCollisionMask">0x4</parameter>
+			</property>
+		</properties>
+		<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+	</node>
+	<node type="ObjectGui" id="1144502451" immovable="1" name="menu_attached_to_hand">
+		<gui_name>core/gui/</gui_name>
+		<billboard>0</billboard>
+		<background>1</background>
+		<depth_test>1</depth_test>
+		<mouse_show>1</mouse_show>
+		<control_distance>2</control_distance>
+		<polygon_offset>1</polygon_offset>
+		<physical_width>0.300000012</physical_width>
+		<physical_height>0.300000012</physical_height>
+		<screen_width>300</screen_width>
+		<screen_height>300</screen_height>
+		<surface name="gui" intersection="1" material="1f14ce52ff2d0d126d21be317e860a4a76477183"/>
+		<properties>
+			<property parent="66e64cc27e35dd56fe75bfb9f98840e60c099ef6" guid="fcdeefbf09ba0384c219c7d94ea19b18dd298d15">
+				<parameter name="useSelfTransform">0</parameter>
+			</property>
+		</properties>
+		<transform>1 -1.6103333e-14 -4.5474741e-13 0.0 1.6103333e-14 1 4.5474741e-13 0.0 4.5474741e-13 -4.5474741e-13 1 0.0 0.26721212 0.12076534 1.6999997 1.0</transform>
+	</node>
+	<node type="ObjectGui" id="1884661366" name="menu_attached_to_head">
+		<gui_name>core/gui/</gui_name>
+		<billboard>0</billboard>
+		<background>1</background>
+		<depth_test>1</depth_test>
+		<mouse_show>1</mouse_show>
+		<control_distance>2</control_distance>
+		<polygon_offset>1</polygon_offset>
+		<physical_width>0.400000006</physical_width>
+		<physical_height>0.5</physical_height>
+		<screen_width>300</screen_width>
+		<screen_height>300</screen_height>
+		<surface name="gui" intersection="1" material="1f14ce52ff2d0d126d21be317e860a4a76477183"/>
+		<properties>
+			<property parent="e3483b9f616254729b34a9299e82e07459d69143" guid="fcb5abc66b2a50d2634782e4b1893961c07be622">
+				<parameter name="distance">0.5</parameter>
+				<parameter name="nodeForwardDirectionAxis">2</parameter>
+				<parameter name="fixedPosition">1</parameter>
+				<parameter name="updatePosition">1</parameter>
+			</property>
+			<property parent="4b656d682954f1a7c756c2daf4c3b471434d231c" guid="c39ca763103b974c45cbed1d93af4a7dd9bd2f19"/>
+		</properties>
+		<transform>1 -1.6103331e-14 -4.5474741e-13 0.0 1.6103331e-14 1 4.5474741e-13 0.0 4.5474741e-13 -4.5474741e-13 1 0.0 -0.53984427 0.12076534 1.6999996 1.0</transform>
+	</node>
+	<node type="ObjectGui" id="1353548345" enabled="0" immovable="1" name="TreeGui">
+		<gui_name>core/gui/</gui_name>
+		<billboard>0</billboard>
+		<background>1</background>
+		<depth_test>1</depth_test>
+		<mouse_show>1</mouse_show>
+		<control_distance>2</control_distance>
+		<polygon_offset>1</polygon_offset>
+		<physical_width>0.239999995</physical_width>
+		<physical_height>0.300000012</physical_height>
+		<screen_width>1024</screen_width>
+		<screen_height>768</screen_height>
+		<surface name="gui" intersection="1" material="1f14ce52ff2d0d126d21be317e860a4a76477183"/>
+		<properties>
+			<property parent="e3483b9f616254729b34a9299e82e07459d69143" guid="290b8a1516b6be181e7b6db96714b19b9400db50">
+				<parameter name="distance">0.5</parameter>
+				<parameter name="offsetLeft">0.300000012</parameter>
+				<parameter name="offsetUp">0.129999995</parameter>
+				<parameter name="nodeForwardDirectionAxis">2</parameter>
+				<parameter name="fixedPosition">1</parameter>
+				<parameter name="updatePosition">1</parameter>
+			</property>
+		</properties>
+		<transform>1.0000002 0 1.4340911e-08 0.0 0 1 0 0.0 -1.4340899e-08 0 0.99999946 0.0 -0.53984427 0.12076534 1.6999996 1.0</transform>
+	</node>
+	<node type="ObjectGui" id="1435509879" name="vr_instruction_display">
+		<gui_name>core/gui/</gui_name>
+		<billboard>0</billboard>
+		<background>1</background>
+		<depth_test>1</depth_test>
+		<mouse_show>0</mouse_show>
+		<control_distance>2</control_distance>
+		<polygon_offset>1</polygon_offset>
+		<physical_width>0.600000024</physical_width>
+		<physical_height>0.600000024</physical_height>
+		<screen_width>512</screen_width>
+		<screen_height>512</screen_height>
+		<surface name="gui" intersection="0" material="1f14ce52ff2d0d126d21be317e860a4a76477183"/>
+		<properties>
+			<property parent="e3483b9f616254729b34a9299e82e07459d69143" guid="3477021b39563fc9a5ef732eb9c4b0e4e0484605">
+				<parameter name="distance">0.75</parameter>
+				<parameter name="offsetLeft">0</parameter>
+				<parameter name="offsetUp">-0.25</parameter>
+				<parameter name="nodeForwardDirectionAxis">2</parameter>
+				<parameter name="fixedPosition">1</parameter>
+				<parameter name="updatePosition">1</parameter>
+			</property>
+			<property parent="dcc2d3b567be47b9b6a169e6c60f0022f9d229fe" guid="7ec55c7690f8e0e48f0faa5ab471e0ee9a6c38e2"/>
+		</properties>
+		<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 1.5 1.0</transform>
+	</node>
+
+</nodes>

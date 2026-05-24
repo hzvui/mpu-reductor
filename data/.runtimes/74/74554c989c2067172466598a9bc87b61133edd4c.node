@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="273310475" name="vive_basestation">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="ObjectMeshStatic" id="1606376686" immovable="1" name="vive_basestation">
+			<mesh_name>guid://df38783bcff7905e88b4bc2590303f40f555a99f</mesh_name>
+			<surface name="vive_basestation_mat" intersection="1" material="34431685d07034d8fcc48c46ee5b311f2210a9ac"/>
+			<transform>1 0 0 0.0 0 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		</node>
+	</node>
+</nodes>

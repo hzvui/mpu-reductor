@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>b7fce2aadf78025e341a3e8b13040cd4f4bb809d</guid>
+	<type>material_graph</type>
+	<hash>338a3599</hash>
+	<runtimes>
+		<runtime id="b7fce2aadf78025e341a3e8b13040cd4f4bb809d" name="steelbl.mgraph" link="0"/>
+		<runtime id="d2010becbbd2fffa278648b55f74534876a87cd7" name="steelbl" link="1" type="5"/>
+	</runtimes>
+</asset>

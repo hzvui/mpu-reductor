@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>47c356f42a3d51eba022d1fc1dbdc16a3903d0c1</guid>
+	<type>material_graph</type>
+	<hash>7bb51f6e</hash>
+	<runtimes>
+		<runtime id="47c356f42a3d51eba022d1fc1dbdc16a3903d0c1" name="low-speed shaft.mgraph" link="0"/>
+		<runtime id="51784f226af1b799ef07fb55ad5d926e13adceb5" name="low-speed shaft" link="1" type="5"/>
+	</runtimes>
+</asset>

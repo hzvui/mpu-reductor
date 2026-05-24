@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>2f4fbb4a0e6c0ac3596f1dff7b9de92661a85938</guid>
+	<type>component</type>
+	<hash>cea5a63</hash>
+	<runtimes>
+		<runtime id="2f4fbb4a0e6c0ac3596f1dff7b9de92661a85938" name="PCWorldSelectionMenu.cs" link="0"/>
+		<runtime id="3d01b55f5c827f14fdb8bb4c0e9ddc7a4cc8a30a" name="PCWorldSelectionMenu.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

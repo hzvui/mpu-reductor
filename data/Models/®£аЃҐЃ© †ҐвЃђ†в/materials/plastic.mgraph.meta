@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>f4fa4ba72f18a15f0197882f2b4e3a3912355ffc</guid>
+	<type>material_graph</type>
+	<hash>624f958</hash>
+	<runtimes>
+		<runtime id="f4fa4ba72f18a15f0197882f2b4e3a3912355ffc" name="plastic.mgraph" link="0"/>
+		<runtime id="8af22331af5880be4be792f96d41c7971e2b168e" name="plastic" link="1" type="5"/>
+	</runtimes>
+</asset>

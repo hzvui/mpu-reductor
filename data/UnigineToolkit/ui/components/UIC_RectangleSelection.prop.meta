@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>470009dab943fae8963e4641a751e14d3dd648d1</guid>
+	<type>property</type>
+	<hash>ba96175f</hash>
+	<runtimes>
+		<runtime id="470009dab943fae8963e4641a751e14d3dd648d1" name="UIC_RectangleSelection" link="0" type="4"/>
+	</runtimes>
+</asset>

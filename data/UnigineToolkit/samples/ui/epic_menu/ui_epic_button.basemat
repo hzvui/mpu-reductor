@@ -1,0 +1,114 @@
+BaseMaterial <preview_hidden=true var_prefix=var texture_prefix=tex>
+{
+	Texture color = "white.texture" <anisotropy=true, hidden=true>
+	Texture offset_texture = "white.texture" <anisotropy=true>
+	Texture distortion_texture = "white.texture" <anisotropy=true>
+	Float2 distortion_uv = [0.3 0.1]
+	Float2 distortion_scale = [0.04 0.4]
+	Float2 offset_uv = [2.5 1]
+	Float2 offset_speed = [0.025 0.05]
+	Float2 offset = [0 0] <hidden=true>
+
+	// this variables automatically fills by UI elements
+	Int2 sprite_pos <hidden=true>
+	Int2 sprite_size <hidden=true>
+	Int2 screen_size <hidden=true>
+	Float2 mouse_pos <hidden=true>
+
+	/////////////////////////////////////////////////////////////
+	// expression
+	/////////////////////////////////////////////////////////////
+	Expression update =
+	#{
+		// animation based on Game::getTime() method
+		float time = engine.game.getTime();
+		vec2 offset_speed = getParameter("offset_speed");
+		vec2 new_offset = vec2(-time * offset_speed.x, time * offset_speed.y);
+		
+		// randomize UV for a better look if there are a lot of same elements
+		vec2 v = vec2(getParameter("sprite_pos")) / vec2(getParameter("screen_size"));
+		new_offset.x += v.x + v.y;
+		new_offset.y += v.x + v.y;
+		
+		setParameter("offset", new_offset);
+	#}
+
+	/////////////////////////////////////////////////////////////
+	// shaders
+	/////////////////////////////////////////////////////////////
+	Shader shader = 
+	#{
+
+#define VERTEX_ATTRIBUTE_POST
+#include <core/materials/shaders/render/common.h>
+
+STRUCT(FRAGMENT_IN)
+	INIT_POSITION
+	INIT_DATA(float2, 0, DATA_UV0)
+	INIT_DATA(float4, 1, DATA_VERTEX_COLOR)
+END
+
+#ifdef VERTEX
+
+	MAIN_BEGIN(FRAGMENT_IN, VERTEX_IN)
+		
+		float4 row_0 = s_transform[0];
+		float4 row_1 = s_transform[1];
+		float4 row_2 = s_transform[2];
+		
+		float4 vertex = float4(
+			dot(ATTRIBUTE_POSITION, row_0),
+			dot(ATTRIBUTE_POSITION, row_1),
+			dot(ATTRIBUTE_POSITION, row_2),
+			1.0f
+		);
+
+		OUT_POSITION = mul4(s_projection, vertex);
+		DATA_UV0 = ATTRIBUTE_UV.xy;
+		DATA_VERTEX_COLOR = ATTRIBUTE_COLOR;
+	
+	MAIN_END
+		
+#elif FRAGMENT
+
+	INIT_TEXTURE(0, TEX_COLOR)
+	INIT_TEXTURE(1, TEX_OFFSET_TEXTURE)
+	INIT_TEXTURE(1, TEX_DISTORTION_TEXTURE)
+
+	STRUCT_FRAG_BEGIN
+		INIT_COLOR(float4)
+	STRUCT_FRAG_END
+
+	MAIN_FRAG_BEGIN(FRAGMENT_IN)
+	// {
+	// foreground texture
+	float4 color = TEXTURE_BIAS_ZERO(tex_color, DATA_UV0);
+	
+	// distortion texture (invisible, getting only vectors for the "moving texture")
+	float4 distort_vector = TEXTURE_BIAS_ZERO(tex_distortion_texture, DATA_UV0 * var_distortion_uv.xy);
+	
+	// moving texture
+	float2 offset_uv = DATA_UV0 + var_offset.xy + distort_vector.xy * var_distortion_scale.xy;
+	float4 offset_color = TEXTURE_BIAS_ZERO(tex_offset_texture, offset_uv * var_offset_uv.xy);
+	
+	// adding some light effect around mouse cursor
+	float2 mouse_offset = (var_mouse_pos - DATA_UV0) * var_sprite_size;
+	float light = 3.0f * (1.0f - saturate(length(mouse_offset) / 150.0f)) + 1.0f;
+	offset_color.rgb *= light;
+	
+	// using alpha blend to mix two textures
+	float a = color.a;
+	color = color * a + offset_color * (1 - a);
+	OUT_COLOR = color * DATA_VERTEX_COLOR;
+	// }
+	MAIN_FRAG_END 
+#endif
+
+	#}
+
+	Pass post
+	{
+		Fragment = shader
+		Vertex = shader
+	}
+}

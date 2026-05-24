@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>61eb935bced687d32aa6de2aa176bd5e58d954a2</guid>
+	<type>material</type>
+	<hash>7f3c02a2</hash>
+	<runtimes>
+		<runtime id="61eb935bced687d32aa6de2aa176bd5e58d954a2" name="gloves" link="0" type="5"/>
+	</runtimes>
+</asset>

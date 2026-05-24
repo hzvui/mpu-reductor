@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+    <!-- ========== ТЕКСТУРЫ КНОПОК МЕНЮ ========== -->
+    <texture name="worlds_tex" file="Menu_alina/textur/worlds.png" />
+    <texture name="sandbox_tex" file="Menu_alina/textur/sandBox.png" />
+    <texture name="sandbox_alt_tex" file="Menu_alina/textur/sandBox-1.png" />
+    <texture name="instruction_tex" file="Menu_alina/textur/Instruction.png" />
+    <texture name="instruction_alt_tex" file="Menu_alina/textur/instruction-1.png" />
+    <texture name="exam_tex" file="Menu_alina/textur/exam.png" />
+    <texture name="exam_alt_tex" file="Menu_alina/textur/exam-1.png" />
+    
+    <!-- ========== ТЕКСТУРЫ ДОПОЛНИТЕЛЬНЫХ КНОПОК ========== -->
+    <texture name="button_34_tex" file="Menu_alina/textur/button_34.png" />
+    <texture name="button_35_tex" file="Menu_alina/textur/button_35.png" />
+    <texture name="button_36_tex" file="Menu_alina/textur/button_36.png" />
+    <texture name="button_37_tex" file="Menu_alina/textur/button_37.png" />
+    <texture name="button_38_tex" file="Menu_alina/textur/button_38.png" />
+    <texture name="button_39_tex" file="Menu_alina/textur/button_39.png" />
+    
+    <!-- ========== ТЕКСТУРЫ ПРЯМОУГОЛЬНИКОВ ========== -->
+    <texture name="rect_6_tex" file="Menu_alina/textur/Rectangle 6.png" />
+    <texture name="rect_11_tex" file="Menu_alina/textur/Rectangle_11.png" />
+    <texture name="rect_12_tex" file="Menu_alina/textur/Rectangle_12.png" />
+    
+    <!-- ========== ТЕКСТУРЫ ИКОНОК И СТАТУСОВ ========== -->
+    <texture name="icon_12_tex" file="Menu_alina/textur/icon_12.png" />
+    <texture name="done_tex" file="Menu_alina/textur/done4_1.png" />
+    <texture name="fail_tex" file="Menu_alina/textur/fail_1.png" />
+    <texture name="win_tex" file="Menu_alina/textur/+3YouWin.png" />
+    <texture name="false_tex" file="Menu_alina/textur/-3YouFalse.png" />
+    
+    <!-- ========== СТИЛЬ ДЛЯ КНОПОК МЕНЮ ========== -->
+    <style name="menu_button_style" texture="worlds_tex">
+        <!-- Углы кнопки (измерьте в Figma и подставьте свои значения) -->
+        <param name="left" value="10" />
+        <param name="right" value="10" />
+        <param name="top" value="10" />
+        <param name="bottom" value="10" />
+    </style>
+    
+    <!-- ========== СТИЛЬ ДЛЯ ИКОНОК (БЕЗ РАСТЯГИВАНИЯ) ========== -->
+    <style name="icon_style" texture="icon_12_tex">
+        <param name="left" value="0" />
+        <param name="right" value="0" />
+        <param name="top" value="0" />
+        <param name="bottom" value="0" />
+    </style>
+    
+    <!-- ========== СТИЛЬ ДЛЯ ПРЯМОУГОЛЬНИКОВ ========== -->
+    <style name="rect_style" texture="rect_6_tex">
+        <param name="left" value="5" />
+        <param name="right" value="5" />
+        <param name="top" value="5" />
+        <param name="bottom" value="5" />
+    </style>
+</skin>

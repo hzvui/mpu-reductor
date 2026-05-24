@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>38873225ace2c529f7d09c6e7562d173e205af22</guid>
+	<type>component</type>
+	<hash>6bae4288</hash>
+	<runtimes>
+		<runtime id="38873225ace2c529f7d09c6e7562d173e205af22" name="QuizController.cs" link="0"/>
+		<runtime id="c4cc469f6dd55932c141ed9b8dfd0f91a32b60b5" name="QuizController.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

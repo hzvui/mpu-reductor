@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>bee403d20b11b977ca7011d3df7ff64afdaad225</guid>
+	<type>material_graph</type>
+	<hash>e9b95fa2</hash>
+	<runtimes>
+		<runtime id="bee403d20b11b977ca7011d3df7ff64afdaad225" name="woodcol2.mgraph" link="0"/>
+		<runtime id="f91e4154d3430cf848a33d3dd84fb7236bb22f9f" name="woodcol2" link="1" type="5"/>
+	</runtimes>
+</asset>

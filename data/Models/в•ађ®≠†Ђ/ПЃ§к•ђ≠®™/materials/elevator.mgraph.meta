@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>ea1aafa6dd701e2b62ae8ad14530048733562a24</guid>
+	<type>material_graph</type>
+	<hash>316db0c9</hash>
+	<runtimes>
+		<runtime id="ea1aafa6dd701e2b62ae8ad14530048733562a24" name="elevator.mgraph" link="0"/>
+		<runtime id="637179480bb1a7e1511e726bc5e10deb9636eaf6" name="elevator" link="1" type="5"/>
+	</runtimes>
+</asset>

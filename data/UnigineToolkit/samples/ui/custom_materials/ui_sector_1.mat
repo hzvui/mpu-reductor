@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="724536aed456a4558bdb3eba995b100bfe205879" base_material="17fa9065f91aea64f81eaa34e916703134616554">
+	<parameter name="outline_size" expression="0">2</parameter>
+	<parameter name="angle_from" expression="0">20</parameter>
+	<parameter name="angle_to" expression="0">340</parameter>
+	<parameter name="sector_height" expression="0">0.75</parameter>
+</material>

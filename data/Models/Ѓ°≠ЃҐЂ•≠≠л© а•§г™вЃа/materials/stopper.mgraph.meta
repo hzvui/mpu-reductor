@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>0fbd5b758afb4c13e9bed6cd8f6382deb88c222e</guid>
+	<type>material_graph</type>
+	<hash>d360d738</hash>
+	<runtimes>
+		<runtime id="0fbd5b758afb4c13e9bed6cd8f6382deb88c222e" name="stopper.mgraph" link="0"/>
+		<runtime id="cf2d5b7ef886b5bf4313b7c194b418643c251221" name="stopper" link="1" type="5"/>
+	</runtimes>
+</asset>

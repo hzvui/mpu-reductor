@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>ccea5936680a47461d9f524f4d4442d3fb8e9a8e</guid>
+	<type>file</type>
+	<hash>d7ca6279</hash>
+	<runtimes>
+		<runtime id="ccea5936680a47461d9f524f4d4442d3fb8e9a8e" name="mainMenu.ui" link="0"/>
+	</runtimes>
+</asset>

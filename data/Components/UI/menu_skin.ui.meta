@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c4ba876f32e7da58678dfe905afff6323d52a948</guid>
+	<type>file</type>
+	<hash>3e0dcebe</hash>
+	<runtimes>
+		<runtime id="c4ba876f32e7da58678dfe905afff6323d52a948" name="menu_skin.ui" link="0"/>
+	</runtimes>
+</asset>

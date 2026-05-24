@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>008ccc8e58b2b5edd498e927e359b22b8aab948d</guid>
+	<type>material_graph</type>
+	<hash>c23aee18</hash>
+	<runtimes>
+		<runtime id="008ccc8e58b2b5edd498e927e359b22b8aab948d" name="mtl51.mgraph" link="0"/>
+		<runtime id="a868007061e80e19bd3efcb1070fc3a2a5cfe647" name="mtl51" link="1" type="5"/>
+	</runtimes>
+</asset>

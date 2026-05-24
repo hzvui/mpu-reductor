@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui version="2.0">
+    <!-- Подключаем skin -->
+    <include file="data/Menu_alina/menu_skin.ui" />
+    
+    <!-- Главное окно -->
+    <window name="main_menu" width="1920" height="1080" background_color="#00000000">
+        
+        <!-- Вертикальное меню по центру -->
+        <vbox align_center="1" align_middle="1" space="15">
+            
+            <!-- ========== КНОПКИ МЕНЮ ========== -->
+            <!-- Кнопка "Миры" -->
+            <button text="МИРЫ" 
+                    width="160" height="88" 
+                    style="menu_button_style" 
+                    font="core/gui/fonts/unigine_sans_regular.ttf"
+                    font_size="20" 
+                    text_color="#FFFFFF" />
+            
+            <!-- Кнопка "Песочница" -->
+            <button text="ПЕСОЧНИЦА" 
+                    width="160" height="88" 
+                    style="menu_button_style" 
+                    font="core/gui/fonts/unigine_sans_regular.ttf"
+                    font_size="18" 
+                    text_color="#FFFFFF" />
+            
+            <!-- Кнопка "Инструкция" -->
+            <button text="ИНСТРУКЦИЯ" 
+                    width="160" height="88" 
+                    style="menu_button_style" 
+                    font="core/gui/fonts/unigine_sans_regular.ttf"
+                    font_size="18" 
+                    text_color="#FFFFFF" />
+            
+            <!-- Кнопка "Экзамен" -->
+            <button text="ЭКЗАМЕН" 
+                    width="160" height="88" 
+                    style="menu_button_style" 
+                    font="core/gui/fonts/unigine_sans_regular.ttf"
+                    font_size="20" 
+                    text_color="#FFFFFF" />
+            
+            <!-- ========== РЯД С ИКОНКАМИ +3/-3 ========== -->
+            <hbox space="20" align_center="1" margin_top="30">
+                <!-- +3 балла -->
+                <widget style="icon_style" width="45" height="35" />
+                <label text="+3 балла" 
+                       font="core/gui/fonts/unigine_sans_regular.ttf"
+                       font_size="20" 
+                       text_color="#00FF00" />
+                
+                <!-- -3 балла -->
+                <widget style="icon_style" width="45" height="35" margin_left="20" />
+                <label text="-3 балла" 
+                       font="core/gui/fonts/unigine_sans_regular.ttf"
+                       font_size="20" 
+                       text_color="#FF0000" />
+            </hbox>
+            
+            <!-- ========== ДОПОЛНИТЕЛЬНЫЕ КНОПКИ (button_34 - button_39) ========== -->
+            <hbox space="10" align_center="1" margin_top="20">
+                <button width="80" height="40" style="menu_button_style" text="34" />
+                <button width="80" height="40" style="menu_button_style" text="35" />
+                <button width="80" height="40" style="menu_button_style" text="36" />
+                <button width="80" height="40" style="menu_button_style" text="37" />
+                <button width="80" height="40" style="menu_button_style" text="38" />
+                <button width="80" height="40" style="menu_button_style" text="39" />
+            </hbox>
+            
+        </vbox>
+    </window>
+</ui>

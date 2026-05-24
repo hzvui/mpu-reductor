@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>c33b4b8527741ad95f10cfb925aac1758eaf86a1</guid>
+	<type>component</type>
+	<hash>67c62609</hash>
+	<runtimes>
+		<runtime id="c33b4b8527741ad95f10cfb925aac1758eaf86a1" name="VRInstructionDisplay.cs" link="0"/>
+		<runtime id="dcc2d3b567be47b9b6a169e6c60f0022f9d229fe" name="VRInstructionDisplay.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

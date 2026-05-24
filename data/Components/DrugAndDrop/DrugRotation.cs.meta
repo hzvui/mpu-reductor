@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>15d073301e963c2c14710962423efd1ccc06a60d</guid>
+	<type>component</type>
+	<hash>02e7045c</hash>
+	<runtimes>
+		<runtime id="15d073301e963c2c14710962423efd1ccc06a60d" name="DrugRotation.cs" link="0"/>
+		<runtime id="6f2c314e1c51603b54d32cb008fbf8a853d29be3" name="DrugRotation.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>85344fbcdcf39fd135859390ba585250d06662fa</guid>
+	<type>property</type>
+	<hash>642215ed</hash>
+	<runtimes>
+		<runtime id="85344fbcdcf39fd135859390ba585250d06662fa" name="UI_ProgressBar" link="0" type="4"/>
+	</runtimes>
+</asset>

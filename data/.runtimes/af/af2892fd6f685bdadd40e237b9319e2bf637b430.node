@@ -1,0 +1,1123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="744120145" name="а•§_в•™бвгал">
+		<transform>1 1.7484555e-07 0 0.0 -1.7484555e-07 1 0 0.0 0 0 1 0.0 0 0 0 1.0</transform>
+		<node type="PlayerDummy" id="1307119740" name="Camera">
+			<fov>39.5977516</fov>
+			<zfar>99.9999924</zfar>
+			<oblique_frustum_plane>0 0 -1 0</oblique_frustum_plane>
+			<is_oblique_frustum>0</is_oblique_frustum>
+			<is_main>0</is_main>
+			<is_listener>1</is_listener>
+			<controlled>1</controlled>
+			<transform>-0.68592083 -0.72767615 7.3018533e-08 0.0 -0.32401338 0.30542085 -0.8953957 0.0 0.65155804 -0.61417061 -0.44527134 0.0 -7.3588905 6.9257917 4.9583092 1.0</transform>
+		</node>
+		<node type="LightOmni" id="703738283" name="Light">
+			<attenuation_distance>10000</attenuation_distance>
+			<near_attenuation_distance>0</near_attenuation_distance>
+			<near_attenuation_gradient_length>0</near_attenuation_gradient_length>
+			<shadow_near_clipping_distance>0.00999999978</shadow_near_clipping_distance>
+			<shape>2 1 0.200000003</shape>
+			<shape_type>0</shape_type>
+			<texture replace="0d33c6b540b6570e0863ab8029fd5800a7c75cbe"/>
+			<intensity>10000</intensity>
+			<shadow_bias>1</shadow_bias>
+			<mode>0</mode>
+			<shadow_filter_mode>-1</shadow_filter_mode>
+			<shadow_filter>1</shadow_filter>
+			<shadow_penumbra_mode>-1</shadow_penumbra_mode>
+			<shadow_penumbra>0</shadow_penumbra>
+			<shadow_screen_space>0</shadow_screen_space>
+			<shadow_screen_space_num_rays>2</shadow_screen_space_num_rays>
+			<shadow_screen_space_num_steps>6</shadow_screen_space_num_steps>
+			<shadow_screen_space_noise_ray>0.150000006</shadow_screen_space_noise_ray>
+			<shadow_screen_space_noise_step>0.150000006</shadow_screen_space_noise_step>
+			<shadow_screen_space_step_size_near_distance>0</shadow_screen_space_step_size_near_distance>
+			<shadow_screen_space_step_size_far_distance>500</shadow_screen_space_step_size_far_distance>
+			<shadow_screen_space_step_size_near>2</shadow_screen_space_step_size_near>
+			<shadow_screen_space_step_size_far>30</shadow_screen_space_step_size_far>
+			<shadow_screen_space_threshold_near_distance>0</shadow_screen_space_threshold_near_distance>
+			<shadow_screen_space_threshold_far_distance>200</shadow_screen_space_threshold_far_distance>
+			<shadow_screen_space_threshold_near>3</shadow_screen_space_threshold_near>
+			<shadow_screen_space_threshold_far>0.5</shadow_screen_space_threshold_far>
+			<shadow_color_texture_mode>1</shadow_color_texture_mode>
+			<shadow_screen_space_softness>0.200000003</shadow_screen_space_softness>
+			<shadow_screen_space_translucent_depth_perspective_compensation>0.25</shadow_screen_space_translucent_depth_perspective_compensation>
+			<baked_depth_texture replace="0417b195c27eff99b874aabe878a0b0b7461be1b"/>
+			<lens_flare_enabled>0</lens_flare_enabled>
+			<lens_flare_texture>core/textures/lens_flares_default.texture</lens_flare_texture>
+			<lens_flare_intensity>1</lens_flare_intensity>
+			<lens_flare_occlusion_fade>1</lens_flare_occlusion_fade>
+			<lens_flare_occlusion_fade_border>0.200000003</lens_flare_occlusion_fade_border>
+			<lens_flare_position_offset>0 0 0</lens_flare_position_offset>
+			<lens_flare_use_light_color>0</lens_flare_use_light_color>
+			<transform>-0.2908645 0.95517123 0.05518901 0.0 0.56639314 0.21839105 -0.79467237 0.0 -0.77110094 -0.19988331 -0.60452461 0.0 -1.2181573 -1.0054538 0.27393055 1.0</transform>
+		</node>
+		<node type="NodeDummy" id="926456590" name="Редуктор">
+			<transform>0.003 0 7.3993767e-17 0.0 0 0.003 8.4639001e-10 0.0 -7.3993767e-17 -8.4639001e-10 0.003 0.0 0 0 0 1.0</transform>
+			<node type="NodeDummy" id="1014261525" name="Детали">
+				<transform>1 1.4210861e-14 1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 0 0 1.0</transform>
+				<node type="NodeDummy" id="1081576816" name="Болт ГОСТ 15589-70 М10x25">
+					<transform>1 -1.7484554e-07 -1.320048e-14 0.0 -1.7484554e-07 -1 -1.5099582e-07 0.0 1.3200466e-14 1.5099582e-07 -1 0.0 -186.50002 -83.999992 197.00005 1.0</transform>
+					<node type="ObjectMeshStatic" id="1959510543" immovable="1" name="New.147">
+						<mesh_name>guid://0a0b95fa89d8a56f8bb5dac8c17f168e87be39cf</mesh_name>
+						<surface name="RGBA128128128255_445" intersection="1" material="9e6477ee64159bec82aec8710770913d4f437ad1"/>
+						<transform>1 1.6155871e-27 3.3881318e-21 0.0 0 1 0 0.0 -3.3881318e-21 0 1 0.0 0 -1.4024627e-06 -1.5258789e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1301334050" name="Болт ГОСТ 15589-70 М10x25.001">
+					<transform>-1 1.7484554e-07 -1.509958e-07 0.0 1.7484554e-07 1 1.1368684e-13 0.0 1.5099579e-07 8.5265128e-14 -1 0.0 186.50002 83.999985 197 1.0</transform>
+					<node type="NodeDummy" id="1742252313" name="_10x251558970">
+						<transform>1 3.3881318e-21 1.4210855e-14 0.0 -3.3881318e-21 1 -5.6843419e-14 0.0 -1.4210855e-14 5.6843419e-14 1 0.0 -1.5258789e-05 -5.455513e-06 1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1497399204" immovable="1" name="New.156">
+							<mesh_name>guid://74502e7772c48cd0fd59ec413adef41591575ce2</mesh_name>
+							<surface name="RGBA128128128255_445.001" intersection="1" material="f29693dadf71b521f4a6702d9d38f627f6bcb78d"/>
+							<transform>1 0 2.8421709e-14 0.0 0 1 -5.6843419e-14 0.0 -2.8421709e-14 5.6843419e-14 1 0.0 -3.0517578e-05 -5.4555167e-06 3.0517578e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1855243955" name="Болт ГОСТ 15589-70 М10x25.002">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 -186.5 84.000023 197 1.0</transform>
+					<node type="NodeDummy" id="144923766" name="_10x251558970.001">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 -3.3643955e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1259841885" immovable="1" name="New.157">
+							<mesh_name>guid://ea3f4fbcf4de4ed28fcfb53a1451bd387ef2b6d9</mesh_name>
+							<surface name="RGBA128128128255_439.001" intersection="1" material="99949996502806a656735c792b476bdd546586d9"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 0 -1.8623192e-05 -1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="70425368" name="Болт ГОСТ 15589-70 М10x25.003">
+					<transform>-1 -1.5099583e-07 -1.2248774e-16 0.0 1.5099583e-07 -1 -8.5265128e-14 0.0 -1.2247249e-16 -8.5265128e-14 1 0.0 186.5 -84.000031 197.00005 1.0</transform>
+					<node type="ObjectMeshStatic" id="1109681047" immovable="1" name="New.120">
+						<mesh_name>guid://fc942281a7784eabc582d15b441daf383ecdb264</mesh_name>
+						<surface name="RGBA128128128255_439" intersection="1" material="152fb0f687928adcedc4f259562b4395aa304cb9"/>
+						<transform>1 2.842173e-14 0 0.0 -2.8421691e-14 1 -5.6843419e-14 0.0 0 5.6843419e-14 1 0.0 -3.0517578e-05 -2.4396177e-06 1.5258789e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1370827786" name="Болт ГОСТ 15589-70 М10x30">
+					<transform>-0.50000012 4.3711424e-08 0.86602539 0.0 -0.86602539 1.5120823e-07 -0.50000012 0.0 -1.5280585e-07 -1 -3.7748947e-08 0.0 -58.456726 -117 329.74997 1.0</transform>
+					<node type="ObjectMeshStatic" id="1596468193" immovable="1" name="New.023">
+						<mesh_name>guid://73397b4e892d269f3ba490fce606a32bcdb8da73</mesh_name>
+						<surface name="RGBA128128128255.006" intersection="1" material="9501ebca75a750973fcefe5d8846ef635d9175bd"/>
+						<transform>0.99999994 1.1920929e-07 2.8421709e-14 0.0 -1.1920929e-07 0.99999994 1.4210855e-14 0.0 -2.8421709e-14 0 0.99999994 0.0 0 7.6293945e-06 1.530187e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1542312908" name="Болт ГОСТ 15589-70 М10x30.001">
+					<transform>-1 2.3841858e-07 -8.7422762e-08 0.0 8.7422833e-08 2.8212997e-07 -1 0.0 -2.3841856e-07 -1 -2.8212997e-07 0.0 -1.0228462e-05 -117 296 1.0</transform>
+					<node type="ObjectMeshStatic" id="1490156731" immovable="1" name="New.025">
+						<mesh_name>guid://49ee019b71dadacea913e8054470e555ab16dd36</mesh_name>
+						<surface name="RGBA128128128255.007" intersection="1" material="613f9e86f400da26887703a979dd27614383b609"/>
+						<transform>1 0 -1.4619704e-14 0.0 0 1 0 0.0 2.0907436e-14 0 1 0.0 -3.6379788e-12 -3.0517578e-05 8.2571933e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="403589854" name="Болт ГОСТ 15589-70 М10x30.002">
+					<transform>-0.49999997 4.3711367e-08 -0.86602551 0.0 0.86602551 -2.1245228e-10 -0.49999997 0.0 -2.2039657e-08 -1 -3.7748947e-08 0.0 58.456707 -117.00002 329.74997 1.0</transform>
+					<node type="ObjectMeshStatic" id="1990931621" immovable="1" name="New.027">
+						<mesh_name>guid://16eacd30d7ea88a7fc40ae8ee476fcaea301b31d</mesh_name>
+						<surface name="RGBA128128128255.008" intersection="1" material="b0ac6082b0f3b539ea86e33509060b6463f69695"/>
+						<transform>0.99999994 -1.4901161e-07 -2.8421709e-14 0.0 1.4901161e-07 0.99999994 0 0.0 8.5265128e-14 1.4210855e-14 0.99999994 0.0 0 1.5258789e-05 2.5522771e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="506944960" name="Болт ГОСТ 15589-70 М10x30.003">
+					<transform>0.49999994 -6.8918439e-08 -0.86602563 0.0 0.86602563 -6.3991877e-07 0.49999994 0.0 -5.8864515e-07 -1 -2.6027419e-07 0.0 58.456707 -117.00002 397.25006 1.0</transform>
+					<node type="ObjectMeshStatic" id="2086221343" immovable="1" name="New.029">
+						<mesh_name>guid://2604a24551b2c1d327686abfc320a220aeb799d8</mesh_name>
+						<surface name="RGBA128128128255.009" intersection="1" material="8bc14dbeb7fae976f7ecc901cb4f89f932ee8361"/>
+						<transform>1 0 -5.6843419e-14 0.0 0 1 1.1368684e-13 0.0 0 5.6843419e-14 1.0000001 0.0 -9.1552734e-05 4.5776367e-05 4.481175e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1636699378" name="Болт ГОСТ 15589-70 М10x30.004">
+					<transform>1 -8.7422791e-08 8.7422777e-08 0.0 -8.7422805e-08 -2.8212997e-07 1 0.0 -8.7422762e-08 -1 -2.8212997e-07 0.0 -1.0228465e-05 -117.00002 431 1.0</transform>
+					<node type="ObjectMeshStatic" id="225445801" immovable="1" name="New.033">
+						<mesh_name>guid://86e20de259220d9ce0e14270c71718784925d357</mesh_name>
+						<surface name="RGBA128128128255.011" intersection="1" material="bcc6f0f2b96a5c22e95817e549fdf786c3768b45"/>
+						<transform>1 0 -6.6966086e-15 0.0 -7.1054274e-15 1 0 0.0 4.0881876e-16 0 1 0.0 0 0 8.5739885e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1303227636" name="Болт ГОСТ 15589-70 М10x30.005">
+					<transform>0.4999997 3.4935738e-08 -0.86602563 0.0 -0.86602563 1.4987407e-08 -0.4999997 0.0 -4.4883848e-09 1 3.7748947e-08 0.0 58.456726 117.00002 397.25003 1.0</transform>
+					<node type="ObjectMeshStatic" id="1157493699" immovable="1" name="New.035">
+						<mesh_name>guid://2a25beff69b1f0d3fe91180945625d37a90e58ca</mesh_name>
+						<surface name="RGBA128128128255.012" intersection="1" material="5a94a32eb7be8a6d216cceb1b7f146a9831fe111"/>
+						<transform>1.0000001 0 5.6843419e-14 0.0 0 1.0000001 1.4210855e-14 0.0 -2.8421709e-14 -1.4210855e-14 0.99999994 0.0 -3.0517578e-05 0 2.1477535e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="981403206" name="Болт ГОСТ 15589-70 М10x30.006">
+					<transform>-0.50000012 4.3711395e-08 -0.86602539 0.0 -0.86602539 1.5120824e-07 0.50000012 0.0 1.5280585e-07 1 -3.7748947e-08 0.0 58.456726 117.00002 329.75003 1.0</transform>
+					<node type="ObjectMeshStatic" id="1849174253" immovable="1" name="New.037">
+						<mesh_name>guid://5b1239e4aefc10abf8359522438cee043543f1a1</mesh_name>
+						<surface name="RGBA128128128255.013" intersection="1" material="e3caccaafc600d963c8e27bd9e3173f97ee21f1d"/>
+						<transform>0.99999994 1.1920929e-07 5.6843419e-14 0.0 -1.1920929e-07 0.99999994 1.4210855e-14 0.0 -4.2632564e-14 0 0.99999994 0.0 0 -3.0517578e-05 3.0023511e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="884766056" name="Болт ГОСТ 15589-70 М10x30.007">
+					<transform>-1 2.3841858e-07 8.7422748e-08 0.0 8.7422812e-08 2.8212995e-07 1 0.0 2.3841856e-07 1 -2.8212997e-07 0.0 1.0228465e-05 117.00002 296.00003 1.0</transform>
+					<node type="ObjectMeshStatic" id="2012240295" immovable="1" name="New.039">
+						<mesh_name>guid://1298964973c5c7f16607d26385e4b38b9be15e8c</mesh_name>
+						<surface name="RGBA128128128255.014" intersection="1" material="91ee09668b23ae9545b7cf09236209cc907b3169"/>
+						<transform>1 0 2.1316287e-14 0.0 0 1 -7.1054206e-15 0.0 -2.1316275e-14 7.1054274e-15 1 0.0 3.6379788e-12 3.0517578e-05 7.6294127e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1487604442" name="Болт ГОСТ 15589-70 М10x30.008">
+					<transform>-0.49999997 4.3711395e-08 0.86602551 0.0 0.86602551 -2.1243807e-10 0.49999997 0.0 2.2039657e-08 1 -3.7748947e-08 0.0 -58.456707 117.00002 329.75003 1.0</transform>
+					<node type="ObjectMeshStatic" id="1924881521" immovable="1" name="New.041">
+						<mesh_name>guid://9fc5a1b6eff19ee713452324d5f8575b2e38887b</mesh_name>
+						<surface name="RGBA128128128255.015" intersection="1" material="fd4c35622d0b1a01d0d1b0956d6ed658154743f5"/>
+						<transform>0.99999994 -1.4901161e-07 -4.2632564e-14 0.0 1.4901161e-07 0.99999994 2.8421709e-14 0.0 2.8421709e-14 -2.8421709e-14 0.99999994 0.0 0 -2.2888184e-05 5.5938654e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1037085468" name="Болт ГОСТ 15589-70 М10x30.009">
+					<transform>0.49999985 -1.2235847e-07 0.86602557 0.0 0.86602557 -1.3643329e-07 -0.49999985 0.0 1.7933391e-07 1 3.7748947e-08 0.0 -58.456707 117.00002 397.25003 1.0</transform>
+					<node type="ObjectMeshStatic" id="972082123" immovable="1" name="New.043">
+						<mesh_name>guid://caf18aa38cc740103f4c404d8c0741606fb1e39e</mesh_name>
+						<surface name="RGBA128128128255.016" intersection="1" material="faf86c9edcf2b0a3063bf861b34508204f4cc2c1"/>
+						<transform>1 2.9802322e-08 -2.8421709e-14 0.0 -2.9802322e-08 1 0 0.0 0 0 0.99999994 0.0 6.1035156e-05 -3.0517578e-05 1.9998042e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="95366830" name="Болт ГОСТ 15589-70 М10x30.010">
+					<transform>1 -8.7422784e-08 -8.7422784e-08 0.0 -8.7422805e-08 -2.8212997e-07 -1 0.0 8.7422762e-08 1 -2.8212997e-07 0.0 1.0228464e-05 117.00001 431.00006 1.0</transform>
+					<node type="ObjectMeshStatic" id="1642833461" immovable="1" name="New.054">
+						<mesh_name>guid://348609d8869844b28c82bcf6bc05a18503967665</mesh_name>
+						<surface name="RGBA128128128255.021" intersection="1" material="ddfc7d8ab9eb20545974e11d8ee92b187d9bd87d"/>
+						<transform>1 0 7.1054219e-15 0.0 0 1 7.1054274e-15 0.0 -7.1054333e-15 -7.1054341e-15 1 0.0 0 0 -7.6293668e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1422688784" name="Болт ГОСТ 15589-70 М10x30.011">
+					<transform>0.4999997 3.4935738e-08 -0.86602563 0.0 -0.86602563 1.4987407e-08 -0.4999997 0.0 -4.4883848e-09 1 3.7748947e-08 0.0 58.456726 117.00001 217.25 1.0</transform>
+					<node type="ObjectMeshStatic" id="976481839" immovable="1" name="New.045">
+						<mesh_name>guid://894ec28d3d81681c8c916c4782784ea8ee1c3480</mesh_name>
+						<surface name="RGBA128128128255.017" intersection="1" material="e6070b1a2aa2d518f49b126d829a5fa0aa8859cd"/>
+						<transform>1.0000001 0 5.6843419e-14 0.0 0 1.0000001 1.4210855e-14 0.0 -2.8421709e-14 -1.4210855e-14 0.99999994 0.0 0 0 5.6046738e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="613402050" name="Болт ГОСТ 15589-70 М10x30.012">
+					<transform>-0.50000012 4.3711395e-08 -0.86602539 0.0 -0.86602539 1.5120824e-07 0.50000012 0.0 1.5280585e-07 1 -3.7748947e-08 0.0 58.456726 117.00002 149.75003 1.0</transform>
+					<node type="ObjectMeshStatic" id="813255225" immovable="1" name="New.047">
+						<mesh_name>guid://eb01caca7d40fdff44d4a71862add403b1489ddf</mesh_name>
+						<surface name="RGBA128128128255.018" intersection="1" material="b009acd6b4ccfba994e3aab9362694341278f519"/>
+						<transform>0.99999994 1.1920929e-07 5.6843419e-14 0.0 -1.1920929e-07 0.99999994 1.4210855e-14 0.0 -4.2632564e-14 0 0.99999994 0.0 0 -2.0980835e-05 -2.8392678e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1169911364" name="Болт ГОСТ 15589-70 М10x30.013">
+					<transform>-1 2.3841858e-07 8.7422748e-08 0.0 8.7422812e-08 2.8212995e-07 1 0.0 2.3841856e-07 1 -2.8212997e-07 0.0 1.0228464e-05 117.00001 116.00001 1.0</transform>
+					<node type="ObjectMeshStatic" id="965125331" immovable="1" name="New.049">
+						<mesh_name>guid://f0a5c887ee53cfcf29e464d1c2aff4b296ccd1b2</mesh_name>
+						<surface name="RGBA128128128255.019" intersection="1" material="54cb2dd2a1e152442ca6ad4549c4c121c3ebc0a5"/>
+						<transform>1 0 2.1316287e-14 0.0 0 1 -7.1054206e-15 0.0 -2.1316275e-14 7.1054274e-15 1 0.0 0 1.5258789e-05 7.6294009e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1720476694" name="Болт ГОСТ 15589-70 М10x30.014">
+					<transform>-0.49999997 4.3711395e-08 0.86602551 0.0 0.86602551 -2.1243807e-10 0.49999997 0.0 2.2039657e-08 1 -3.7748947e-08 0.0 -58.456707 117.00003 149.75003 1.0</transform>
+					<node type="ObjectMeshStatic" id="664194173" immovable="1" name="New.051">
+						<mesh_name>guid://5c35f10cb0d85e124d99ba0a674d5f2ffac48569</mesh_name>
+						<surface name="RGBA128128128255.020" intersection="1" material="8d4baa0eeb7dad25fa9d461192c5936f47082871"/>
+						<transform>0.99999994 -1.4901161e-07 -4.2632564e-14 0.0 1.4901161e-07 0.99999994 2.8421709e-14 0.0 2.8421709e-14 -2.8421709e-14 0.99999994 0.0 1.5258789e-05 -1.7166138e-05 -2.4775727e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1288053688" name="Болт ГОСТ 15589-70 М10x30.015">
+					<transform>0.49999985 -1.2235847e-07 0.86602557 0.0 0.86602557 -1.3643329e-07 -0.49999985 0.0 1.7933391e-07 1 3.7748947e-08 0.0 -58.456707 117.00002 217.25 1.0</transform>
+					<node type="ObjectMeshStatic" id="296883127" immovable="1" name="New.065">
+						<mesh_name>guid://1e8a2b1186eab7c5cb73dc6bb6cffe684cd28fb4</mesh_name>
+						<surface name="RGBA128128128255.023" intersection="1" material="0a581a5ead5f7665b38c0721556f6d04310f7181"/>
+						<transform>1 2.9802322e-08 -2.8421709e-14 0.0 -2.9802322e-08 1 0 0.0 0 0 0.99999994 0.0 0 -1.5258789e-05 8.1961844e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="53730730" name="Болт ГОСТ 15589-70 М10x30.016">
+					<transform>1 -8.7422784e-08 -8.7422784e-08 0.0 -8.7422805e-08 -2.8212997e-07 -1 0.0 8.7422762e-08 1 -2.8212997e-07 0.0 1.0228464e-05 117.00001 251.00005 1.0</transform>
+					<node type="NodeDummy" id="905769217" name="_10x301558970">
+						<transform>1 0 7.1054219e-15 0.0 0 1 7.1054274e-15 0.0 -7.1054333e-15 -7.1054341e-15 1 0.0 -3.6379788e-12 -1.5258789e-05 1.6514869e-11 1.0</transform>
+						<node type="ObjectMeshStatic" id="1265014380" immovable="1" name="New.055">
+							<mesh_name>guid://43655d1e4a7f1b67fdf3824c3ef5247c10f5f783</mesh_name>
+							<surface name="RGBA128128128255.022" intersection="1" material="5c3c4446fc6b09e6c4db2a69690888e7f1a6bcc9"/>
+							<transform>1 0 7.1054214e-15 0.0 0 1 7.1054341e-15 0.0 -7.1054341e-15 -7.1054206e-15 1 0.0 0 -1.5258789e-05 -7.6293763e-06 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="555720411" name="Болт ГОСТ 15589-70 М10x30.017">
+					<transform>0.49999979 -1.850438e-08 0.86602569 0.0 -0.86602569 -4.8849813e-07 0.49999979 0.0 4.1379968e-07 -1 -2.6027419e-07 0.0 -58.456726 -117.00001 217.24998 1.0</transform>
+					<node type="ObjectMeshStatic" id="129517182" immovable="1" name="болт на наклад крыш 1.001">
+						<mesh_name>guid://cf151cab3065583833e0c99510222edf4555b706</mesh_name>
+						<surface name="RGBA128128128255" intersection="1" material="b1bb5ba28a11ccaecd51a5d54b6ffc67a11cf935"/>
+						<transform>1 2.9802322e-08 5.6843419e-14 0.0 -2.9802322e-08 1 1.1368684e-13 0.0 -2.8421709e-14 -8.5265128e-14 1.0000001 0.0 1.5258789e-05 1.5258789e-05 2.3228524e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1865333701" name="Болт ГОСТ 15589-70 М10x30.018">
+					<transform>-0.50000012 4.3711424e-08 0.86602539 0.0 -0.86602539 1.5120823e-07 -0.50000012 0.0 -1.5280585e-07 -1 -3.7748947e-08 0.0 -58.456726 -117 149.75002 1.0</transform>
+					<node type="ObjectMeshStatic" id="1457257056" immovable="1" name="New.013">
+						<mesh_name>guid://29a4e380c76334364add605e7348fe12c84ba2ad</mesh_name>
+						<surface name="RGBA128128128255.001" intersection="1" material="538ffedeff7d7866170e29a17ffe7e73d3725401"/>
+						<transform>0.99999994 1.1920929e-07 2.8421709e-14 0.0 -1.1920929e-07 0.99999994 1.4210855e-14 0.0 -2.8421709e-14 0 0.99999994 0.0 -3.0517578e-05 2.4795532e-05 -3.4138648e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1052568127" name="Болт ГОСТ 15589-70 М10x30.019">
+					<transform>-1 2.3841858e-07 -8.7422762e-08 0.0 8.7422833e-08 2.8212997e-07 -1 0.0 -2.3841856e-07 -1 -2.8212997e-07 0.0 -1.0228463e-05 -117.00002 116 1.0</transform>
+					<node type="ObjectMeshStatic" id="293794450" immovable="1" name="New.015">
+						<mesh_name>guid://f1d613d5d3460bd47fc006cf4392158f6dfc2428</mesh_name>
+						<surface name="RGBA128128128255.002" intersection="1" material="89d7495a94973a74e036bfad66c3c6567361070d"/>
+						<transform>1 0 -1.4619704e-14 0.0 0 1 0 0.0 2.0907436e-14 0 1 0.0 -3.6379788e-12 -2.2888184e-05 1.0839794e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2096984265" name="Болт ГОСТ 15589-70 М10x30.020">
+					<transform>-0.49999997 4.3711367e-08 -0.86602551 0.0 0.86602551 -2.1245228e-10 -0.49999997 0.0 -2.2039657e-08 -1 -3.7748947e-08 0.0 58.456707 -117.00001 149.75002 1.0</transform>
+					<node type="ObjectMeshStatic" id="333366164" immovable="1" name="New.017">
+						<mesh_name>guid://1a046cb25c95b12574d8a8c01dde03d4d08cb967</mesh_name>
+						<surface name="RGBA128128128255.003" intersection="1" material="cc6ed7164cecb8be465c13f977ce1c0dd1e3fe59"/>
+						<transform>0.99999994 -1.4901161e-07 -2.8421709e-14 0.0 1.4901161e-07 0.99999994 0 0.0 8.5265128e-14 1.4210855e-14 0.99999994 0.0 0 3.4332275e-05 -8.2235783e-07 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="438295011" name="Болт ГОСТ 15589-70 М10x30.021">
+					<transform>0.49999994 -6.8918439e-08 -0.86602563 0.0 0.86602563 -6.3991877e-07 0.49999994 0.0 -5.8864515e-07 -1 -2.6027419e-07 0.0 58.456707 -117.00002 217.24998 1.0</transform>
+					<node type="ObjectMeshStatic" id="134772198" immovable="1" name="New.019">
+						<mesh_name>guid://34f46b0f34f78bc2d7b4f299183b9eee0082679a</mesh_name>
+						<surface name="RGBA128128128255.004" intersection="1" material="a7ad8412ec62aa1c7ceb128539ecf46a728465e5"/>
+						<transform>1 0 -5.6843419e-14 0.0 0 1 1.1368684e-13 0.0 0 5.6843419e-14 1.0000001 0.0 -1.5258789e-05 0 1.8190636e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="122459149" name="Болт ГОСТ 15589-70 М10x30.022">
+					<transform>1 -8.7422791e-08 8.7422777e-08 0.0 -8.7422805e-08 -2.8212997e-07 1 0.0 -8.7422762e-08 -1 -2.8212997e-07 0.0 -1.0228463e-05 -117.00002 251 1.0</transform>
+					<node type="ObjectMeshStatic" id="328508936" immovable="1" name="New.031">
+						<mesh_name>guid://459d15340dd805994b35c3f27e5fe495565f9231</mesh_name>
+						<surface name="RGBA128128128255.010" intersection="1" material="5218c23a33f3d25e297b210ddf98cff8fb06286d"/>
+						<transform>1 0 -6.6966086e-15 0.0 -7.1054274e-15 1 0 0.0 4.0881876e-16 0 1 0.0 3.6379788e-12 4.5776367e-05 3.3292308e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="736793031" name="Болт ГОСТ 15589-70 М10x30.023">
+					<transform>0.49999979 -1.850438e-08 0.86602569 0.0 -0.86602569 -4.8849813e-07 0.49999979 0.0 4.1379968e-07 -1 -2.6027419e-07 0.0 -58.456726 -117.00001 397.25006 1.0</transform>
+					<node type="ObjectMeshStatic" id="702325882" immovable="1" name="New.021">
+						<mesh_name>guid://bfea00d9e147900de8cd0f73f8ec51b5fa51e5dc</mesh_name>
+						<surface name="RGBA128128128255.005" intersection="1" material="9b5f6c4ed4af1b5875b8e751c4fd1c702165a9b1"/>
+						<transform>1 2.9802322e-08 5.6843419e-14 0.0 -2.9802322e-08 1 1.1368684e-13 0.0 -2.8421709e-14 -8.5265128e-14 1.0000001 0.0 6.1035156e-05 3.0517578e-05 9.519048e-06 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1444276625" name="Болт ГОСТ 15589-70 М12x70">
+					<transform>-1 -1.5099583e-07 -1.2248774e-16 0.0 1.5099583e-07 -1 -8.5265128e-14 0.0 -1.2247249e-16 -8.5265128e-14 1 0.0 -82.048828 -82.999992 234.50003 1.0</transform>
+					<node type="ObjectMeshStatic" id="633640380" immovable="1" name="New.005">
+						<mesh_name>guid://c00c4d866a3f29fdb4424e74bca4c5b606a9478b</mesh_name>
+						<surface name="RGBA128128128255_394" intersection="1" material="b006e732348bfa1edcc79d2504d9944327fd5085"/>
+						<transform>1 2.842173e-14 0 0.0 -2.8421691e-14 1 -5.6843419e-14 0.0 0 5.6843419e-14 1 0.0 1.5258789e-05 1.3917102e-05 1.5258789e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="443512299" name="Болт ГОСТ 15589-70 М12x70.001">
+					<transform>-1 1.7484554e-07 -1.509958e-07 0.0 1.7484554e-07 1 1.1368684e-13 0.0 1.5099579e-07 8.5265128e-14 -1 0.0 -82.048805 83.000023 234.49998 1.0</transform>
+					<node type="NodeDummy" id="17207886" name="_12x701558970">
+						<transform>1 3.3881318e-21 1.4210855e-14 0.0 -3.3881318e-21 1 -5.6843419e-14 0.0 -1.4210855e-14 5.6843419e-14 1 0.0 7.6293945e-06 2.0383144e-05 1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="833451349" immovable="1" name="New.008">
+							<mesh_name>guid://a57ed7b3e10ed44fbb04a3ddee1ce5fa021bf76e</mesh_name>
+							<surface name="RGBA128128128255_400.001" intersection="1" material="1729daea09922895979f64fdc23e7352e791dc5d"/>
+							<transform>1 0 2.8421709e-14 0.0 0 1 -5.6843419e-14 0.0 -2.8421709e-14 5.6843419e-14 1 0.0 1.5258789e-05 5.1243624e-06 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1414186672" name="Болт ГОСТ 15589-70 М12x70.002">
+					<transform>1 -1.7484554e-07 -1.320048e-14 0.0 -1.7484554e-07 -1 -1.5099582e-07 0.0 1.3200466e-14 1.5099582e-07 -1 0.0 82.048805 -83.000008 234.50003 1.0</transform>
+					<node type="ObjectMeshStatic" id="915745359" immovable="1" name="New.007">
+						<mesh_name>guid://2023fa28aa92576baae438c6faf6d1eca62e57f5</mesh_name>
+						<surface name="RGBA128128128255_400" intersection="1" material="cbb4056e6c8792f538698ff17a5a7beee0418251"/>
+						<transform>1 1.6155871e-27 3.3881318e-21 0.0 0 1 0 0.0 -3.3881318e-21 0 1 0.0 2.2888184e-05 1.2872901e-05 -1.5258789e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="311726946" name="Болт ГОСТ 15589-70 М12x70.003">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 82.048828 83.000008 234.49998 1.0</transform>
+					<node type="NodeDummy" id="1162181465" name="_12x701558970.001">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 1.5258789e-05 2.1296069e-05 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="2077011172" immovable="1" name="New.009">
+							<mesh_name>guid://0cedb61dabe8b55ef01c5a572d6ada61bac208d0</mesh_name>
+							<surface name="RGBA128128128255_394.001" intersection="1" material="e13903a66abe40d1dd00c849780fbcd210284aa9"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 1.5258789e-05 6.0372768e-06 -1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1962578675" name="Болт ГОСТ 15589-70 М6x16">
+					<transform>-0.63130438 1.4261317e-07 -0.77553523 0.0 1.4261309e-07 1 6.7799533e-08 0.0 0.77553523 -6.779932e-08 -0.63130438 0.0 -113.65926 -28.749989 370.39563 1.0</transform>
+					<node type="ObjectMeshStatic" id="1567636406" immovable="1" name="New.001">
+						<mesh_name>guid://a5d7939af70bcd51c569e768a804c4f5e41c45ef</mesh_name>
+						<surface name="RGBA128128128255_422" intersection="1" material="f86c7ffeecb87add66881a41f0abddb5414034a1"/>
+						<transform>0.99999988 0 -2.9802322e-08 0.0 0 1.0000001 0 0.0 2.9802322e-08 1.4210855e-14 0.99999988 0.0 -3.0517578e-05 -9.7752491e-06 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="129138589" name="Болт ГОСТ 15589-70 М6x16.001">
+					<transform>0.63130319 3.2232478e-08 0.77553606 0.0 3.2232435e-08 1 -6.7799448e-08 0.0 -0.77553606 6.7799434e-08 0.63130319 0.0 -77.359261 -28.749992 414.98892 1.0</transform>
+					<node type="NodeDummy" id="900529240" name="_6x161558970.001">
+						<transform>1.0000001 -1.4210855e-14 -8.9406967e-08 0.0 1.4210855e-14 1 1.4210855e-14 0.0 8.9406967e-08 -5.6843419e-14 1.0000001 0.0 0 -1.1122538e-06 -9.1552734e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="123392983" immovable="1" name="New.003">
+							<mesh_name>guid://c459c697304e2c40b127e1615b03b45bea12ba82</mesh_name>
+							<surface name="RGBA128128128255_416" intersection="1" material="339f2436235efbd9d70220991c24dfa51c9d9af9"/>
+							<transform>1 -1.4210855e-14 -5.9604645e-08 0.0 0 1 2.8421709e-14 0.0 5.9604645e-08 -1.4210855e-14 1 0.0 6.1035156e-05 -8.7416265e-06 -3.0517578e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2087870282" name="Болт ГОСТ 15589-70 М6x16.002">
+					<transform>0.63130319 -1.4261305e-07 0.77553606 0.0 -2.5510317e-08 -1 -1.6312367e-07 0.0 0.77553606 8.3196255e-08 -0.63130319 0.0 -77.359245 28.750006 414.98892 1.0</transform>
+					<node type="NodeDummy" id="1852786209" name="_6x161558970">
+						<transform>1.0000001 -2.8421709e-14 8.9406967e-08 0.0 0 1 0 0.0 -8.9406967e-08 -5.6843419e-14 1.0000001 0.0 3.0517578e-05 1.2910459e-07 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="121612556" immovable="1" name="New.002">
+							<mesh_name>guid://ddae465ce8a0118b6e9752da288b280acc6437f9</mesh_name>
+							<surface name="RGBA128128128255_422.001" intersection="1" material="bccaa07a49257d5f6f35ee4ddd275be99380f5ad"/>
+							<transform>1 0 5.9604645e-08 0.0 -5.6843419e-14 1 5.6843419e-14 0.0 -5.9604645e-08 2.8421709e-14 1 0.0 -9.1552734e-05 1.2914825e-07 6.1035156e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2050052347" name="Болт ГОСТ 15589-70 М6x16.003">
+					<transform>-0.63130385 6.3091775e-08 -0.77553546 0.0 -1.832281e-07 -1 6.7799348e-08 0.0 -0.77553546 1.8490185e-07 0.63130385 0.0 -113.65925 28.750008 370.39566 1.0</transform>
+					<node type="ObjectMeshStatic" id="2142704158" immovable="1" name="New.163">
+						<mesh_name>guid://6afd37a176cb552fa77d8b7b10e3256c03240104</mesh_name>
+						<surface name="RGBA128128128255_416.001" intersection="1" material="334bfb0264f6bcfacb67a3b5e89b3929bf40d715"/>
+						<transform>1.0000001 4.2632564e-14 -2.0861626e-07 0.0 -2.8421709e-14 1.0000002 -4.2632564e-14 0.0 2.0861626e-07 4.2632564e-14 1.0000001 0.0 1.5258789e-05 1.6742415e-06 0 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1860227813" name="Вал быстроходный">
+					<transform>3.1391647e-07 1 8.5265128e-14 0.0 -1 3.1391647e-07 -8.0731049e-16 0.0 -8.0734268e-16 -8.5265128e-14 1 0.0 2.069734e-05 236.75002 363.50006 1.0</transform>
+					<node type="NodeDummy" id="171828992" name="_23050007">
+						<transform>1 -2.8421691e-14 5.6843419e-14 0.0 2.8421726e-14 1 0 0.0 -5.6843419e-14 -6.7762636e-21 1 0.0 -4.2571992e-06 -1.6370905e-11 -3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="2057154143" immovable="1" name="New.066">
+							<mesh_name>guid://634212ee4768d8a99138279c96dba81ad70e9893</mesh_name>
+							<surface name="RGBA255204153255" intersection="1" material="96ca0cdaa2f835338acda52d7f7c5652f583ec8d"/>
+							<transform>1 -2.8421691e-14 2.8421709e-14 0.0 2.8421726e-14 1 0 0.0 -2.8421709e-14 0 1 0.0 2.6260386e-05 -5.4569682e-12 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1362208818" name="Вал тихоходный">
+					<transform>3.1391653e-07 -1 -8.5265128e-14 0.0 1 3.1391653e-07 -8.0730371e-16 0.0 8.0732743e-16 -8.5265128e-14 1 0.0 -2.1003321e-05 -240.25003 183.5 1.0</transform>
+					<node type="NodeDummy" id="299526633" name="_23050008">
+						<transform>1 -3.1717791e-20 -5.6843419e-14 0.0 -3.1717795e-20 1 1.3552527e-20 0.0 5.6843419e-14 -1.3552527e-20 1 0.0 9.2643022e-06 1.8189894e-12 1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="41560628" immovable="1" name="New.064">
+							<mesh_name>guid://b7b8dbbb80960e12ddeeef2540f4884cdf5244d6</mesh_name>
+							<surface name="RGBA153204255255" intersection="1" material="51784f226af1b799ef07fb55ad5d926e13adceb5"/>
+							<transform>1 5.6843388e-14 -2.8421709e-14 0.0 -5.6843453e-14 1 -6.7762636e-21 0.0 2.8421709e-14 -6.7762636e-21 1 0.0 -5.9945014e-06 1.6370905e-11 4.5776367e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="679989251" name="Зубчатое колесо">
+					<transform>1 1.4210861e-14 4.4409599e-16 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -4.4409599e-16 -8.5265128e-14 1 0.0 3.9340248e-06 45.000011 183.5 1.0</transform>
+					<node type="NodeDummy" id="947959174" name="_23050009">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -6.7762636e-21 -5.6843419e-14 1 0.0 4.5474735e-13 2.1798223e-06 1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="492932909" immovable="1" name="New.063">
+							<mesh_name>guid://af93edd014e45b8c5fbee62e29e8e9a013efb63d</mesh_name>
+							<surface name="RGBA204153255255" intersection="1" material="fd224f2690c9854d39f915c9f51eb72a059e5829"/>
+							<transform>1 1.4210861e-14 3.3881318e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 3.3881318e-21 -2.8421709e-14 1 0.0 0 -1.6348604e-06 4.5776367e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="349447848" name="Кольцо распорное">
+					<transform>0.99556118 3.8808778e-10 -0.094116151 0.0 3.8802739e-10 1 8.2279712e-09 0.0 0.094116151 -8.2279712e-09 0.99556118 0.0 4.3820669e-06 50.125011 183.5 1.0</transform>
+					<node type="NodeDummy" id="419682791" name="_23050010">
+						<transform>1 3.5527137e-15 2.2351742e-08 0.0 -5.3290705e-15 1 2.8421709e-14 0.0 -2.2351742e-08 -2.8421709e-14 1 0.0 -3.8146973e-06 -1.1569144e-05 6.1035156e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1375866394" immovable="1" name="New.056">
+							<mesh_name>guid://20ecc9650121d0b7617286dfaf11e7778e2c8278</mesh_name>
+							<surface name="RGBA216216216255" intersection="1" material="c712da42d22164426cca0df56f92b86ed0270155"/>
+							<transform>1 -5.3290705e-15 1.4901161e-08 0.0 0 1 2.8421709e-14 0.0 -1.4901161e-08 0 1 0.0 0 -1.1569129e-05 4.5776367e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="414320305" name="Корпус верхняя часть">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 2.7753841e-14 -2.1827873e-11 183.5 1.0</transform>
+					<node type="NodeDummy" id="325898332" name="_23050002">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 3.6379788e-12 1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1828073483" immovable="1" name="New.166">
+							<mesh_name>guid://9d3cdf8281a6bd986cb90310d0672561ee656377</mesh_name>
+							<surface name="RGBA144144144255_75" intersection="1" material="5de1ccba4b1392520565918d3d2969e81aee98ed"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 -8.6736174e-19 0 1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="220644846" name="Корпус нижняя часть">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 0 0 0 1.0</transform>
+					<node type="NodeDummy" id="780260469" name="_23050001">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 0 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="320494416" immovable="1" name="New.032">
+							<mesh_name>guid://64c1fb1f7b2e60f67ca651294dc2add673d56a6a</mesh_name>
+							<surface name="RGBA144144144255" intersection="1" material="a0ea59f68401133a20f49759d152e44680fa71b9"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 0 0 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="536311407" name="Крышка накладная без выреза Б">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 -1.0403309e-05 -119.00002 363.5 1.0</transform>
+					<node type="NodeDummy" id="101134594" name="_23050004">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 3.372159e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="830815353" immovable="1" name="New.158">
+							<mesh_name>guid://cbc4248460e41703462006c208daaeb28b0596c1</mesh_name>
+							<surface name="RGBA144144144255_229" intersection="1" material="74883e924ae12f5bfece7305bc15d9721a484665"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 0 3.3721662e-06 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1042037636" name="Крышка накладная без выреза Т">
+					<transform>-1 1.5099579e-07 1.0164395e-20 0.0 -1.5099579e-07 -1 -8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 1.0403311e-05 119.00002 183.5 1.0</transform>
+					<node type="NodeDummy" id="1937281299" name="_23050006">
+						<transform>1 -1.421086e-14 0 0.0 1.421085e-14 1 -5.6843419e-14 0.0 1.6940659e-21 5.6843419e-14 1 0.0 0 -5.9945305e-06 4.5776367e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1312219990" immovable="1" name="New.160">
+							<mesh_name>guid://b54cef6967290c5e87d370837948d8543ea1812c</mesh_name>
+							<surface name="RGBA144144144255_228" intersection="1" material="9292164ace690b28c5980edd32968b7ddb0f863d"/>
+							<transform>1 -1.0658146e-14 0 0.0 1.0658136e-14 1 -2.8421709e-14 0.0 0 2.8421709e-14 1 0.0 9.094947e-13 1.6348531e-06 1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1194508989" name="Крышка накладная с вырезом Б">
+					<transform>-1 1.5099579e-07 1.0164395e-20 0.0 -1.5099579e-07 -1 -8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 1.0403309e-05 119 363.50006 1.0</transform>
+					<node type="NodeDummy" id="403645688" name="_23050003">
+						<transform>1 -1.421086e-14 0 0.0 1.421085e-14 1 -5.6843419e-14 0.0 1.6940659e-21 5.6843419e-14 1 0.0 6.3664629e-12 -3.3721954e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="438739959" immovable="1" name="New.164">
+							<mesh_name>guid://1ca24d569186481b84cfadc4ef412a6561660a9b</mesh_name>
+							<surface name="RGBA144144144255_226" intersection="1" material="68e6603eb617c266bf78218165e97ac9a9719be1"/>
+							<transform>1 -1.0658146e-14 0 0.0 1.0658136e-14 1 -2.8421709e-14 0.0 0 2.8421709e-14 1 0.0 3.6379788e-12 -3.3722099e-06 3.0517578e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2027466986" name="Крышка накладная с вырезом Т">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 -1.0403308e-05 -119.00001 183.49998 1.0</transform>
+					<node type="NodeDummy" id="2093427521" name="_23050005">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 -1.6348858e-06 4.5776367e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="656477100" immovable="1" name="New.162">
+							<mesh_name>guid://aa3148c3ec2a9c240f5acb6d0b2164e2dffa3f3e</mesh_name>
+							<surface name="RGBA144144144255_227" intersection="1" material="15c0410673423dbd6489ac2995bed1b17b299e89"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 0 -1.6348749e-06 1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="126817051" name="Люк">
+					<transform>0.63130319 3.2232478e-08 0.77553606 0.0 3.2232435e-08 1 -6.7799448e-08 0.0 -0.77553606 6.7799434e-08 0.63130319 0.0 -91.631584 8.0106765e-06 389.5358 1.0</transform>
+					<node type="NodeDummy" id="2113056190" name="_23050013">
+						<transform>1.0000001 -1.4210855e-14 -8.9406967e-08 0.0 1.4210855e-14 1 1.4210855e-14 0.0 8.9406967e-08 -5.6843419e-14 1.0000001 0.0 9.1552734e-05 -2.1827873e-11 9.1552734e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1250523653" immovable="1" name="New.059">
+							<mesh_name>guid://77b95e787e69471f92a90896708d74ef7e64dd85</mesh_name>
+							<surface name="RGBA144144144255_246" intersection="1" material="4cc4cfb69e7f859054414e19a1b69dd312f78879"/>
+							<transform>1 -1.4210855e-14 -5.9604645e-08 0.0 0 1 2.8421709e-14 0.0 5.9604645e-08 -1.4210855e-14 1 0.0 4.5776367e-05 -2.1827873e-11 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="914695072" name="Манжета ГОСТ 8752-79 1.1-50х70-1">
+					<transform>-5.7720634e-08 -1 -8.7890982e-08 0.0 0.83975279 -7.489831e-10 -0.54296923 0.0 0.54296923 -1.0514722e-07 0.83975279 0.0 9.2668115e-06 106 363.50006 1.0</transform>
+					<node type="NodeDummy" id="134447743" name="_1150x701875279">
+						<transform>0.99999988 -1.4210855e-14 2.8421709e-14 0.0 1.4210855e-14 0.99999988 5.9604645e-08 0.0 -2.8421709e-14 -5.9604645e-08 0.99999988 0.0 2.826433e-06 0 0 1.0</transform>
+						<node type="NodeDummy" id="1224879570" name="New.152">
+							<transform>1.0000001 -4.2632564e-14 0 0.0 1.4210855e-14 0.99999994 -2.9802322e-08 0.0 0 2.9802322e-08 0.99999994 0.0 -4.2949963e-05 1.5258789e-05 0 1.0</transform>
+							<node type="NodeDummy" id="1229910793" name="New.153">
+								<transform>0.99999988 1.4210855e-14 -2.8421709e-14 0.0 0 0.9999997 0 0.0 0 0 0.9999997 0.0 -2.006178e-05 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="640147668" immovable="1" name="New.154">
+									<mesh_name>guid://21ae6dad643be8aa94b2ac671f43aa5379ce3120</mesh_name>
+									<surface name="RGBA135135145255" intersection="1" material="233936222ff289d2d1ffa655d11878dde2a279b5"/>
+									<transform>0.99999982 -2.8421709e-14 2.8421709e-14 0.0 1.4210855e-14 1 0 0.0 0 0 1 0.0 3.3343953e-05 0 6.1035156e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="79549987" name="New2">
+							<transform>1.0000001 -4.2632564e-14 0 0.0 1.4210855e-14 0.99999994 -2.9802322e-08 0.0 0 2.9802322e-08 0.99999994 0.0 -4.2949963e-05 1.5258789e-05 0 1.0</transform>
+							<node type="NodeDummy" id="114279718" name="New.148">
+								<transform>0.99999988 1.4210855e-14 -2.8421709e-14 0.0 0 0.9999997 0 0.0 0 0 0.9999997 0.0 -2.006178e-05 0 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="507451981" immovable="1" name="New.149">
+									<mesh_name>guid://aa49f06a7986541c9d2a9bb8afee569a5f9a31ff</mesh_name>
+									<surface name="RGBA135135145255_231" intersection="1" material="c680456ae6dc07d8397db57dfa7b25c083132cdd"/>
+									<transform>0.99999982 -2.8421709e-14 2.8421709e-14 0.0 1.4210855e-14 1 0 0.0 0 0 1 0.0 3.3343953e-05 0 6.1035156e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2074277704" name="Манжета ГОСТ 8752-79 1.1-60х85-1">
+					<transform>-1.9357856e-08 1 6.053935e-08 0.0 -0.72142792 -5.5888179e-08 0.69248945 0.0 0.69248945 -3.0269675e-08 0.72142792 0.0 -9.2668124e-06 -105.99999 183.49998 1.0</transform>
+					<node type="NodeDummy" id="407122439" name="_1160x851875279.002">
+						<transform>1 -4.2632564e-14 -2.8421709e-14 0.0 -1.4210855e-14 0.99999988 -1.4901161e-07 0.0 -2.8421709e-14 1.4901161e-07 0.99999988 0.0 1.844659e-06 7.6293945e-06 0 1.0</transform>
+						<node type="NodeDummy" id="109266874" name="New.142">
+							<transform>0.99999988 4.2632564e-14 -2.8421709e-14 0.0 8.5265128e-14 1.0000001 -1.7881393e-07 0.0 1.1368684e-13 1.7881393e-07 1.0000001 0.0 3.2362244e-05 0 0 1.0</transform>
+							<node type="NodeDummy" id="1624749009" name="New.143">
+								<transform>0.99999988 -4.2632564e-14 0 0.0 -2.8421709e-14 0.99999976 -5.9604645e-08 0.0 0 5.9604645e-08 0.99999976 0.0 3.2362215e-05 7.6293945e-06 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="678517500" immovable="1" name="New.144">
+									<mesh_name>guid://fd3d28a74ea84803fa5d61f1734837ed69161752</mesh_name>
+									<surface name="RGBA135135145255_232" intersection="1" material="48c726b6b6dd519e8dfaa919bfd72c2d022e6379"/>
+									<transform>0.99999988 -2.8421709e-14 -5.6843419e-14 0.0 7.1054274e-14 0.99999994 -1.1920929e-07 0.0 5.6843419e-14 1.1920929e-07 0.99999994 0.0 2.4732843e-05 2.2888184e-05 -1.5258789e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1460468267" name="New1.002">
+							<transform>0.99999988 4.2632564e-14 -2.8421709e-14 0.0 8.5265128e-14 1.0000001 -1.7881393e-07 0.0 1.1368684e-13 1.7881393e-07 1.0000001 0.0 3.2362244e-05 0 0 1.0</transform>
+							<node type="NodeDummy" id="1106758030" name="New.140">
+								<transform>0.99999988 -4.2632564e-14 0 0.0 -2.8421709e-14 0.99999976 -5.9604645e-08 0.0 0 5.9604645e-08 0.99999976 0.0 3.2362215e-05 7.6293945e-06 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="2133902229" immovable="1" name="New.141">
+									<mesh_name>guid://daad4fac36521c320f857faa902afcd9a6dace89</mesh_name>
+									<surface name="RGBA135135145255_233" intersection="1" material="70202afac55aa770374adecd9f045d7c436fe62d"/>
+									<transform>0.99999988 -2.8421709e-14 -5.6843419e-14 0.0 7.1054274e-14 0.99999994 -1.1920929e-07 0.0 5.6843419e-14 1.1920929e-07 0.99999994 0.0 2.4732843e-05 2.2888184e-05 -1.5258789e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="962805744" name="New2.042">
+							<transform>0.99999988 4.2632564e-14 -2.8421709e-14 0.0 8.5265128e-14 1.0000001 -1.7881393e-07 0.0 1.1368684e-13 1.7881393e-07 1.0000001 0.0 3.2362244e-05 0 0 1.0</transform>
+							<node type="NodeDummy" id="1885524623" name="New.138">
+								<transform>0.99999988 -4.2632564e-14 0 0.0 -2.8421709e-14 0.99999976 -5.9604645e-08 0.0 0 5.9604645e-08 0.99999976 0.0 3.2362215e-05 7.6293945e-06 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="1632607906" immovable="1" name="New.139">
+									<mesh_name>guid://b226483126e4bfd5d180de8bd2c9b68d0f370654</mesh_name>
+									<surface name="RGBA135135145255_234" intersection="1" material="78c6127ea8d420a16045f2c1fb3af23c8b51cd21"/>
+									<transform>0.99999988 -2.8421709e-14 -5.6843419e-14 0.0 7.1054274e-14 0.99999994 -1.1920929e-07 0.0 5.6843419e-14 1.1920929e-07 0.99999994 0.0 2.4732843e-05 2.2888184e-05 -1.5258789e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1686146457" name="Маслоуказатель">
+					<transform>0.70708281 0.0082354033 0.70708287 0.0 -0.0058232681 0.99996626 -0.0058233524 0.0 -0.70710683 5.9552121e-08 0.70710671 0.0 -189.98528 1.6609032e-05 98.485283 1.0</transform>
+					<node type="NodeDummy" id="1666325028" name="_23050012">
+						<transform>0.99999988 -4.6566129e-10 2.9802322e-08 0.0 4.6566129e-10 0.99999994 -4.6566129e-10 0.0 2.9802322e-08 -4.6566129e-10 0.99999988 0.0 -7.6293945e-06 -5.9604645e-08 -3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="193503027" immovable="1" name="New.058">
+							<mesh_name>guid://845c9cbe658719bdd67780ecfab4a9c38cf3bda3</mesh_name>
+							<surface name="RGBA144144144255_267" intersection="1" material="aa1a23fa84516ad7af2e93cd983e8eb2e5ff9b2d"/>
+							<transform>0.99999988 0 0 0.0 -9.3132257e-10 1 0 0.0 -8.9406967e-08 0 0.99999994 0.0 7.6293945e-06 -2.9802322e-07 -6.1035156e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1304976118" name="Подшипник ГОСТ 27365-87 7512А">
+					<transform>1.5060064e-06 -1 6.5054166e-09 0.0 0.99996442 1.5060077e-06 0.0084362468 0.0 -0.0084362468 -6.1998549e-09 0.99996442 0.0 -7.4309332e-06 -84.999985 183.50003 1.0</transform>
+					<node type="NodeDummy" id="1709151709" name="New.082">
+						<transform>1 -2.2759572e-13 2.8421709e-14 0.0 3.4039438e-13 1.0000001 0 0.0 2.8421709e-14 0 1.0000001 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="NodeDummy" id="554999192" name="New.083">
+							<transform>1 2.2715163e-13 -2.8421709e-14 0.0 -1.5543122e-15 1.0000002 1.8626451e-09 0.0 2.8421709e-14 -1.8626451e-09 1.0000002 0.0 2.8286631e-06 0 -4.5776367e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="85820439" immovable="1" name="New.084">
+								<mesh_name>guid://0cba3ecb3d3561a1d00758b5a0ee942e074986a6</mesh_name>
+								<surface name="RGBA135135145255_238" intersection="1" material="19ffa8e2ffd36a7bbcb486156339a63025109975"/>
+								<transform>0.99999976 3.4083847e-13 -5.6843419e-14 0.0 1.1080026e-13 1.0000001 1.8626451e-09 0.0 0 -1.8626451e-09 1.0000001 0.0 -2.7688926e-05 1.1920929e-07 1.5258789e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="667865738" name="New1.023">
+						<transform>1 -2.2759572e-13 2.8421709e-14 0.0 3.4039438e-13 1.0000001 0 0.0 2.8421709e-14 0 1.0000001 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="NodeDummy" id="961323105" name="New.080">
+							<transform>1 2.2715163e-13 -2.8421709e-14 0.0 -1.5543122e-15 1.0000002 1.8626451e-09 0.0 2.8421709e-14 -1.8626451e-09 1.0000002 0.0 2.8286631e-06 0 -4.5776367e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1454554700" immovable="1" name="New.081">
+								<mesh_name>guid://8b0cec20b7967f3a69723ffe5b2bc2d80d06edcd</mesh_name>
+								<surface name="RGBA135135145255_239.011" intersection="1" material="5a95d4e6e18337326a849c89bb897328f451bee9"/>
+								<transform>0.99999976 3.4083847e-13 -5.6843419e-14 0.0 1.1080026e-13 1.0000001 1.8626451e-09 0.0 0 -1.8626451e-09 1.0000001 0.0 -2.7688926e-05 1.1920929e-07 1.5258789e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1891689787" name="New10.002">
+						<transform>1 -1.3113437e-07 7.5710176e-08 0.0 -1.3113409e-07 -0.50000006 0.86602539 0.0 -7.5710588e-08 -0.86602539 -0.50000006 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="877861214" immovable="1" name="New.070">
+							<mesh_name>guid://d511c2f57514b9fdc070eaefe76709e3e18db4c8</mesh_name>
+							<surface name="RGBA135135145255_239.003" intersection="1" material="227a4f4a1518c7abf61903dda134dee24faa7b3d"/>
+							<transform>1.0000001 4.2632564e-14 -1.1368684e-13 0.0 -1.7053026e-13 0.99999976 1.1920929e-07 0.0 1.7053026e-13 -1.1920929e-07 0.99999976 0.0 -6.3702246e-06 4.5776367e-05 -1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="2062594341" name="New11">
+						<transform>1 -8.7423096e-08 8.742272e-08 0.0 -8.7422691e-08 -2.8125942e-07 1.0000001 0.0 -8.7423054e-08 -1.0000001 -2.8125942e-07 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="769241152" immovable="1" name="New.069">
+							<mesh_name>guid://80e866522d1f345a6fd75160d6632c19ce30d187</mesh_name>
+							<surface name="RGBA135135145255_239.002" intersection="1" material="811f27cebe19b3c245d3e4d103473e01afc2e731"/>
+							<transform>1 2.8421709e-14 -9.8254738e-14 0.0 1.4210855e-14 1.0000002 0 0.0 1.6764368e-14 0 1.0000002 0.0 3.4760233e-06 -1.5258789e-05 -4.7683716e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="49702559" name="New12.001">
+						<transform>1 -4.3711612e-08 7.5710176e-08 0.0 -4.3711168e-08 0.50000006 0.86602551 0.0 -7.5710531e-08 -0.86602551 0.50000006 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="358384498" immovable="1" name="New.068">
+							<mesh_name>guid://4e7f6f2fd01facced0be33b98cbf1f489e94613a</mesh_name>
+							<surface name="RGBA135135145255_239.001" intersection="1" material="07741792ba35968db6488805843f02756bbf5b65"/>
+							<transform>1.0000002 7.1054274e-14 -1.1368684e-13 0.0 -4.2632564e-14 1 8.9406967e-08 0.0 1.0658141e-13 -8.9406967e-08 1 0.0 -2.1493703e-05 -4.5776367e-05 1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="77794345" name="New13.004">
+						<transform>1 -1.1712564e-08 4.3711424e-08 0.0 -1.1712331e-08 0.86602533 0.50000012 0.0 -4.3711509e-08 -0.50000012 0.86602533 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="529524596" immovable="1" name="New.067">
+							<mesh_name>guid://0b2c67d463c1dc4ea6515d92cbf11124e75eff51</mesh_name>
+							<surface name="RGBA135135145255_239" intersection="1" material="1e13c296d292576895258179ddde6e89b30e2bd9"/>
+							<transform>1 4.9737992e-14 2.8421709e-14 0.0 -5.6843419e-14 1.0000001 2.9802322e-08 0.0 -2.8421709e-14 -2.9802322e-08 1.0000001 0.0 2.6090027e-05 -7.6293945e-06 4.5776367e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1196026947" name="New2.010">
+						<transform>1 -2.2759572e-13 2.8421709e-14 0.0 3.4039438e-13 1.0000001 0 0.0 2.8421709e-14 0 1.0000001 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="NodeDummy" id="1641915590" name="New.078">
+							<transform>1 2.2715163e-13 -2.8421709e-14 0.0 -1.5543122e-15 1.0000002 1.8626451e-09 0.0 2.8421709e-14 -1.8626451e-09 1.0000002 0.0 2.8286631e-06 0 -4.5776367e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="464336237" immovable="1" name="New.079">
+								<mesh_name>guid://5f1a61f9f54a3d3f541bf5932ffa4c91c4e5307c</mesh_name>
+								<surface name="RGBA135135145255_240" intersection="1" material="05b6702a501f4768e1066d3d4155b399fb2f649d"/>
+								<transform>0.99999976 3.4083847e-13 -5.6843419e-14 0.0 1.1080026e-13 1.0000001 1.8626451e-09 0.0 0 -1.8626451e-09 1.0000001 0.0 -2.7688926e-05 1.1920929e-07 1.5258789e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1596528616" name="New3.013">
+						<transform>1 -1.1712572e-08 -4.3711424e-08 0.0 -1.1712288e-08 0.86602491 -0.50000036 0.0 4.3711509e-08 0.50000036 0.86602491 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1186175527" immovable="1" name="New.077">
+							<mesh_name>guid://31b4a1260d0cf1a9b7924114f1606c06497fd1ab</mesh_name>
+							<surface name="RGBA135135145255_239.010" intersection="1" material="6e2b9eae7fd106304a0a0c31aa95c3378bc55e91"/>
+							<transform>1.0000004 5.6843419e-14 0 0.0 -2.8421709e-13 1.0000001 -5.9604645e-08 0.0 -1.4210855e-13 5.9604645e-08 1.0000001 0.0 -5.210266e-06 -7.6293945e-06 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1892176218" name="New4.011">
+						<transform>1 -4.3711605e-08 -7.5710375e-08 0.0 -4.3711324e-08 0.5 -0.86602539 0.0 7.5710503e-08 0.86602539 0.5 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="953086193" immovable="1" name="New.076">
+							<mesh_name>guid://9b09ddd3580891b46337b6fd9ec95f6c5f29bb0e</mesh_name>
+							<surface name="RGBA135135145255_239.009" intersection="1" material="5108c47248ac1e8a65cbcd65e668a128594dc0c5"/>
+							<transform>1.0000002 -5.6843419e-14 2.1316282e-13 0.0 1.1368684e-13 1.0000005 5.9604645e-08 0.0 1.4210855e-14 -5.9604645e-08 1.0000005 0.0 -3.4019591e-05 -4.5776367e-05 7.6293945e-06 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="444216732" name="New5.005">
+						<transform>1 -8.7422997e-08 -8.7422762e-08 0.0 -8.7422791e-08 -2.8312206e-07 -1.0000001 0.0 8.7423096e-08 1.0000001 -2.8312206e-07 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="37475403" immovable="1" name="New.075">
+							<mesh_name>guid://a93b36c8028dfededcfe2c6699e0f5d7f6730715</mesh_name>
+							<surface name="RGBA135135145255_239.008" intersection="1" material="1eee85766f4e476e11a844d9f69ced81c754df39"/>
+							<transform>1 0 1.2878587e-14 0.0 0 1.0000001 9.3132257e-10 0.0 -2.1560531e-13 -9.3132257e-10 1.0000001 0.0 1.9106083e-06 1.5258789e-05 3.5762787e-07 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1801559342" name="New6.003">
+						<transform>1 -1.3113447e-07 -7.5710318e-08 0.0 -1.3113439e-07 -0.50000054 -0.86602521 0.0 7.571056e-08 0.86602521 -0.50000054 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1854030517" immovable="1" name="New.074">
+							<mesh_name>guid://0779e93d1e0ae41f59656277ad2973594625ad70</mesh_name>
+							<surface name="RGBA135135145255_239.007" intersection="1" material="388ec5ba93cced597d10468dc88b259f052d4ded"/>
+							<transform>1 -1.7053026e-13 8.5265128e-14 0.0 1.1368684e-13 1 1.1920929e-07 0.0 -9.9475983e-14 -1.1920929e-07 1 0.0 3.9920851e-06 3.0517578e-05 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1129149584" name="New7.001">
+						<transform>1 -1.6313341e-07 -4.3711452e-08 0.0 -1.6313338e-07 -0.86602539 -0.50000006 0.0 4.3711523e-08 0.50000006 -0.86602539 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1709129391" immovable="1" name="New.073">
+							<mesh_name>guid://9d55e13a246651959f0bc408066ba894bf63620f</mesh_name>
+							<surface name="RGBA135135145255_239.006" intersection="1" material="8270a93e5186e38660bce6815336ff1489a3e0e1"/>
+							<transform>1.0000001 -7.1054274e-14 -5.6843419e-14 0.0 5.6843419e-14 0.99999976 1.1920929e-07 0.0 -2.8421709e-14 -1.1920929e-07 0.99999976 0.0 -2.8332823e-05 0 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="2060835906" name="New8">
+						<transform>1 -1.7484587e-07 2.8421709e-14 0.0 -1.7484588e-07 -1.0000001 -1.4901161e-07 0.0 2.8421709e-14 1.4901161e-07 -1.0000001 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="830435001" immovable="1" name="New.072">
+							<mesh_name>guid://3b60eeb7cdbcfdf988fde681d7635cc42103e822</mesh_name>
+							<surface name="RGBA135135145255_239.005" intersection="1" material="f3f4940207c5acf2cc2378b520eb82b7c2f3ac15"/>
+							<transform>1 -1.3411494e-13 2.8421709e-14 0.0 9.4813046e-14 1.0000002 0 0.0 2.8421709e-14 0 1.0000002 0.0 2.5579939e-06 0 4.5776367e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1444300996" name="New9.001">
+						<transform>1 -1.6313329e-07 4.3711367e-08 0.0 -1.6313335e-07 -0.86602551 0.50000012 0.0 -4.3711566e-08 -0.50000012 -0.86602551 0.0 -4.8007423e-06 -2.3841858e-07 3.0517578e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="397589843" immovable="1" name="New.071">
+							<mesh_name>guid://76780cfcebb73ec3c261407a13647d3723714919</mesh_name>
+							<surface name="RGBA135135145255_239.004" intersection="1" material="05982a06dfa19dbe5d2991298d6a16810efa0389"/>
+							<transform>1.0000002 1.4210855e-13 -4.2632564e-14 0.0 1.0658141e-13 0.99999988 5.9604645e-08 0.0 1.563194e-13 -5.9604645e-08 0.99999988 0.0 -1.9920717e-05 0 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="621585046" name="Подшипник ГОСТ 27365-87 7512А.001">
+					<transform>7.5509014e-08 1 7.2262196e-10 0.0 -0.99987268 7.5487868e-08 0.015960863 0.0 0.015960863 -1.9277309e-09 0.99987268 0.0 7.4309332e-06 84.999992 183.49998 1.0</transform>
+					<node type="NodeDummy" id="125892861" name="_75122736587">
+						<transform>0.99999982 -1.1990409e-14 2.8421709e-14 0.0 1.110223e-14 0.99999976 5.5879354e-09 0.0 -2.8421709e-14 -5.5879354e-09 0.99999976 0.0 -1.5023033e-06 -4.7683716e-07 -3.0517578e-05 1.0</transform>
+						<node type="NodeDummy" id="1373988408" name="New.101">
+							<transform>0.99999976 3.9968029e-15 -2.8421709e-14 0.0 -8.8817842e-15 0.9999997 7.4505806e-09 0.0 0 -7.4505806e-09 0.9999997 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="NodeDummy" id="1195865143" name="New.102">
+								<transform>1 -2.797762e-14 0 0.0 -6.2172489e-15 0.99999994 3.7252903e-09 0.0 0 -3.7252903e-09 0.99999994 0.0 6.1271348e-06 -9.5367432e-07 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="750568490" immovable="1" name="New.103">
+									<mesh_name>guid://207e5cc1f91dc6ebb79ed59bf384eb864fc09fa4</mesh_name>
+									<surface name="RGBA135135145255_238.001" intersection="1" material="228121eae0307b843a0feffd67bae977a1ac675d"/>
+									<transform>0.99999994 -2.0428104e-14 -5.6843419e-14 0.0 -1.1546319e-14 0.99999976 7.4505806e-09 0.0 0 -7.4505806e-09 0.99999976 0.0 -9.1316469e-06 -7.1525574e-07 0 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1615308161" name="New1.021">
+							<transform>0.99999976 3.9968029e-15 -2.8421709e-14 0.0 -8.8817842e-15 0.9999997 7.4505806e-09 0.0 0 -7.4505806e-09 0.9999997 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="NodeDummy" id="1436336364" name="New.099">
+								<transform>1 -2.797762e-14 0 0.0 -6.2172489e-15 0.99999994 3.7252903e-09 0.0 0 -3.7252903e-09 0.99999994 0.0 6.1271348e-06 -9.5367432e-07 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="1632552795" immovable="1" name="New.100">
+									<mesh_name>guid://6181fa8e6db56640a5f68e3c101ec6f49fd666b3</mesh_name>
+									<surface name="RGBA135135145255_239.023" intersection="1" material="5261fc6e2cca3d6d1b240af107e30d6fab0c7d51"/>
+									<transform>0.99999994 -2.0428104e-14 -5.6843419e-14 0.0 -1.1546319e-14 0.99999976 7.4505806e-09 0.0 0 -7.4505806e-09 0.99999976 0.0 -9.1316469e-06 -7.1525574e-07 0 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="146822398" name="New10.006">
+							<transform>0.99999976 -1.3113406e-07 7.571029e-08 0.0 -1.3113404e-07 -0.5 0.86602533 0.0 -7.5710275e-08 -0.86602533 -0.5 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="484341829" immovable="1" name="New.089">
+								<mesh_name>guid://0d3a45db68afce1c9333064516a47f0eceb87c76</mesh_name>
+								<surface name="RGBA135135145255_239.015" intersection="1" material="7b6841527b186e2bbe90a2c528fa363582bf3625"/>
+								<transform>1 -5.6843419e-14 1.4210855e-14 0.0 2.8421709e-14 1 2.9802322e-08 0.0 -1.4210855e-14 -2.9802322e-08 1 0.0 1.9634121e-05 -4.5776367e-05 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="375622880" name="New11.003">
+							<transform>0.99999976 -8.7422755e-08 8.7422791e-08 0.0 -8.7422791e-08 -2.8312206e-07 0.9999997 0.0 -8.742272e-08 -0.9999997 -2.8312206e-07 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1266571967" immovable="1" name="New.088">
+								<mesh_name>guid://49a4de7024ee1ca5dfc46dce3c8ba42364ea495d</mesh_name>
+								<surface name="RGBA135135145255_239.014" intersection="1" material="9e4d1856c15fa57007e19839513512fcc863a299"/>
+								<transform>1 0 -5.3290705e-15 0.0 -2.8421709e-14 0.99999994 5.5879354e-09 0.0 6.2172489e-15 -5.5879354e-09 0.99999994 0.0 -9.7704469e-07 0 7.1525574e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1185458450" name="New12.004">
+							<transform>0.99999976 -4.3711417e-08 7.5710375e-08 0.0 -4.3711339e-08 0.49999982 0.86602539 0.0 -7.5710361e-08 -0.86602539 0.49999982 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="153007433" immovable="1" name="New.087">
+								<mesh_name>guid://d04e00854aac54f26aec32ff65958ca4dfa4bb18</mesh_name>
+								<surface name="RGBA135135145255_239.013" intersection="1" material="afe04e9a288f3f363f8e77ed4bc4e0e82513bf4d"/>
+								<transform>0.99999988 -2.8421709e-14 0 0.0 0 1 0 0.0 0 0 1 0.0 -2.5886176e-05 0 7.6293945e-06 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="593116692" name="New13.002">
+							<transform>0.99999976 -1.1712447e-08 4.3711367e-08 0.0 -1.171243e-08 0.86602503 0.5 0.0 -4.3711339e-08 -0.5 0.86602503 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="213127779" immovable="1" name="New.086">
+								<mesh_name>guid://52a40122805482c110c893b011e920737fb00397</mesh_name>
+								<surface name="RGBA135135145255_239.012" intersection="1" material="e16f081ef17f0bfc57be55e1aee27b91c57a6041"/>
+								<transform>1 -2.8421709e-14 -2.8421709e-14 0.0 0 1 5.9604645e-08 0.0 2.8421709e-14 -5.9604645e-08 1 0.0 6.483453e-06 -3.8146973e-05 3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1821529190" name="New2.030">
+							<transform>0.99999976 3.9968029e-15 -2.8421709e-14 0.0 -8.8817842e-15 0.9999997 7.4505806e-09 0.0 0 -7.4505806e-09 0.9999997 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="NodeDummy" id="1265885325" name="New.097">
+								<transform>1 -2.797762e-14 0 0.0 -6.2172489e-15 0.99999994 3.7252903e-09 0.0 0 -3.7252903e-09 0.99999994 0.0 6.1271348e-06 -9.5367432e-07 0 1.0</transform>
+								<node type="ObjectMeshStatic" id="713984136" immovable="1" name="New.098">
+									<mesh_name>guid://a15dc73f47c34b929b959a49f077241e338c4c0a</mesh_name>
+									<surface name="RGBA135135145255_240.001" intersection="1" material="500a8e32a490acc71f2f0825ab266ad2852bbb85"/>
+									<transform>0.99999994 -2.0428104e-14 -5.6843419e-14 0.0 -1.1546319e-14 0.99999976 7.4505806e-09 0.0 0 -7.4505806e-09 0.99999976 0.0 -9.1316469e-06 -7.1525574e-07 0 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="89788999" name="New3">
+							<transform>0.99999976 -1.1712419e-08 -4.3711395e-08 0.0 -1.1712473e-08 0.86602497 -0.50000012 0.0 4.3711395e-08 0.50000012 0.86602497 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="775498490" immovable="1" name="New.096">
+								<mesh_name>guid://00badf2467560ea58666c8628a6a57212dd4cbe1</mesh_name>
+								<surface name="RGBA135135145255_239.022" intersection="1" material="3f277b36e991b19d39e97b99eb2318abd2d275f9"/>
+								<transform>1 0 1.4210855e-14 0.0 0 1 0 0.0 0 0 1 0.0 2.0960986e-05 -4.5776367e-05 -1.5258789e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="249544209" name="New4.002">
+							<transform>0.99999976 -4.3711378e-08 -7.5710375e-08 0.0 -4.3711495e-08 0.49999928 -0.86602575 0.0 7.5710339e-08 0.86602575 0.49999928 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="858742844" immovable="1" name="New.095">
+								<mesh_name>guid://4deb5889826acc9a5ce79ea3a796ba134271f3cc</mesh_name>
+								<surface name="RGBA135135145255_239.021" intersection="1" material="b136a77a47e061a94fe0394dcf4bc9e1494f40ad"/>
+								<transform>1 4.2632564e-14 1.4210855e-14 0.0 -1.4210855e-14 1.0000001 2.9802322e-08 0.0 -2.8421709e-14 -2.9802322e-08 1.0000001 0.0 7.3667943e-06 3.0517578e-05 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="470466155" name="New5.003">
+							<transform>0.99999976 -8.7422805e-08 -8.7422748e-08 0.0 -8.7422791e-08 -2.8125942e-07 -0.9999997 0.0 8.7422769e-08 0.9999997 -2.8125942e-07 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="155992270" immovable="1" name="New.094">
+								<mesh_name>guid://ecb048f6ac2b406b9e6f0864ff575b9ed2479cbb</mesh_name>
+								<surface name="RGBA135135145255_239.020" intersection="1" material="a54b36fe975c1414a9a855418a1fe97a882aefa1"/>
+								<transform>1 -2.8421709e-14 4.8849813e-15 0.0 1.4210855e-14 0.99999994 5.5879354e-09 0.0 -5.3290705e-15 -5.5879354e-09 0.99999994 0.0 5.0898307e-06 0 -7.1525574e-07 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1799246293" name="New6.005">
+							<transform>0.99999976 -1.3113412e-07 -7.5710332e-08 0.0 -1.3113416e-07 -0.50000006 -0.86602533 0.0 7.5710304e-08 0.86602533 -0.50000006 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="16841008" immovable="1" name="New.093">
+								<mesh_name>guid://784996e36c573dab85c4668d9a081c44c0c76ade</mesh_name>
+								<surface name="RGBA135135145255_239.019" intersection="1" material="43118dc255bc9889bd53237503ec6241e51c96d5"/>
+								<transform>1 2.8421709e-14 2.1316282e-14 0.0 1.4210855e-14 1.0000002 0 0.0 -1.4210855e-14 0 1.0000002 0.0 -5.1861207e-07 -9.1552734e-05 -2.2888184e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="41204431" name="New7.006">
+							<transform>0.99999976 -1.6313311e-07 -4.371141e-08 0.0 -1.6313314e-07 -0.86602551 -0.49999982 0.0 4.371131e-08 0.49999982 -0.86602551 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="486664674" immovable="1" name="New.092">
+								<mesh_name>guid://75de831896f26651d450a436420920d6ead1d4a5</mesh_name>
+								<surface name="RGBA135135145255_239.018" intersection="1" material="35134fc60c5c8cff222237e9966e977e403d8a49"/>
+								<transform>0.99999982 1.4210855e-14 2.8421709e-14 0.0 1.4210855e-14 1 -2.9802322e-08 0.0 -1.4210855e-14 2.9802322e-08 1 0.0 2.8146886e-05 1.5258789e-05 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1338630105" name="New8.002">
+							<transform>0.99999976 -1.748455e-07 -2.8421709e-14 0.0 -1.748455e-07 -0.9999997 -1.527369e-07 0.0 0 1.527369e-07 -0.9999997 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="353421156" immovable="1" name="New.091">
+								<mesh_name>guid://e67928cdcec2adc37f857c871f73d5cf87ed7dc0</mesh_name>
+								<surface name="RGBA135135145255_239.017" intersection="1" material="c63b610ad8858988c27b669d3649c95c347d5dfd"/>
+								<transform>1 -1.4210855e-14 0 0.0 -1.5099033e-14 0.99999994 7.4505806e-09 0.0 2.8421709e-14 -7.4505806e-09 0.99999994 0.0 5.6150384e-06 2.3841858e-07 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1988029299" name="New9.005">
+							<transform>0.99999976 -1.6313308e-07 4.3711339e-08 0.0 -1.6313307e-07 -0.86602533 0.4999997 0.0 -4.371141e-08 -0.4999997 -0.86602533 0.0 -9.1316688e-06 0 6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1357625910" immovable="1" name="New.090">
+								<mesh_name>guid://2938660a8ff3ca8031426058aaefe2ef0b58d61f</mesh_name>
+								<surface name="RGBA135135145255_239.016" intersection="1" material="2699e58e498c1e70a01cc3918b71f3fe3855e5f1"/>
+								<transform>0.99999994 -7.1054274e-14 8.5265128e-14 0.0 4.2632564e-14 0.99999988 -2.9802322e-08 0.0 -5.6843419e-14 2.9802322e-08 0.99999988 0.0 -2.4477613e-05 3.8146973e-05 0 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1943989277" name="Подшипник ГОСТ 27365-87 7610А">
+					<transform>-1.6321142e-07 -1 -6.5027791e-08 0.0 0.99667412 -1.5736947e-07 -0.081489921 0.0 0.081489921 -7.8111611e-08 0.99667412 0.0 -8.2177403e-06 -94.000015 363.5 1.0</transform>
+					<node type="NodeDummy" id="2141814488" name="New.117">
+						<transform>1 -2.4868996e-14 -5.6843419e-14 0.0 1.0658141e-14 0.99999988 0 0.0 1.1368684e-13 0 0.99999988 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="NodeDummy" id="598504535" name="New.118">
+							<transform>1 1.7763568e-15 2.8421709e-14 0.0 -1.0658141e-14 1 2.2351742e-08 0.0 0 -2.2351742e-08 1 0.0 -4.1215535e-06 1.9073486e-06 -6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="520783306" immovable="1" name="New.119">
+								<mesh_name>guid://c11618c7e1f338ae8cc26f11f3803c391e492cf2</mesh_name>
+								<surface name="RGBA135135145255_235" intersection="1" material="07d1c93a41306689245e6c0d9d3ecef7e325736d"/>
+								<transform>1 1.0658141e-14 -2.8421709e-14 0.0 -2.4868996e-14 0.99999988 1.4901161e-08 0.0 2.8421709e-14 -1.4901161e-08 0.99999988 0.0 -1.1750933e-05 0 -3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="302004897" name="New1.024">
+						<transform>1 -2.4868996e-14 -5.6843419e-14 0.0 1.0658141e-14 0.99999988 0 0.0 1.1368684e-13 0 0.99999988 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="NodeDummy" id="2005341068" name="New.115">
+							<transform>1 1.7763568e-15 2.8421709e-14 0.0 -1.0658141e-14 1 2.2351742e-08 0.0 0 -2.2351742e-08 1 0.0 -4.1215535e-06 1.9073486e-06 -6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="146848123" immovable="1" name="New.116">
+								<mesh_name>guid://db937e4cad245e715e67954a93651c3351b0a7a9</mesh_name>
+								<surface name="RGBA135135145255_236.009" intersection="1" material="777d04beb91ea7f1b6960401cfc9eb17e47a3e61"/>
+								<transform>1 1.0658141e-14 -2.8421709e-14 0.0 -2.4868996e-14 0.99999988 1.4901161e-08 0.0 2.8421709e-14 -1.4901161e-08 0.99999988 0.0 -1.1750933e-05 0 -3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="354574494" name="New10.007">
+						<transform>1 -6.04077e-08 8.3143931e-08 0.0 -6.0407615e-08 0.30901656 0.95105636 0.0 -8.3143981e-08 -0.95105636 0.30901656 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1897582437" immovable="1" name="New.105">
+							<mesh_name>guid://cebe7551ce9f64f9ce3870ab95132b0324b5ccf4</mesh_name>
+							<surface name="RGBA135135145255_236.001" intersection="1" material="02a242a20ccdb38f0e9750d5adfcb7c9122fa435"/>
+							<transform>0.99999988 5.6843419e-14 0 0.0 -5.6843419e-14 1 2.9802322e-08 0.0 0 -2.9802322e-08 1 0.0 -2.561562e-05 3.0517578e-05 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1783282048" name="New11.007">
+						<transform>1 -1.6696301e-08 5.1385769e-08 0.0 -1.669622e-08 0.80901676 0.58778536 0.0 -5.1385769e-08 -0.58778536 0.80901676 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="94592735" immovable="1" name="New.104">
+							<mesh_name>guid://8ebf2c5e6c94e0b31f3a4f8c3dd4dbe48d2793c3</mesh_name>
+							<surface name="RGBA135135145255_236" intersection="1" material="22089aa6a2d60f1fc81a6349af7958da215565a9"/>
+							<transform>0.99999988 1.4210855e-14 -2.8421709e-14 0.0 0 1.0000001 5.9604645e-08 0.0 2.8421709e-14 -5.9604645e-08 1.0000001 0.0 -1.5527905e-05 0 -3.0517578e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1632542386" name="New2.031">
+						<transform>1 -2.4868996e-14 -5.6843419e-14 0.0 1.0658141e-14 0.99999988 0 0.0 1.1368684e-13 0 0.99999988 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="NodeDummy" id="650857" name="New.113">
+							<transform>1 1.7763568e-15 2.8421709e-14 0.0 -1.0658141e-14 1 2.2351742e-08 0.0 0 -2.2351742e-08 1 0.0 -4.1215535e-06 1.9073486e-06 -6.1035156e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="2049893556" immovable="1" name="New.114">
+								<mesh_name>guid://3e99f0eb9cef3640a0baf7d5c22fa9b69a5c2646</mesh_name>
+								<surface name="RGBA135135145255_237" intersection="1" material="0029c782b9dd3b0635190e35615e1f111f61c195"/>
+								<transform>1 1.0658141e-14 -2.8421709e-14 0.0 -2.4868996e-14 0.99999988 1.4901161e-08 0.0 2.8421709e-14 -1.4901161e-08 0.99999988 0.0 -1.1750933e-05 0 -3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1971603587" name="New3.035">
+						<transform>1 -1.6696337e-08 -5.1385967e-08 0.0 -1.6696333e-08 0.8090167 -0.5877856 0.0 5.1385996e-08 0.5877856 0.8090167 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="2111165446" immovable="1" name="New.112">
+							<mesh_name>guid://7430c4c0f014ed0c53c26f9eb9005c468732c8ed</mesh_name>
+							<surface name="RGBA135135145255_236.008" intersection="1" material="026db586a1d0ac8124851ea9a9fd7d666a315109"/>
+							<transform>0.99999994 -5.6843419e-14 0 0.0 2.8421709e-14 1 -2.9802322e-08 0.0 0 2.9802322e-08 1 0.0 6.4456253e-07 0 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="123411373" name="New4.018">
+						<transform>1 -6.04077e-08 -8.3144073e-08 0.0 -6.0407814e-08 0.30901653 -0.95105636 0.0 8.3144037e-08 0.95105636 0.30901653 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="486230312" immovable="1" name="New.111">
+							<mesh_name>guid://04ea82150937477d19555f0f7ae464bff5369568</mesh_name>
+							<surface name="RGBA135135145255_236.007" intersection="1" material="6cffb2ca44e98465ab5c095d62f233cbccd480bd"/>
+							<transform>0.99999988 5.6843419e-14 -2.8421709e-14 0.0 0 0.99999994 5.9604645e-08 0.0 -7.1054274e-15 -5.9604645e-08 0.99999994 0.0 2.8580616e-05 0 -1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="2034211431" name="New5.006">
+						<transform>1 -1.1443795e-07 -8.3144073e-08 0.0 -1.1443802e-07 -0.30901712 -0.95105636 0.0 8.3144002e-08 0.95105636 -0.30901712 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1346229402" immovable="1" name="New.110">
+							<mesh_name>guid://8d4caff2674077131d61ca009a476eb606e3f9a7</mesh_name>
+							<surface name="RGBA135135145255_236.006" intersection="1" material="6d7be34e25d1c53c9237e2519783d2a2fd8124b1"/>
+							<transform>0.99999994 8.5265128e-14 0 0.0 -2.8421709e-14 1 0 0.0 0 0 1 0.0 2.2551671e-05 -6.1035156e-05 -1.5258789e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="894573361" name="New6.004">
+						<transform>1 -1.5814931e-07 -5.1385882e-08 0.0 -1.5814936e-07 -0.80901688 -0.58778512 0.0 5.138574e-08 0.58778512 -0.80901688 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1345903324" immovable="1" name="New.109">
+							<mesh_name>guid://36ce034f6bf0edf8190584d919811450ccca2ada</mesh_name>
+							<surface name="RGBA135135145255_236.005" intersection="1" material="ac67ab12b59ef9a52a3efd85bde4c88361ab50e5"/>
+							<transform>1 0 -8.5265128e-14 0.0 1.4210855e-14 1 0 0.0 5.6843419e-14 0 1 0.0 4.8346556e-06 1.5258789e-05 6.1035156e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="1442953355" name="New7.004">
+						<transform>1 -1.748456e-07 -5.6843419e-14 0.0 -1.748456e-07 -0.99999994 -1.4901161e-07 0.0 -5.6843419e-14 1.4901161e-07 -0.99999994 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1335866478" immovable="1" name="New.108">
+							<mesh_name>guid://d8948a747a168ba82e3d4732f68763175f0ffc71</mesh_name>
+							<surface name="RGBA135135145255_236.004" intersection="1" material="f875ae167508c04eedd7eef9198fc303a7395959"/>
+							<transform>1.0000002 -2.1316282e-14 0 0.0 -3.375078e-14 0.99999988 1.4901161e-08 0.0 -8.5265128e-14 -1.4901161e-08 0.99999988 0.0 1.0576623e-06 0 0 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="137162997" name="New8.007">
+						<transform>1 -1.5814929e-07 5.138574e-08 0.0 -1.5814925e-07 -0.80901688 0.58778507 0.0 -5.1385911e-08 -0.58778507 -0.80901688 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="379964880" immovable="1" name="New.107">
+							<mesh_name>guid://c698d31961a5ad19bfb76bb3759e397115dccb1c</mesh_name>
+							<surface name="RGBA135135145255_236.003" intersection="1" material="8509d05a7c94ebadef9d8aadd655d0da49f7d20d"/>
+							<transform>0.99999994 0 0 0.0 -2.8421709e-14 1 0 0.0 4.2632564e-14 0 1 0.0 -1.8967294e-05 1.5258789e-05 -3.0517578e-05 1.0</transform>
+						</node>
+					</node>
+					<node type="NodeDummy" id="204162799" name="New9.002">
+						<transform>1 -1.1443794e-07 8.3143902e-08 0.0 -1.1443782e-07 -0.30901712 0.9510563 0.0 -8.3144045e-08 -0.9510563 -0.30901712 0.0 3.5078701e-06 -7.6293945e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="104580994" immovable="1" name="New.106">
+							<mesh_name>guid://7c4244c692fbf6abfa8b03b4caf4978f274e6bcb</mesh_name>
+							<surface name="RGBA135135145255_236.002" intersection="1" material="1ffd35de4ae8fa1c6b92e4a14a6008e6994d8f01"/>
+							<transform>0.99999994 0 -2.1316282e-14 0.0 0 1.0000001 1.4901161e-08 0.0 3.907985e-14 -1.4901161e-08 1.0000001 0.0 -1.1269512e-06 -3.0517578e-05 7.6293945e-06 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1520951545" name="Подшипник ГОСТ 27365-87 7610А.001">
+					<transform>4.8876205e-07 1 8.5265128e-14 0.0 1 -4.8876205e-07 -1.509958e-07 0.0 -1.5099582e-07 1.7053026e-13 -1 0.0 8.2177403e-06 94.000008 363.50006 1.0</transform>
+					<node type="NodeDummy" id="854169092" name="_76102736587">
+						<transform>1 1.4242923e-14 -2.8421709e-14 0.0 -1.4178786e-14 1 1.4210855e-14 0.0 0 -1.4210855e-14 1 0.0 3.3721954e-06 7.2759576e-12 0 1.0</transform>
+						<node type="NodeDummy" id="175450515" name="New.134">
+							<transform>1 4.2664629e-14 -5.6843419e-14 0.0 -7.1022208e-14 1 1.4210855e-14 0.0 2.8421709e-14 -1.4210855e-14 1 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="NodeDummy" id="38642134" name="New.135">
+								<transform>1 1.424292e-14 -2.8421709e-14 0.0 1.424292e-14 1 1.4210855e-14 0.0 2.8421709e-14 -1.4210855e-14 1 0.0 3.3722245e-06 0 -6.1035156e-05 1.0</transform>
+								<node type="ObjectMeshStatic" id="381775677" immovable="1" name="New.136">
+									<mesh_name>guid://907173f3a34ddbbf7e69da1d363b17f301304eae</mesh_name>
+									<surface name="RGBA135135145255_235.001" intersection="1" material="c5675b46b6ca285fb5124569fd200eb9b19557c9"/>
+									<transform>1 1.424292e-14 -2.8421709e-14 0.0 1.4242917e-14 1 1.4210855e-14 0.0 0 -1.4210855e-14 1 0.0 3.3722463e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1401481080" name="New1.017">
+							<transform>1 4.2664629e-14 -5.6843419e-14 0.0 -7.1022208e-14 1 1.4210855e-14 0.0 2.8421709e-14 -1.4210855e-14 1 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="NodeDummy" id="559187063" name="New.132">
+								<transform>1 1.424292e-14 -2.8421709e-14 0.0 1.424292e-14 1 1.4210855e-14 0.0 2.8421709e-14 -1.4210855e-14 1 0.0 3.3722245e-06 0 -6.1035156e-05 1.0</transform>
+								<node type="ObjectMeshStatic" id="169875306" immovable="1" name="New.133">
+									<mesh_name>guid://421843683d36d858444d7006ec71e2ff3a3a4635</mesh_name>
+									<surface name="RGBA135135145255_236.019" intersection="1" material="fa87448a84505801dd7aec1d29ab18e1f96fe37d"/>
+									<transform>1 1.424292e-14 -2.8421709e-14 0.0 1.4242917e-14 1 1.4210855e-14 0.0 0 -1.4210855e-14 1 0.0 3.3722463e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1388208065" name="New10">
+							<transform>1 -6.0407672e-08 8.3144016e-08 0.0 -6.04077e-08 0.30901659 0.95105648 0.0 -8.3143973e-08 -0.95105648 0.30901659 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="605664812" immovable="1" name="New.122">
+								<mesh_name>guid://5f152c5d5cc92ca2baa3fa97fb665116448aa210</mesh_name>
+								<surface name="RGBA135135145255_236.011" intersection="1" material="c7df9a2ebf4f4128e07049b1531f514a6d4bdc11"/>
+								<transform>1.0000004 2.8421709e-14 4.2632564e-14 0.0 -2.8421709e-14 1.0000002 0 0.0 -2.1316282e-14 0 1.0000002 0.0 1.1296339e-05 -0.00018310547 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="446610331" name="New11.001">
+							<transform>1 -1.6696255e-08 5.1385811e-08 0.0 -1.6696291e-08 0.8090167 0.58778566 0.0 -5.1385811e-08 -0.58778566 0.8090167 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="660683838" immovable="1" name="New.121">
+								<mesh_name>guid://cd6e7eda4251ab559d4370a845b0f20cc79b8e2f</mesh_name>
+								<surface name="RGBA135135145255_236.010" intersection="1" material="81f797f2af68596dc65882e5806e69957d55f645"/>
+								<transform>1.0000002 -1.4210855e-14 2.8421709e-14 0.0 -1.4210855e-14 1 2.9802322e-08 0.0 2.8421709e-14 -2.9802322e-08 1 0.0 -2.293595e-05 -3.0517578e-05 -3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1550694021" name="New2.029">
+							<transform>1 4.2664629e-14 -5.6843419e-14 0.0 -7.1022208e-14 1 1.4210855e-14 0.0 2.8421709e-14 -1.4210855e-14 1 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="NodeDummy" id="2008495648" name="New.130">
+								<transform>1 1.424292e-14 -2.8421709e-14 0.0 1.424292e-14 1 1.4210855e-14 0.0 2.8421709e-14 -1.4210855e-14 1 0.0 3.3722245e-06 0 -6.1035156e-05 1.0</transform>
+								<node type="ObjectMeshStatic" id="426603263" immovable="1" name="New.131">
+									<mesh_name>guid://82eda6d70d9ec4f571a3fba1f09bfda83c92e5c2</mesh_name>
+									<surface name="RGBA135135145255_237.001" intersection="1" material="8585210ef009fac2e4e5411139931f475c04a371"/>
+									<transform>1 1.424292e-14 -2.8421709e-14 0.0 1.4242917e-14 1 1.4210855e-14 0.0 0 -1.4210855e-14 1 0.0 3.3722463e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+								</node>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1572234322" name="New3.009">
+							<transform>1 -1.6696212e-08 -5.1385911e-08 0.0 -1.6696362e-08 0.80901676 -0.58778566 0.0 5.1385882e-08 0.58778566 0.80901676 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1991030665" immovable="1" name="New.129">
+								<mesh_name>guid://8bc4a39ca0a884cdd0157e1afb39e83f4761ea39</mesh_name>
+								<surface name="RGBA135135145255_236.018" intersection="1" material="d63254d28f9ac0921e1398456e457294a143aba5"/>
+								<transform>0.99999994 1.4210855e-14 0 0.0 -2.8421709e-14 1.0000001 -2.9802322e-08 0.0 2.8421709e-14 2.9802322e-08 1.0000001 0.0 -8.4666026e-06 0 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="11918164" name="New4.032">
+							<transform>1 -6.0407643e-08 -8.3144016e-08 0.0 -6.0407729e-08 0.30901659 -0.95105654 0.0 8.3143959e-08 0.95105654 0.30901659 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="641896099" immovable="1" name="New.128">
+								<mesh_name>guid://51df91e1fc8767759feeafbb9c855848bf4b8e44</mesh_name>
+								<surface name="RGBA135135145255_236.017" intersection="1" material="344d83d6c8e42d6487c885b93a993461e44f5019"/>
+								<transform>0.99999988 2.8421709e-14 1.4210855e-14 0.0 8.5265128e-14 1 8.9406967e-08 0.0 7.1054274e-15 -8.9406967e-08 1 0.0 -1.9810672e-05 3.0517578e-05 1.5258789e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="546317222" name="New5.004">
+							<transform>1 -1.144379e-07 -8.3144016e-08 0.0 -1.1443794e-07 -0.30901718 -0.95105648 0.0 8.3143973e-08 0.95105648 -0.30901718 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1294657229" immovable="1" name="New.127">
+								<mesh_name>guid://4961322e2ca07971f907c4dcab44fdb7f29844d3</mesh_name>
+								<surface name="RGBA135135145255_236.016" intersection="1" material="aa06921ad9fa1cfcb7badd6d0dc3295fb4f024cd"/>
+								<transform>1.0000004 -2.8421709e-14 0 0.0 2.8421709e-14 1.0000002 5.9604645e-08 0.0 2.1316282e-14 -5.9604645e-08 1.0000002 0.0 -1.2181248e-05 0.00024414062 0 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1234655688" name="New6.001">
+							<transform>1 -1.5814925e-07 -5.1385825e-08 0.0 -1.5814925e-07 -0.80901688 -0.58778512 0.0 5.1385769e-08 0.58778512 -0.80901688 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="191640199" immovable="1" name="New.126">
+								<mesh_name>guid://7c7a3ffbcaa1e403f2282d6511aaa23df2318416</mesh_name>
+								<surface name="RGBA135135145255_236.015" intersection="1" material="a5c2a39eca74d190a7c9b361cb4f43947948fdc1"/>
+								<transform>0.99999994 2.8421709e-14 2.8421709e-14 0.0 0 1.0000001 -8.9406967e-08 0.0 2.8421709e-14 8.9406967e-08 1.0000001 0.0 -1.6096012e-05 3.0517578e-05 -3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1547587130" name="New7.002">
+							<transform>1 -1.7484552e-07 -5.6843419e-14 0.0 -1.7484551e-07 -1 -1.5099583e-07 0.0 -5.6843419e-14 1.5099582e-07 -1 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1651378257" immovable="1" name="New.125">
+								<mesh_name>guid://dec59f1096bc39013fb9456eae77842129b96c7d</mesh_name>
+								<surface name="RGBA135135145255_236.014" intersection="1" material="f7201c6237ea3d5df9705b95f9ee6cc6e3caeef5"/>
+								<transform>1 -2.8485867e-14 2.8421709e-14 0.0 2.8357552e-14 1 5.6843419e-14 0.0 -2.8421709e-14 0 1 0.0 3.372239e-06 -7.2759576e-12 6.1035156e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="1665049980" name="New8.001">
+							<transform>1 -1.5814925e-07 5.1385783e-08 0.0 -1.5814923e-07 -0.809017 0.58778512 0.0 -5.1385797e-08 -0.58778512 -0.809017 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="1705558699" immovable="1" name="New.124">
+								<mesh_name>guid://257047a5616557bc7e5d6f1f06055845d44843b8</mesh_name>
+								<surface name="RGBA135135145255_236.013" intersection="1" material="0b3aa066d83e0a56837a6a09e83cfaed91694c69"/>
+								<transform>1.0000002 0 2.8421709e-14 0.0 -5.6843419e-14 1 0 0.0 -2.8421709e-14 0 1 0.0 -4.7737558e-08 -1.5258789e-05 6.1035156e-05 1.0</transform>
+							</node>
+						</node>
+						<node type="NodeDummy" id="641988622" name="New9.007">
+							<transform>1 -1.1443791e-07 8.3144016e-08 0.0 -1.1443797e-07 -0.30901718 0.95105654 0.0 -8.3143995e-08 -0.95105654 -0.30901718 0.0 3.3722026e-06 -7.2759576e-12 -3.0517578e-05 1.0</transform>
+							<node type="ObjectMeshStatic" id="2081824789" immovable="1" name="New.123">
+								<mesh_name>guid://68ff72c2dedc3718eeb7f450613639c36c0db3b7</mesh_name>
+								<surface name="RGBA135135145255_236.012" intersection="1" material="8c2f13aa62c4c57a3df7b2bd474e5d89240daa1d"/>
+								<transform>0.99999994 5.6843419e-14 9.2370556e-14 0.0 -4.2632564e-14 1.0000004 8.9406967e-08 0.0 -9.2370556e-14 -8.9406967e-08 1.0000004 0.0 -1.9221276e-05 3.0517578e-05 -3.0517578e-05 1.0</transform>
+							</node>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="2086924912" name="Пробка">
+					<transform>4.3711367e-08 1 -1.1722508e-07 0.0 4.3711388e-08 -1.172251e-07 -1 0.0 -1 4.3711371e-08 -4.3711395e-08 0.0 -157.5 1.3769084e-05 25.000002 1.0</transform>
+					<node type="NodeDummy" id="218817295" name="_23050011">
+						<transform>1 -1.4210855e-14 7.0026281e-15 0.0 1.4210855e-14 1 -3.5527137e-15 0.0 7.0026281e-15 3.5527137e-15 1 0.0 -1.8189894e-12 -1.9073486e-06 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1760261410" immovable="1" name="New.057">
+							<mesh_name>guid://2281235ff3a096068926f369bc1bad99bb9afdaa</mesh_name>
+							<surface name="RGBA144144144255_268" intersection="1" material="cf2d5b7ef886b5bf4313b7c194b418643c251221"/>
+							<transform>1 -5.6843419e-14 7.0026264e-15 0.0 5.6843419e-14 1 -7.1054274e-15 0.0 7.0026272e-15 3.5527137e-15 1 0.0 0 -3.8146973e-06 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1365340697" name="Шайба ГОСТ 6402-70 10">
+					<transform>-1 1.7484554e-07 -1.509958e-07 0.0 1.7484554e-07 1 1.1368684e-13 0.0 1.5099579e-07 8.5265128e-14 -1 0.0 186.50002 83.999985 194.5 1.0</transform>
+					<node type="NodeDummy" id="1447605412" name="_10640270">
+						<transform>1 3.3881318e-21 1.4210855e-14 0.0 -3.3881318e-21 1 -5.6843419e-14 0.0 -1.4210855e-14 5.6843419e-14 1 0.0 -1.5258789e-05 -6.1608407e-06 1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="975009715" immovable="1" name="New.155">
+							<mesh_name>guid://3e1e69c4d528cbcae2f1da02b4f6150d49f99101</mesh_name>
+							<surface name="RGBA128128128255_451.001" intersection="1" material="927f515ecf312d050522c22111d3465d722cac81"/>
+							<transform>1 0 2.8421709e-14 0.0 0 1 -5.6843419e-14 0.0 -2.8421709e-14 5.6843419e-14 1 0.0 -3.0517578e-05 1.4685538e-06 3.0517578e-05 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="505043318" name="Шайба ГОСТ 6402-70 10.001">
+					<transform>1 -1.7484554e-07 -1.320048e-14 0.0 -1.7484554e-07 -1 -1.5099582e-07 0.0 1.3200466e-14 1.5099582e-07 -1 0.0 -186.50002 -84 194.50005 1.0</transform>
+					<node type="ObjectMeshStatic" id="2146468445" immovable="1" name="New.145">
+						<mesh_name>guid://523bd1a96b1d305cb84c5cc32d9d994a96fab66c</mesh_name>
+						<surface name="RGBA128128128255_451" intersection="1" material="c28fe1b22d21bac4a0083da55378d4bbfa8c7105"/>
+						<transform>1 1.6155871e-27 3.3881318e-21 0.0 0 1 0 0.0 -3.3881318e-21 0 1 0.0 0 -3.1965465e-07 -1.5258789e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1252761624" name="Шайба ГОСТ 6402-70 10.002">
+					<transform>-1 -1.5099583e-07 -1.2248774e-16 0.0 1.5099583e-07 -1 -8.5265128e-14 0.0 -1.2247249e-16 -8.5265128e-14 1 0.0 186.5 -84.000031 194.50005 1.0</transform>
+					<node type="ObjectMeshStatic" id="189244567" immovable="1" name="New.137">
+						<mesh_name>guid://205794963c82f9324c4b3304d81c56499c653edb</mesh_name>
+						<surface name="RGBA128128128255_438" intersection="1" material="b6fd4142e5d9c0ea683538f58c413fef9a832c55"/>
+						<transform>1 2.842173e-14 0 0.0 -2.8421691e-14 1 -5.6843419e-14 0.0 0 5.6843419e-14 1 0.0 -3.0517578e-05 -9.3636845e-06 1.5258789e-05 1.0</transform>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1835366666" name="Шайба ГОСТ 6402-70 10.003">
+					<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 8.5265128e-14 0.0 -8.4703295e-21 -8.5265128e-14 1 0.0 -186.5 84.000015 194.5 1.0</transform>
+					<node type="NodeDummy" id="181015777" name="_10640270.001">
+						<transform>1 1.4210861e-14 -1.6940659e-21 0.0 -1.4210848e-14 1 5.6843419e-14 0.0 -5.0821977e-21 -5.6843419e-14 1 0.0 0 -4.0697269e-06 -1.5258789e-05 1.0</transform>
+						<node type="ObjectMeshStatic" id="1459398860" immovable="1" name="New.159">
+							<mesh_name>guid://90427503b53a85d81cd111ad56ec70aea801667e</mesh_name>
+							<surface name="RGBA128128128255_438.001" intersection="1" material="de759eceec285deaa0e4dfd127166a29f0a06231"/>
+							<transform>1 1.4210861e-14 5.0821977e-21 0.0 -1.4210848e-14 1 2.8421709e-14 0.0 1.6940659e-21 -2.8421709e-14 1 0.0 0 -4.0697196e-06 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1316015547" name="Шпонка ГОСТ 23360-78 14х9х100">
+					<transform>4.3711367e-08 1 8.7422762e-08 0.0 4.3711392e-08 -8.7422762e-08 1 0.0 1 -4.3711363e-08 -4.3711388e-08 0.0 1.5801661e-05 180.74998 389.5 1.0</transform>
+					<node type="NodeDummy" id="1097131998" name="_14x9x1002336078">
+						<transform>1 0 -1.6153662e-14 0.0 0 1 0 0.0 -1.942809e-15 -7.1054274e-15 1 0.0 2.1870539e-05 6.1035156e-05 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1738485157" immovable="1" name="New.062">
+							<mesh_name>guid://659d77b850b6e09d49e18fd6eabd911355a55bc5</mesh_name>
+							<surface name="RGBA135135145255_243" intersection="1" material="f20efe6a1bc4d2c1261b2a7d6ad642cd6fd6a1dd"/>
+							<transform>1 0 -1.6153662e-14 0.0 0 1 0 0.0 -1.942809e-15 -7.1054274e-15 1 0.0 3.7129343e-05 3.0517578e-05 3.6379788e-12 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1624310464" name="Шпонка ГОСТ 23360-78 16х10х100">
+					<transform>4.3711367e-08 1 8.7422762e-08 0.0 4.3711392e-08 -8.7422762e-08 1 0.0 1 -4.3711363e-08 -4.3711388e-08 0.0 -1.610764e-05 -184.25 214.99998 1.0</transform>
+					<node type="NodeDummy" id="853841695" name="_16x10x1002336078">
+						<transform>1 0 -1.6153662e-14 0.0 0 1 0 0.0 -1.942809e-15 -7.1054274e-15 1 0.0 3.1598829e-06 1.5258789e-05 -8.1854523e-12 1.0</transform>
+						<node type="ObjectMeshStatic" id="675805682" immovable="1" name="New.061">
+							<mesh_name>guid://19f6f3ed98edc5244091dca78561bbfc6ea21a60</mesh_name>
+							<surface name="RGBA135135145255_244" intersection="1" material="8b7c80eeebfd0c55c4624d71e981e1b0d2b67fd1"/>
+							<transform>1 0 -1.6153662e-14 0.0 0 1 0 0.0 -1.942809e-15 -7.1054274e-15 1 0.0 -1.2098892e-05 4.5776367e-05 -4.5474735e-12 1.0</transform>
+						</node>
+					</node>
+				</node>
+				<node type="NodeDummy" id="1582239913" name="Шпонка ГОСТ 23360-78 18х10х80">
+					<transform>4.3711367e-08 1 8.7422762e-08 0.0 4.3711392e-08 -8.7422762e-08 1 0.0 1 -4.3711363e-08 -4.3711388e-08 0.0 -8.7422819e-08 -1 220.00002 1.0</transform>
+					<node type="NodeDummy" id="664216052" name="_18x11x802336078">
+						<transform>1 0 -1.6153662e-14 0.0 0 1 0 0.0 -1.942809e-15 -7.1054274e-15 1 0.0 8.8039087e-10 0 0 1.0</transform>
+						<node type="ObjectMeshStatic" id="1198974147" immovable="1" name="New.060">
+							<mesh_name>guid://aeb52baae63ce2805fc3f4f8f73a3d88048c8a3f</mesh_name>
+							<surface name="RGBA135135145255_245" intersection="1" material="e9323ab294f3565f956ed2a5b5ac29c480fc0605"/>
+							<transform>1 0 -1.6153662e-14 0.0 0 1 0 0.0 -1.942809e-15 -7.1054274e-15 1 0.0 8.8039087e-10 0 0 1.0</transform>
+						</node>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+</nodes>

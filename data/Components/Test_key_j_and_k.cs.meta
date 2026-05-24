@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>39645326939ca0d9bea06c361b376f755ca473ec</guid>
+	<type>component</type>
+	<hash>f107d793</hash>
+	<runtimes>
+		<runtime id="39645326939ca0d9bea06c361b376f755ca473ec" name="Test_key_j_and_k.cs" link="0"/>
+		<runtime id="ca2d39d48695fe3a4463a06462e7de03ae3bbf2a" name="Test_key_j_and_k.prop" link="1" type="4"/>
+	</runtimes>
+</asset>

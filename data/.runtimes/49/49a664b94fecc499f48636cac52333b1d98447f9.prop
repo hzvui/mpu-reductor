@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<property version="2.20.0.0" name="VRHandTrackingMenuInteraction" guid="49a664b94fecc499f48636cac52333b1d98447f9" parent="99fe91cbb9463cae8e2b5c35bc8cc010a5ab142f" editable="0">
+	<parameter name="rayMaterial" type="material" title="Menu Ray Material" group="Hand Menu Interaction"/>
+	<parameter name="rayWidth" type="float" title="Ray Width" group="Hand Menu Interaction" min="0">0.00999999978</parameter>
+	<parameter name="excludeNodes" type="array" title="Exclude Nodes" group="Hand Menu Interaction" array_type="node"/>
+	<parameter name="maxDistance" type="float" title="Max Distance" group="Hand Menu Interaction" min="0">10</parameter>
+</property>

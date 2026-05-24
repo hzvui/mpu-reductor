@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>36eb8ee9d2301fe0b60d684b7495851f3e8abd55</guid>
+	<type>launch_settings</type>
+	<hash>4a8c59c3</hash>
+	<runtimes>
+		<runtime id="36eb8ee9d2301fe0b60d684b7495851f3e8abd55" name="Release-Double.launch" link="0"/>
+	</runtimes>
+</asset>

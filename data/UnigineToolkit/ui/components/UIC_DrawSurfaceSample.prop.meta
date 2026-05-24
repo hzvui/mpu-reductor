@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>f0777e4919cceeb00d571c573d2904de327bd30b</guid>
+	<type>property</type>
+	<hash>34115add</hash>
+	<runtimes>
+		<runtime id="f0777e4919cceeb00d571c573d2904de327bd30b" name="UIC_DrawSurfaceSample" link="0" type="4"/>
+	</runtimes>
+</asset>

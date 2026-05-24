@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>fa2a1ef8d25f715785b4ba5bbe1c18546e32ce88</guid>
+	<type>material</type>
+	<hash>f03559a8</hash>
+	<runtimes>
+		<runtime id="fa2a1ef8d25f715785b4ba5bbe1c18546e32ce88" name="gray_0" link="0" type="5"/>
+	</runtimes>
+</asset>

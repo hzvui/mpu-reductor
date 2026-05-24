@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="652eb612b904fd1344d3e1de7b2df2d6af84f64d" base_material="98b8c63b3971f339a0e402507a3e73cc8385f0cb">
+	<parameter name="padding" expression="0">16 32 16 0</parameter>
+</material>

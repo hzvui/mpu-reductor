@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>86e127e4aa56ff5296d70d35fa9aa33a5e47ca2b</guid>
+	<type>fbx</type>
+	<hash>37bd8cc3</hash>
+	<runtimes>
+		<runtime id="86e127e4aa56ff5296d70d35fa9aa33a5e47ca2b" name="Fixed Elevator.fbx" link="0"/>
+		<runtime id="b67777768af4a92c80af87618008c70c20d7f774" name="Fixed Elevator.node" link="1" type="3">
+			<parameters>
+				<parameter type="string" name="id">e6a3bcdb</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="41e0745c985f4ed0de590b0deb58899d1e52bc43" name="mesh.001.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">796f663e</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="841ae598410c2bf1ef21a17bca1d2503203034c6" name="mesh.002.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">796f663e</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="3003f0ee3b8819d449804507946721053b3e856d" name="mesh.003.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">796f663e</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="c6451c8a89fb93443f24f5255225f9252f6a27e8" name="mesh.007.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">796f663e</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="110cfbd006943609af07fb917634f3e6d6616a27" name="mesh.011.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">796f663e</parameter>
+			</parameters>
+		</runtime>
+		<runtime id="2900a8cc629c76b2b7abfcdf7153254c4d7be15a" name="mesh.015.mesh" link="2" type="1">
+			<parameters>
+				<parameter type="string" name="id">796f663e</parameter>
+			</parameters>
+		</runtime>
+	</runtimes>
+	<parameters>
+		<parameter type="float" name="angular_deflection">0.699999988</parameter>
+		<parameter type="bool" name="asset_name_as_prefix">0</parameter>
+		<parameter type="string" name="base_material_mode">unique_material_graph</parameter>
+		<parameter type="float" name="bound_size">10000</parameter>
+		<parameter type="bool" name="create_transform_bones_for_joints">0</parameter>
+		<parameter type="float" name="fps">30</parameter>
+		<parameter type="string" name="front_axis">default</parameter>
+		<parameter type="bool" name="import_animations">1</parameter>
+		<parameter type="bool" name="import_bones_without_skin">1</parameter>
+		<parameter type="bool" name="import_cameras">1</parameter>
+		<parameter type="bool" name="import_lights">1</parameter>
+		<parameter type="bool" name="import_materials">1</parameter>
+		<parameter type="string" name="import_materials_mode">take_by_name_or_create</parameter>
+		<parameter type="bool" name="import_meshes">1</parameter>
+		<parameter type="bool" name="import_morph_targets">0</parameter>
+		<parameter type="bool" name="import_tangent_space">0</parameter>
+		<parameter type="bool" name="import_textures">1</parameter>
+		<parameter type="bool" name="invert_gchannel_for_normal_maps">0</parameter>
+		<parameter type="bool" name="joints_reorientation">0</parameter>
+		<parameter type="string" name="lightmaps">{&quot;guid://41e0745c985f4ed0de590b0deb58899d1e52bc43&quot;:{&quot;Elevator&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://841ae598410c2bf1ef21a17bca1d2503203034c6&quot;:{&quot;Elevator&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://3003f0ee3b8819d449804507946721053b3e856d&quot;:{&quot;Elevator&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://c6451c8a89fb93443f24f5255225f9252f6a27e8&quot;:{&quot;Elevator&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://110cfbd006943609af07fb917634f3e6d6616a27&quot;:{&quot;Elevator&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}},&quot;guid://2900a8cc629c76b2b7abfcdf7153254c4d7be15a&quot;:{&quot;Elevator&quot;:{&quot;use_custom_settings&quot;:0,&quot;uv_ch&quot;:1,&quot;unwrap_uv_ch_0&quot;:0,&quot;unwrap_uv_ch_1&quot;:0,&quot;resolution&quot;:3}}}</parameter>
+		<parameter type="float" name="linear_deflection">0.200000003</parameter>
+		<parameter type="string" name="lods">_lod_0,-1e+09,3,0,0,100,0,0,60;_lod_1,3,9,0,0,60,0,1,60;_lod_2,9,1e+09,0,0,30,0,1,60</parameter>
+		<parameter type="string" name="lods_mode">off</parameter>
+		<parameter type="string" name="material_guids">base,a35530f0f18f345ddf886573543c56829a93a95e,elevator,637179480bb1a7e1511e726bc5e10deb9636eaf6</parameter>
+		<parameter type="bool" name="merge_similar_materials">0</parameter>
+		<parameter type="bool" name="merge_static_meshes">0</parameter>
+		<parameter type="bool" name="merge_surfaces_by_materials">0</parameter>
+		<parameter type="float" name="morph_targets_normals_angle">180</parameter>
+		<parameter type="string" name="morph_targets_normals_mode">import</parameter>
+		<parameter type="bool" name="need_repivot">0</parameter>
+		<parameter type="bool" name="need_split">0</parameter>
+		<parameter type="bool" name="need_triagulate">1</parameter>
+		<parameter type="int" name="num_lods">3</parameter>
+		<parameter type="string" name="prefix_materials"/>
+		<parameter type="string" name="resolution">256</parameter>
+		<parameter type="float" name="scale">0.230000004</parameter>
+		<parameter type="bool" name="skip_empty_nodes">0</parameter>
+		<parameter type="int" name="smooth_animation_size">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_0">0</parameter>
+		<parameter type="bool" name="unwrap_uv_ch_1">0</parameter>
+		<parameter type="string" name="up_axis">default</parameter>
+		<parameter type="bool" name="use_instances">1</parameter>
+		<parameter type="int" name="uv_ch">1</parameter>
+		<parameter type="string" name="uv_unwrap_version">xatlas_v1</parameter>
+		<parameter type="bool" name="vertex_cache">1</parameter>
+		<parameter type="string" name="workflow">metalness</parameter>
+	</parameters>
+</asset>

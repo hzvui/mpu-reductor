@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>5742fd52d606c42f50f75953edf8fe60a34355a5</guid>
+	<type>material_graph</type>
+	<hash>d4d69fda</hash>
+	<runtimes>
+		<runtime id="5742fd52d606c42f50f75953edf8fe60a34355a5" name="tape.mgraph" link="0"/>
+		<runtime id="b4aad6d43f6c3f119594d0bd650a8a7cd0a2ff1f" name="tape" link="1" type="5"/>
+	</runtimes>
+</asset>

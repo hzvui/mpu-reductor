@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>932847a771042ad0061be18ab9189d7fa1a9c3f3</guid>
+	<type>material</type>
+	<hash>c5becded</hash>
+	<runtimes>
+		<runtime id="932847a771042ad0061be18ab9189d7fa1a9c3f3" name="ui_sharpen_1" link="0" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>40b955a445470986d7928df57331ab5140f33ceb</guid>
+	<type>material_graph</type>
+	<hash>027a1392</hash>
+	<runtimes>
+		<runtime id="40b955a445470986d7928df57331ab5140f33ceb" name="texturea.mgraph" link="0"/>
+		<runtime id="d2dea37619ff8a4803e7322f2c8574b2022fd455" name="texturea" link="1" type="5"/>
+	</runtimes>
+</asset>

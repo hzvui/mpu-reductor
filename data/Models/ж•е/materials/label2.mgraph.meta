@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>cc94bd327b71850ef4f71ab32c83cb961f09a205</guid>
+	<type>material_graph</type>
+	<hash>f4a1f054</hash>
+	<runtimes>
+		<runtime id="cc94bd327b71850ef4f71ab32c83cb961f09a205" name="label2.mgraph" link="0"/>
+		<runtime id="c8dcd9b489fd12e513a9b11d5b80386a1efdea7f" name="label2" link="1" type="5"/>
+	</runtimes>
+</asset>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>97245dc2a024606306ca434821235035bd536579</guid>
+	<type>material</type>
+	<hash>2d1380ed</hash>
+	<runtimes>
+		<runtime id="97245dc2a024606306ca434821235035bd536579" name="ui_fill_radial_360" link="0" type="5"/>
+	</runtimes>
+</asset>

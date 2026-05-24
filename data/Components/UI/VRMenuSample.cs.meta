@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>5c3232d81f939fd712ed35d2aecd5b3f93d0e80a</guid>
+	<type>file</type>
+	<hash>b222c02b</hash>
+	<runtimes>
+		<runtime id="5c3232d81f939fd712ed35d2aecd5b3f93d0e80a" name="VRMenuSample.cs" link="0"/>
+	</runtimes>
+</asset>

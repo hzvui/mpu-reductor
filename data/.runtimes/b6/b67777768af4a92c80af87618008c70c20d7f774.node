@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nodes version="2.20.0.0">
+	<node type="NodeDummy" id="1670148218" name="Fixed Elevator">
+		<transform>1 1.6703743e-22 -3.8213709e-15 0.0 0 1 8.7422777e-08 0.0 3.8213709e-15 -8.7422777e-08 1 0.0 0 0 0 1.0</transform>
+		<node type="ObjectMeshStatic" id="994788753" immovable="1" name="Elevator">
+			<mesh_name>guid://41e0745c985f4ed0de590b0deb58899d1e52bc43</mesh_name>
+			<surface name="Elevator" intersection="1" material="637179480bb1a7e1511e726bc5e10deb9636eaf6"/>
+			<transform>-5.4852194e-09 0.45998132 -6.0319266e-08 0.0 -1.4621204e-08 6.0319266e-08 0.45998132 0.0 0.45998132 5.4852216e-09 1.4621203e-08 0.0 -1.3962806 -0.032153245 2.220446e-16 1.0</transform>
+			<node type="ObjectMeshStatic" id="136462780" immovable="1" name="UPDOWN">
+				<mesh_name>guid://841ae598410c2bf1ef21a17bca1d2503203034c6</mesh_name>
+				<surface name="Elevator" intersection="1" material="637179480bb1a7e1511e726bc5e10deb9636eaf6"/>
+				<transform>1 -1.4210855e-14 -1.1920932e-07 0.0 1.0658141e-14 1 -1.0658141e-14 0.0 1.1920932e-07 1.0658141e-14 1 0.0 0.0052315434 -3.0530174e-09 -0.0051753521 1.0</transform>
+				<node type="ObjectMeshStatic" id="934883819" immovable="1" name="LEFTARM_LEFT_A">
+					<mesh_name>guid://3003f0ee3b8819d449804507946721053b3e856d</mesh_name>
+					<surface name="Elevator" intersection="1" material="637179480bb1a7e1511e726bc5e10deb9636eaf6"/>
+					<transform>0.86602533 -3.3568138e-08 -0.50000012 0.0 1.0143271e-08 0.99999994 -4.9567614e-08 0.0 0.50000012 3.785518e-08 0.86602533 0.0 -0.30984333 0.42161599 0.22635412 1.0</transform>
+				</node>
+				<node type="ObjectMeshStatic" id="984424014" immovable="1" name="LEFTARM_RIGHT_A">
+					<mesh_name>guid://c6451c8a89fb93443f24f5255225f9252f6a27e8</mesh_name>
+					<surface name="Elevator" intersection="1" material="637179480bb1a7e1511e726bc5e10deb9636eaf6"/>
+					<transform>0.86602539 1.0143271e-08 0.50000006 0.0 -3.3568128e-08 0.99999994 3.7855173e-08 0.0 -0.50000006 -4.9567603e-08 0.86602539 0.0 0.30984446 0.42161602 0.21805048 1.0</transform>
+				</node>
+				<node type="ObjectMeshStatic" id="652906837" immovable="1" name="RIGHTARM_LEFT_A">
+					<mesh_name>guid://110cfbd006943609af07fb917634f3e6d6616a27</mesh_name>
+					<surface name="Elevator" intersection="1" material="637179480bb1a7e1511e726bc5e10deb9636eaf6"/>
+					<transform>0.86602533 -3.3568138e-08 -0.50000012 0.0 1.0143271e-08 0.99999994 -4.9567614e-08 0.0 0.50000012 3.785518e-08 0.86602533 0.0 0.3098444 0.42161629 5.8539648 1.0</transform>
+				</node>
+				<node type="ObjectMeshStatic" id="1569534640" immovable="1" name="RIGHTARM_RIGHT_A">
+					<mesh_name>guid://2900a8cc629c76b2b7abfcdf7153254c4d7be15a</mesh_name>
+					<surface name="Elevator" intersection="1" material="637179480bb1a7e1511e726bc5e10deb9636eaf6"/>
+					<transform>0.86602539 1.0143271e-08 0.50000006 0.0 -3.3568128e-08 0.99999994 3.7855173e-08 0.0 -0.50000006 -4.9567603e-08 0.86602539 0.0 -0.30984342 0.42161623 5.8119202 1.0</transform>
+				</node>
+			</node>
+		</node>
+	</node>
+</nodes>

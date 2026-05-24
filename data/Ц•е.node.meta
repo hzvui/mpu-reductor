@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>6dc7a3e0ed8bbac6e23016b53acde2e6a6505266</guid>
+	<type>node</type>
+	<hash>9fd3c956</hash>
+	<runtimes>
+		<runtime id="6dc7a3e0ed8bbac6e23016b53acde2e6a6505266" name="Цех.node" link="0" type="3"/>
+	</runtimes>
+</asset>

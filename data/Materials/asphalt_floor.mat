@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="e78df8fe1e1b0a26cedab970f01d29f76ea80fb4" base_material="4dfec30f491f753f6e89094db6d3d695e89f9d6f">
+	<state name="ao_map">1</state>
+	<state name="calculate_tangent_space">1</state>
+	<texture name="albedo">guid://87e31d03adad45f81f7ed1c23c2975b2c2c43e34</texture>
+	<texture name="normal">guid://778f4b5fc0602222c017a12e74450caca764bb00</texture>
+	<texture name="ambient_occlusion">guid://626c2fa59c8e934c6a973a9c1a9416791bb7c61e</texture>
+	<parameter name="roughness" expression="0">0.311780006</parameter>
+	<parameter name="specular" expression="0">0.650529981</parameter>
+	<parameter name="normal_scale" expression="0">1.1825</parameter>
+	<parameter name="uv_transform" expression="0">10 10 0 0</parameter>
+	<parameter name="ao_uv_transform" expression="0">10 10 0 0</parameter>
+</material>

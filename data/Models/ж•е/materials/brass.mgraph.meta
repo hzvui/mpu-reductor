@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>1be72374962bbb95944e85dd894b8e420c76f53f</guid>
+	<type>material_graph</type>
+	<hash>24e13279</hash>
+	<runtimes>
+		<runtime id="1be72374962bbb95944e85dd894b8e420c76f53f" name="brass.mgraph" link="0"/>
+		<runtime id="0ad485c69100fdf0341b9c57c6e47b2090c2b3c9" name="brass" link="1" type="5"/>
+	</runtimes>
+</asset>

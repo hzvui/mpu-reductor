@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>7dd51a915c5b869af8c8267ec20d6d4a76b81e60</guid>
+	<type>material</type>
+	<hash>0a2d24e6</hash>
+	<runtimes>
+		<runtime id="7dd51a915c5b869af8c8267ec20d6d4a76b81e60" name="LightRedMat" link="0" type="5"/>
+	</runtimes>
+	<parameters>
+		<parameter type="bool" name="unchanged">1</parameter>
+	</parameters>
+</asset>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material version="2.20.0.0" guid="e568544a7d9770eb4975e896e4e233bc789f89a5" base_material="b585e8fa6555e59e9003b75c3a8db54d37752459">
+	<parameter name="corner_radius" expression="0">8 8 8 8</parameter>
+	<parameter name="outline_size" expression="0">2</parameter>
+	<parameter name="outline_color" expression="0">1 0.666666687 0.125490203 1</parameter>
+</material>

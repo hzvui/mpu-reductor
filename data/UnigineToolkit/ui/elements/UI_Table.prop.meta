@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<asset version="2.20.0.0">
+	<guid>6fb6e20332106eebd34a3ae7a23b685e049f60d1</guid>
+	<type>property</type>
+	<hash>bb6d3fd1</hash>
+	<runtimes>
+		<runtime id="6fb6e20332106eebd34a3ae7a23b685e049f60d1" name="UI_Table" link="0" type="4"/>
+	</runtimes>
+</asset>
